@@ -2,7 +2,7 @@
 dataset:
   name: MetaPKLot
   root: null                 # e.g. /kaggle/input/<dataset-slug>
-  subset_fraction: 0.1       # train split only (val/test always full). 0.1 = initial working model; 1.0 = full data.
+  subset_fraction: 1.0       # train split only (val/test always full). 1.0 = full data (from 2026-11-29); 0.1 = the first working model
   seed: 42
   sources: [PKLot, CNRPark-EXT]   # PLds has annotations but no images in the Kaggle mirror
   annotation_variant: original    # matches the images on disk (cropped = coordinates of ROI-cropped images)
