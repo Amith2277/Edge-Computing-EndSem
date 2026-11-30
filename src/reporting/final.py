@@ -210,7 +210,7 @@ def catalogue() -> List[Dict[str, Any]]:
         E("20 controller", "escalation / refresh reasons", "count of each trigger", "count", "eval", "results/test/AdaptivePark (accuracy point) | deployed/reasons"),
         E("20 controller", "max-age violations", "slot-frames served older than the max age", "count", "eval", "results/test/AdaptivePark (accuracy point) | deployed/max_age_violations"),
         E("20 controller", "mode switches per hour", "", "1/h", "eval", "results/test/AdaptivePark (accuracy point) | deployed/mode_switches_per_hour"),
-        E("20 controller", "compute per frame", "YOLO11n units (YOLO11s = 2.63, Kaggle T4 batched ratio)", "n units", "eval",
+        E("20 controller", "compute per frame", "YOLO11n units (Kaggle T4 batched ratio from notebook 06)", "n units", "eval",
           "results/test/AdaptivePark (accuracy point) | deployed/cost_per_frame", hardware=KAGGLE),
         E("20 controller", "efficiency point: skipped share", "", "ratio", "eval", "results/test/AdaptivePark (efficiency point) | deployed/skipped_share"),
         E("20 controller", "controller decision overhead", "mean wall time of the decide stage per frame", "ms", "bench",

@@ -1,5 +1,7 @@
 # Per-slot temporal validation (src/temporal/filters.py). No future-frame leakage.
-# Chosen on val by notebook 08 (full run 2026-11-24, 47 val sequences, 205,291 slot-frames). Rule fixed before
+# per_model: chosen on val by notebook 08, full-data run 2026-11-30 (47 val sequences, 205,291 slot-frames): gated
+# k=2 gate 0.75 for both models. `deployed` and the cost view are still from the earlier 10%-subset run of notebook 11
+# and are replaced after its full-data re-run. Rule fixed before
 # test: within 0.001 of the best val macro-F1, fewest false transitions per 1000 slot-frames, then shortest delay.
 # Frames are 5 min (PKLot) / 30 min (CNRPark-EXT) apart, so k counts frames at that spacing.
 method: asymmetric           # DEPLOYED (C_FV/C_FO = 5, configs/occupancy.yaml): see `deployed` below
