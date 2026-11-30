@@ -28,10 +28,10 @@ slot_risk:                   # R = alpha*U + beta*Delta + gamma*A + delta*O
 # batched ratio from notebook 06, NOT a Jetson number). Accuracy point: val 0.9965 at 1.288; test 0.9974 at 1.353
 # (FV 251, FO 384, 6.1% frames skipped). Test references: fixed n 0.9969 / 1.0 (FV 292, FO 466), fixed s 0.9978 /
 # 2.48 (188, 345), scene-only 0.9973 / 1.455 (239, 423), label oracle 0.9981 / 1.153.
-# Batch-1 note, STILL FROM THE EARLIER 10%-SUBSET RUN (replace after the full-data notebook 14 run):
-# Measured cost ratio (notebook 14, Kaggle, NOT Jetson): YOLO11s / YOLO11n median latency at batch 1 is 1.01 on the
-# T4 GPU (call overhead dominates) and 2.16 on its 4-core CPU; 1.32 at batch 16.
-# Whether the controller saves time on the edge depends on the Orin's own ratio (plan G7).
+# Measured cost ratio (notebook 14, full-data run bmk-20261130-175837-b2bce7, Kaggle, NOT Jetson): YOLO11s / YOLO11n
+# median latency at batch 1 is 1.01 on the T4 GPU FP16 (call overhead dominates) and 2.14 on its 4-core CPU; 1.29 at
+# batch 16. So on the T4 at batch 1 the controller saves almost nothing: end to end 26.7 FPS vs fixed YOLO11s 25.9, at
+# accuracy 0.9969 vs 0.9975. Whether it saves time on the edge depends on the Orin's own ratio (plan G7).
 operating_point: accuracy    # "accuracy" (default, below) or "efficiency" (efficiency_point)
 modes:
   reduced:  {model: yolo11n, cadence_frames: 2}   # only when both reduced_below values hold
