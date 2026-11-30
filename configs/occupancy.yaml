@@ -29,7 +29,11 @@ detector:
   conf_threshold: 0.05       # floor of the cached detections; the slot decision uses decision.score_threshold
   nms_iou: 0.7
   imgsz: 640
-# STILL FROM THE EARLIER 10%-SUBSET RUN (replaced after the full-data notebook 13 run):
-# End-to-end check (notebook 13, test, inside AdaptivePark, cost@5 per 1000 decisions): nb07 rule 8.57 -> deployed
-# rule (isotonic + asymmetric filter) 7.54. The two parts are redundant rather than additive: isotonic alone 7.56,
-# filter alone 7.48 (differences within bootstrap noise; deployed rule kept as chosen on val).
+# End-to-end check (notebook 13, full-data run evl-20261130-172811-ad22a6, test, inside AdaptivePark, accuracy point),
+# cost@5 per 1000 decisions / macro-F1 / FV / FO:
+#   nb07 rule 6.66 / .9974 / 251 / 384     deployed (isotonic + asymmetric filter) 6.16 / .9967 / 179 / 621
+#   isotonic only 6.25 / .9968 / 191 / 583  filter only (nb07 threshold) 5.77 / .9975 / 200 / 419
+# The two parts do not add up: on test, filter only is cheaper than the combination. The cost gain of deployed over
+# nb07 is within bootstrap noise (-0.50 [-1.71, +0.25]); its macro-F1 loss is not (-0.0007 [-0.0012, -0.0003]).
+# The deployed rule is kept as fixed before test; switching to filter only now would be choosing on test.
+# Val, deployed vs nb07 rule: n 11.02 -> 8.47, s 7.92 -> 7.07, AdaptivePark 8.91 -> 7.22 (combination only).
