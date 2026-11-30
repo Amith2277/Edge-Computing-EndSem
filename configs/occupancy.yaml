@@ -1,7 +1,6 @@
 # Vehicle-to-slot association and cost-sensitive decision. Values chosen on validation only, frozen before test.
-# association and score_threshold: notebook 07, models trained on the whole train split (val = 2304 images /
-# 205,291 slot observations; test acc n 0.9969, s 0.9978). The calibration and cost notes below are still from the
-# earlier 10%-subset run of notebook 11 and are replaced after its full-data re-run.
+# All from runs on models trained on the whole train split (val = 2304 images / 205,291 slot observations):
+# association and score_threshold: notebook 07 (test acc n 0.9969, s 0.9978); calibration and cost: notebook 11.
 association:
   method: box_iou            # "box_iou" | "intersection_over_slot" | "center_in_polygon" (all three within 0.0012 val macro-F1)
   threshold: 0.2             # box-polygon IoU a detection needs to support a slot
@@ -15,21 +14,22 @@ decision:
     yolo11s: 0.25
   cost_false_vacant: 5       # C_FV: deployment choice (2026-11-25): a false vacant sends a driver to a full slot.
   cost_false_occupied: 1     # C_FO  Not a measured cost; notebook 11 reports ratios 0.5-20.
-  probability_threshold: 0.1667   # = C_FO / (C_FO + C_FV); test score equivalents n 0.113, s 0.050
-  # test at ratio 5 (per 1000 decisions): n 9.40 -> 8.19 (FV 343 -> 238), s 8.22 -> 7.01 (FV 329 -> 215)
+  probability_threshold: 0.1667   # = C_FO / (C_FO + C_FV); test score equivalents n 0.098, s 0.075
+  # test at ratio 5 (per 1000 decisions): n 7.83 -> 7.60 (FV 292 -> 224), s 5.22 -> 4.70 (FV 188 -> 136)
   # (occupied if P(O) > C_FO / (C_FO + C_FV) when calibrated)
-  calibration:               # notebook 11 full run 2026-11-24 (run cst-20261124-174633-178122)
+  calibration:               # notebook 11 full-data run (run cst-20261130-161007-5c6c73)
     method: isotonic         # chosen by val cross-fitted log loss over Platt for both models
     params: artifacts/cost_sensitive/cost_sensitive_record.json   # calibration.<model>.params.isotonic (step function)
-    # test ECE: n 0.0006, s 0.0011 (raw score 0.060 / 0.056); worst site CNRPark-EXT 0.007 / 0.008
+    # test ECE: n 0.0007, s 0.0007 (raw score 0.051 / 0.040); worst site CNRPark-EXT 0.005 / 0.006
   # With isotonic P(O) and the Bayes threshold, the decision equals the val cost-minimising score threshold
-  # (same FV / FO on test within a few slots). Score equivalents on test (n / s): ratio 1 -> 0.235 / 0.20,
-  # 2 -> 0.15 / 0.14, 5 -> 0.11 / 0.05, >= 10 -> 0.05 / 0.05 (= any supporting detection; the FV floor is then
-  # occupied slots with no detection at all: n 182, s 215 on test).
+  # (same FV / FO on test within a few slots). Score equivalents on test (n / s): ratio 1 -> 0.33 / 0.38,
+  # 2 -> 0.21 / 0.17, 5 -> 0.098 / 0.075, >= 10 -> about 0.05 (= almost any supporting detection; the FV floor is then
+  # mostly occupied slots with no detection at all: n 190, s 131 on test at ratio 20).
 detector:
   conf_threshold: 0.05       # floor of the cached detections; the slot decision uses decision.score_threshold
   nms_iou: 0.7
   imgsz: 640
+# STILL FROM THE EARLIER 10%-SUBSET RUN (replaced after the full-data notebook 13 run):
 # End-to-end check (notebook 13, test, inside AdaptivePark, cost@5 per 1000 decisions): nb07 rule 8.57 -> deployed
 # rule (isotonic + asymmetric filter) 7.54. The two parts are redundant rather than additive: isotonic alone 7.56,
 # filter alone 7.48 (differences within bootstrap noise; deployed rule kept as chosen on val).
