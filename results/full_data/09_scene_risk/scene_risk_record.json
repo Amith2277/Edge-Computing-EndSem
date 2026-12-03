@@ -1,0 +1,494 @@
+{
+  "run_id": "scn-20261130-095109-46f465",
+  "config_hash": "3da580c0b363",
+  "smoke_test": false,
+  "dataset_split_hash": "e55166f79393dda0",
+  "notebook07_run_id": "occ-20261130-093652-9e07cc",
+  "feedback_model": "yolo11n",
+  "score_thresholds": {
+    "yolo11n": 0.275,
+    "yolo11s": 0.25
+  },
+  "difficulty": {
+    "features": [
+      "brightness",
+      "motion",
+      "confidence",
+      "density",
+      "occlusion",
+      "instability"
+    ],
+    "weights": {
+      "brightness": 0.0,
+      "motion": 0.1,
+      "confidence": 0.4,
+      "density": 0.0,
+      "occlusion": 0.5,
+      "instability": 0.0
+    },
+    "scales": {
+      "motion": 0.13994289577007296,
+      "occlusion": 0.23011897227793038
+    },
+    "objective": "val capture AUC of slots YOLO11n wrong and YOLO11s right",
+    "val": [
+      {
+        "weights": "tuned",
+        "B": 0.0,
+        "M": 0.1,
+        "C": 0.4,
+        "V": 0.0,
+        "O": 0.5,
+        "S": 0.0,
+        "val_capture_auc": 0.7707,
+        "val_top10%": 0.3147,
+        "val_top20%": 0.544,
+        "val_top30%": 0.7147,
+        "val_spearman_vs_fixable": 0.3341,
+        "val_spearman_vs_n_errors": 0.3985
+      },
+      {
+        "weights": "equal",
+        "B": 0.17,
+        "M": 0.17,
+        "C": 0.17,
+        "V": 0.17,
+        "O": 0.17,
+        "S": 0.17,
+        "val_capture_auc": 0.6518,
+        "val_top10%": 0.1813,
+        "val_top20%": 0.3413,
+        "val_top30%": 0.4747,
+        "val_spearman_vs_fixable": 0.1826,
+        "val_spearman_vs_n_errors": 0.1865
+      },
+      {
+        "weights": "only B",
+        "B": 1.0,
+        "M": 0.0,
+        "C": 0.0,
+        "V": 0.0,
+        "O": 0.0,
+        "S": 0.0,
+        "val_capture_auc": 0.4315,
+        "val_top10%": 0.0427,
+        "val_top20%": 0.0987,
+        "val_top30%": 0.1707,
+        "val_spearman_vs_fixable": -0.0627,
+        "val_spearman_vs_n_errors": -0.0826
+      },
+      {
+        "weights": "only M",
+        "B": 0.0,
+        "M": 1.0,
+        "C": 0.0,
+        "V": 0.0,
+        "O": 0.0,
+        "S": 0.0,
+        "val_capture_auc": 0.6528,
+        "val_top10%": 0.176,
+        "val_top20%": 0.3493,
+        "val_top30%": 0.4667,
+        "val_spearman_vs_fixable": 0.1843,
+        "val_spearman_vs_n_errors": 0.226
+      },
+      {
+        "weights": "only C",
+        "B": 0.0,
+        "M": 0.0,
+        "C": 1.0,
+        "V": 0.0,
+        "O": 0.0,
+        "S": 0.0,
+        "val_capture_auc": 0.7318,
+        "val_top10%": 0.2027,
+        "val_top20%": 0.5093,
+        "val_top30%": 0.6453,
+        "val_spearman_vs_fixable": 0.2884,
+        "val_spearman_vs_n_errors": 0.3493
+      },
+      {
+        "weights": "only V",
+        "B": 0.0,
+        "M": 0.0,
+        "C": 0.0,
+        "V": 1.0,
+        "O": 0.0,
+        "S": 0.0,
+        "val_capture_auc": 0.5808,
+        "val_top10%": 0.1707,
+        "val_top20%": 0.1973,
+        "val_top30%": 0.24,
+        "val_spearman_vs_fixable": 0.0945,
+        "val_spearman_vs_n_errors": 0.0994
+      },
+      {
+        "weights": "only O",
+        "B": 0.0,
+        "M": 0.0,
+        "C": 0.0,
+        "V": 0.0,
+        "O": 1.0,
+        "S": 0.0,
+        "val_capture_auc": 0.7517,
+        "val_top10%": 0.3067,
+        "val_top20%": 0.5493,
+        "val_top30%": 0.704,
+        "val_spearman_vs_fixable": 0.3121,
+        "val_spearman_vs_n_errors": 0.3711
+      },
+      {
+        "weights": "only S",
+        "B": 0.0,
+        "M": 0.0,
+        "C": 0.0,
+        "V": 0.0,
+        "O": 0.0,
+        "S": 1.0,
+        "val_capture_auc": 0.6349,
+        "val_top10%": 0.1307,
+        "val_top20%": 0.288,
+        "val_top30%": 0.3787,
+        "val_spearman_vs_fixable": 0.1876,
+        "val_spearman_vs_n_errors": 0.2012
+      }
+    ],
+    "test": {
+      "tuned": {
+        "capture_auc": 0.678,
+        "top10%": 0.2994,
+        "top20%": 0.4162,
+        "top30%": 0.509,
+        "spearman_vs_fixable": 0.1899,
+        "spearman_vs_n_errors": 0.223
+      },
+      "equal": {
+        "capture_auc": 0.6407,
+        "top10%": 0.2126,
+        "top20%": 0.3413,
+        "top30%": 0.476,
+        "spearman_vs_fixable": 0.1628,
+        "spearman_vs_n_errors": 0.1939
+      },
+      "only B": {
+        "capture_auc": 0.5907,
+        "top10%": 0.1766,
+        "top20%": 0.3383,
+        "top30%": 0.476,
+        "spearman_vs_fixable": 0.0944,
+        "spearman_vs_n_errors": 0.1657
+      },
+      "only M": {
+        "capture_auc": 0.4976,
+        "top10%": 0.1018,
+        "top20%": 0.1796,
+        "top30%": 0.2575,
+        "spearman_vs_fixable": 0.0069,
+        "spearman_vs_n_errors": -0.0217
+      },
+      "only C": {
+        "capture_auc": 0.6414,
+        "top10%": 0.2784,
+        "top20%": 0.4551,
+        "top30%": 0.5539,
+        "spearman_vs_fixable": 0.1364,
+        "spearman_vs_n_errors": 0.114
+      },
+      "only V": {
+        "capture_auc": 0.5909,
+        "top10%": 0.0928,
+        "top20%": 0.1317,
+        "top30%": 0.3323,
+        "spearman_vs_fixable": 0.1194,
+        "spearman_vs_n_errors": 0.1395
+      },
+      "only O": {
+        "capture_auc": 0.6706,
+        "top10%": 0.2814,
+        "top20%": 0.4192,
+        "top30%": 0.515,
+        "spearman_vs_fixable": 0.1855,
+        "spearman_vs_n_errors": 0.234
+      },
+      "only S": {
+        "capture_auc": 0.6803,
+        "top10%": 0.2126,
+        "top20%": 0.3653,
+        "top30%": 0.521,
+        "spearman_vs_fixable": 0.2033,
+        "spearman_vs_n_errors": 0.2627
+      }
+    },
+    "groups_test": [
+      {
+        "group": "climate:cloudy",
+        "frames": 776,
+        "fixable": 18,
+        "mean_D": 0.128,
+        "capture_auc_tuned": 0.6609,
+        "capture_auc_equal": 0.6614,
+        "mean_B": 0.536,
+        "mean_M": 0.256,
+        "mean_C": 0.116,
+        "mean_V": 0.511,
+        "mean_O": 0.122,
+        "mean_S": 0.052
+      },
+      {
+        "group": "climate:overcast",
+        "frames": 183,
+        "fixable": 21,
+        "mean_D": 0.179,
+        "capture_auc_tuned": 0.6239,
+        "capture_auc_equal": 0.6416,
+        "mean_B": 0.627,
+        "mean_M": 0.234,
+        "mean_C": 0.126,
+        "mean_V": 0.776,
+        "mean_O": 0.211,
+        "mean_S": 0.195
+      },
+      {
+        "group": "climate:rainy",
+        "frames": 266,
+        "fixable": 56,
+        "mean_D": 0.179,
+        "capture_auc_tuned": 0.7736,
+        "capture_auc_equal": 0.6788,
+        "mean_B": 0.575,
+        "mean_M": 0.268,
+        "mean_C": 0.131,
+        "mean_V": 0.668,
+        "mean_O": 0.199,
+        "mean_S": 0.169
+      },
+      {
+        "group": "climate:sunny",
+        "frames": 1372,
+        "fixable": 239,
+        "mean_D": 0.156,
+        "capture_auc_tuned": 0.6229,
+        "capture_auc_equal": 0.5945,
+        "mean_B": 0.534,
+        "mean_M": 0.289,
+        "mean_C": 0.116,
+        "mean_V": 0.599,
+        "mean_O": 0.167,
+        "mean_S": 0.084
+      },
+      {
+        "group": "day_type:flagged",
+        "frames": 841,
+        "fixable": 24,
+        "mean_D": 0.099,
+        "capture_auc_tuned": 0.6442,
+        "capture_auc_equal": 0.4653,
+        "mean_B": 0.493,
+        "mean_M": 0.268,
+        "mean_C": 0.119,
+        "mean_V": 0.242,
+        "mean_O": 0.065,
+        "mean_S": 0.032
+      },
+      {
+        "group": "day_type:normal",
+        "frames": 1756,
+        "fixable": 310,
+        "mean_D": 0.177,
+        "capture_auc_tuned": 0.6208,
+        "capture_auc_equal": 0.5646,
+        "mean_B": 0.57,
+        "mean_M": 0.275,
+        "mean_C": 0.118,
+        "mean_V": 0.761,
+        "mean_O": 0.205,
+        "mean_S": 0.118
+      },
+      {
+        "group": "site:CNRPark-EXT",
+        "frames": 530,
+        "fixable": 97,
+        "mean_D": 0.187,
+        "capture_auc_tuned": 0.7148,
+        "capture_auc_equal": 0.6025,
+        "mean_B": 0.609,
+        "mean_M": 0.291,
+        "mean_C": 0.132,
+        "mean_V": 0.787,
+        "mean_O": 0.211,
+        "mean_S": 0.225
+      },
+      {
+        "group": "site:PUCPR",
+        "frames": 902,
+        "fixable": 139,
+        "mean_D": 0.166,
+        "capture_auc_tuned": 0.6312,
+        "capture_auc_equal": 0.587,
+        "mean_B": 0.474,
+        "mean_M": 0.278,
+        "mean_C": 0.119,
+        "mean_V": 0.438,
+        "mean_O": 0.187,
+        "mean_S": 0.049
+      },
+      {
+        "group": "site:UFPR04",
+        "frames": 517,
+        "fixable": 8,
+        "mean_D": 0.128,
+        "capture_auc_tuned": 0.654,
+        "capture_auc_equal": 0.8034,
+        "mean_B": 0.462,
+        "mean_M": 0.297,
+        "mean_C": 0.143,
+        "mean_V": 0.497,
+        "mean_O": 0.103,
+        "mean_S": 0.048
+      },
+      {
+        "group": "site:UFPR05",
+        "frames": 648,
+        "fixable": 90,
+        "mean_D": 0.122,
+        "capture_auc_tuned": 0.6684,
+        "capture_auc_equal": 0.7255,
+        "mean_B": 0.659,
+        "mean_M": 0.233,
+        "mean_C": 0.093,
+        "mean_V": 0.727,
+        "mean_O": 0.127,
+        "mean_S": 0.078
+      }
+    ]
+  },
+  "slot_risk": {
+    "components": [
+      "uncertainty",
+      "delta",
+      "age",
+      "occlusion"
+    ],
+    "weights": {
+      "uncertainty": 0.0,
+      "delta": 0.8,
+      "age": 0.1,
+      "occlusion": 0.1
+    },
+    "max_age_s_for_A": 1800.0,
+    "objective": "val slot ROC AUC of reuse errors",
+    "val": [
+      {
+        "weights": "tuned",
+        "U": 0.0,
+        "Delta": 0.8,
+        "A": 0.1,
+        "O": 0.1,
+        "val_slot_auc": 0.6824
+      },
+      {
+        "weights": "equal",
+        "U": 0.25,
+        "Delta": 0.25,
+        "A": 0.25,
+        "O": 0.25,
+        "val_slot_auc": 0.6624
+      },
+      {
+        "weights": "only U",
+        "U": 1.0,
+        "Delta": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "val_slot_auc": 0.4999
+      },
+      {
+        "weights": "only Delta",
+        "U": 0.0,
+        "Delta": 1.0,
+        "A": 0.0,
+        "O": 0.0,
+        "val_slot_auc": 0.5528
+      },
+      {
+        "weights": "only A",
+        "U": 0.0,
+        "Delta": 0.0,
+        "A": 1.0,
+        "O": 0.0,
+        "val_slot_auc": 0.5732
+      },
+      {
+        "weights": "only O",
+        "U": 0.0,
+        "Delta": 0.0,
+        "A": 0.0,
+        "O": 1.0,
+        "val_slot_auc": 0.5535
+      }
+    ],
+    "test": {
+      "tuned": 0.7051,
+      "equal": 0.689,
+      "only U": 0.4879,
+      "only Delta": 0.545,
+      "only A": 0.603,
+      "only O": 0.58
+    },
+    "aggregation": {
+      "method": "topk_mean",
+      "k": 10
+    },
+    "aggregation_val": [
+      {
+        "aggregation": "max",
+        "method": "max",
+        "val_capture_auc": 0.6986,
+        "val_top10%": 0.2041,
+        "val_top20%": 0.34,
+        "val_top30%": 0.5104
+      },
+      {
+        "aggregation": "topk_mean k=3",
+        "method": "topk_mean",
+        "k": 3,
+        "val_capture_auc": 0.752,
+        "val_top10%": 0.2418,
+        "val_top20%": 0.5057,
+        "val_top30%": 0.6854
+      },
+      {
+        "aggregation": "topk_mean k=5",
+        "method": "topk_mean",
+        "k": 5,
+        "val_capture_auc": 0.7637,
+        "val_top10%": 0.3388,
+        "val_top20%": 0.5404,
+        "val_top30%": 0.6815
+      },
+      {
+        "aggregation": "topk_mean k=10",
+        "method": "topk_mean",
+        "k": 10,
+        "val_capture_auc": 0.7651,
+        "val_top10%": 0.3266,
+        "val_top20%": 0.5317,
+        "val_top30%": 0.6829
+      }
+    ],
+    "aggregation_test": {
+      "max": 0.6794,
+      "topk_mean k=3": 0.7312,
+      "topk_mean k=5": 0.745,
+      "topk_mean k=10": 0.7478
+    }
+  },
+  "cross_checks_test": {
+    "global_R_vs_fixable_capture_auc": 0.725,
+    "D_vs_reuse_errors_capture_auc": 0.6349
+  },
+  "instability_frames": 3,
+  "grid_step": 0.1,
+  "timing": "B, M from the current image; C, V, O, S and every R component from the previous processed frame",
+  "limitation": "frames 5 min (PKLot) / 30 min (CNRPark-EXT) apart; A is nearly constant per camera when every frame is processed"
+}

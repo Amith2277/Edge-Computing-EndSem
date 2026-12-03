@@ -1,0 +1,38 @@
+{
+  "notebook": "07_slot_occupancy",
+  "run_id": "occ-20261130-093652-9e07cc",
+  "state": "COMPLETE",
+  "config_hash": "20d78f15b2f5",
+  "message": "smoke=False models=['yolo11n', 'yolo11s'] missing=[]",
+  "updated_utc": "2026-11-30T09:41:26Z",
+  "extra": {
+    "yolo11n": {
+      "chosen_on_val": {
+        "method": "box_iou",
+        "exclusive": true,
+        "overlap_thr": 0.2,
+        "conf_thr": 0.275,
+        "macro_f1": 0.996,
+        "accuracy": 0.996,
+        "false_vacant_rate": 0.0034,
+        "false_occupied_rate": 0.0047
+      },
+      "test_accuracy": 0.9969,
+      "test_macro_f1": 0.9969
+    },
+    "yolo11s": {
+      "chosen_on_val": {
+        "method": "box_iou",
+        "exclusive": true,
+        "overlap_thr": 0.2,
+        "conf_thr": 0.25,
+        "macro_f1": 0.9969,
+        "accuracy": 0.9969,
+        "false_vacant_rate": 0.0024,
+        "false_occupied_rate": 0.004
+      },
+      "test_accuracy": 0.9978,
+      "test_macro_f1": 0.9978
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "notebook": "14_edge_benchmark_kaggle",
+  "run_id": "bmk-20261130-175837-b2bce7",
+  "state": "COMPLETE",
+  "config_hash": "c6a87180e310",
+  "message": "smoke=False",
+  "updated_utc": "2026-11-30T18:27:59Z",
+  "extra": {
+    "label": "Kaggle Tesla T4 / Intel(R) Xeon(R) CPU @ 2.00GHz (4 cores) - NOT Jetson",
+    "ratio": {
+      "gpu_fp16_b1": 1.008,
+      "gpu_fp32_b1": 1.071,
+      "gpu_fp16_b16": 1.287,
+      "cpu_fp32_b1": 2.143
+    },
+    "pipeline_fps": {
+      "fixed_n | live": 25.6,
+      "fixed_s | live": 25.9,
+      "adaptive | live": 26.7,
+      "adaptive | cached nb07 detections": 57.6
+    }
+  }
+}

@@ -1,0 +1,791 @@
+{
+  "run_id": "bmk-20261130-175837-b2bce7",
+  "config_hash": "c6a87180e310",
+  "smoke_test": false,
+  "dataset_split_hash": "e55166f79393dda0",
+  "hardware": {
+    "platform": "Kaggle",
+    "gpu": "Tesla T4",
+    "gpu_count": 1,
+    "driver": "580.178.04",
+    "cuda": "13.0",
+    "torch": "2.11.0+cu130",
+    "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "cpu_cores": 4,
+    "python": "3.13.16",
+    "ultralytics": "8.3.40"
+  },
+  "label": "Kaggle Tesla T4 / Intel(R) Xeon(R) CPU @ 2.00GHz (4 cores) - NOT Jetson",
+  "NOT_JETSON": "Kaggle measurements; the Orin benchmark (plan G7) replaces them for every edge claim",
+  "weights_sha256": {
+    "yolo11n": "826522fcfbd48f38f77e4ea5b8f432dfb488fa1f3f3795a4e7c62cc069a3ef8b",
+    "yolo11s": "fbd730f533e347e172c6d6373603a908b6c3f15a784639e44800f930a656b6c3"
+  },
+  "settings": {
+    "warmup": 30,
+    "iters": {
+      "gpu": 300,
+      "cpu": 40
+    },
+    "images": 2597,
+    "batch_big": 16,
+    "conf": 0.05,
+    "nms_iou": 0.7,
+    "imgsz": {
+      "yolo11n": 640,
+      "yolo11s": 640
+    }
+  },
+  "model_latency": [
+    {
+      "model": "yolo11n",
+      "device": "cuda:0",
+      "precision": "fp16",
+      "batch": 1,
+      "imgsz": 640,
+      "call_ms": {
+        "p50": 12.423,
+        "p90": 13.097,
+        "p95": 13.581,
+        "p99": 18.011,
+        "mean": 12.879,
+        "n": 300
+      },
+      "per_image_ms": {
+        "p50": 12.423,
+        "p90": 13.097,
+        "p95": 13.581,
+        "p99": 18.011,
+        "mean": 12.879,
+        "n": 300
+      },
+      "fps_images": 77.6,
+      "ultralytics_stage_ms_per_image": {
+        "preprocess": 2.27,
+        "inference": 8.742,
+        "postprocess": 1.148
+      },
+      "gpu_peak_mem_mib": 68.8,
+      "nvidia_smi": {
+        "samples": 19,
+        "power_w_mean": 29.7,
+        "power_w_max": 31.5,
+        "temp_c_max": 40.0,
+        "sm_clock_mhz_median": 795.0,
+        "util_pct_mean": 32.3,
+        "mem_used_mib_max": 267.0
+      },
+      "warmup": 30,
+      "label": "Kaggle Tesla T4 / Intel(R) Xeon(R) CPU @ 2.00GHz (4 cores) - NOT Jetson",
+      "energy_j_per_image_board": 0.3825
+    },
+    {
+      "model": "yolo11s",
+      "device": "cuda:0",
+      "precision": "fp16",
+      "batch": 1,
+      "imgsz": 640,
+      "call_ms": {
+        "p50": 12.519,
+        "p90": 13.087,
+        "p95": 13.265,
+        "p99": 14.972,
+        "mean": 12.592,
+        "n": 300
+      },
+      "per_image_ms": {
+        "p50": 12.519,
+        "p90": 13.087,
+        "p95": 13.265,
+        "p99": 14.972,
+        "mean": 12.592,
+        "n": 300
+      },
+      "fps_images": 79.4,
+      "ultralytics_stage_ms_per_image": {
+        "preprocess": 2.26,
+        "inference": 8.854,
+        "postprocess": 1.115
+      },
+      "gpu_peak_mem_mib": 95.2,
+      "nvidia_smi": {
+        "samples": 19,
+        "power_w_mean": 35.9,
+        "power_w_max": 38.1,
+        "temp_c_max": 41.0,
+        "sm_clock_mhz_median": 1110.0,
+        "util_pct_mean": 40.3,
+        "mem_used_mib_max": 283.0
+      },
+      "warmup": 30,
+      "label": "Kaggle Tesla T4 / Intel(R) Xeon(R) CPU @ 2.00GHz (4 cores) - NOT Jetson",
+      "energy_j_per_image_board": 0.4521
+    },
+    {
+      "model": "yolo11n",
+      "device": "cuda:0",
+      "precision": "fp32",
+      "batch": 1,
+      "imgsz": 640,
+      "call_ms": {
+        "p50": 10.865,
+        "p90": 11.473,
+        "p95": 12.406,
+        "p99": 16.966,
+        "mean": 11.087,
+        "n": 300
+      },
+      "per_image_ms": {
+        "p50": 10.865,
+        "p90": 11.473,
+        "p95": 12.406,
+        "p99": 16.966,
+        "mean": 11.087,
+        "n": 300
+      },
+      "fps_images": 90.2,
+      "ultralytics_stage_ms_per_image": {
+        "preprocess": 2.255,
+        "inference": 7.267,
+        "postprocess": 1.059
+      },
+      "gpu_peak_mem_mib": 107.4,
+      "nvidia_smi": {
+        "samples": 17,
+        "power_w_mean": 42.6,
+        "power_w_max": 47.0,
+        "temp_c_max": 43.0,
+        "sm_clock_mhz_median": 1395.0,
+        "util_pct_mean": 39.9,
+        "mem_used_mib_max": 291.0
+      },
+      "warmup": 30,
+      "label": "Kaggle Tesla T4 / Intel(R) Xeon(R) CPU @ 2.00GHz (4 cores) - NOT Jetson",
+      "energy_j_per_image_board": 0.4723
+    },
+    {
+      "model": "yolo11s",
+      "device": "cuda:0",
+      "precision": "fp32",
+      "batch": 1,
+      "imgsz": 640,
+      "call_ms": {
+        "p50": 11.635,
+        "p90": 11.908,
+        "p95": 12.129,
+        "p99": 12.499,
+        "mean": 11.684,
+        "n": 300
+      },
+      "per_image_ms": {
+        "p50": 11.635,
+        "p90": 11.908,
+        "p95": 12.129,
+        "p99": 12.499,
+        "mean": 11.684,
+        "n": 300
+      },
+      "fps_images": 85.6,
+      "ultralytics_stage_ms_per_image": {
+        "preprocess": 2.213,
+        "inference": 8.106,
+        "postprocess": 1.056
+      },
+      "gpu_peak_mem_mib": 127.7,
+      "nvidia_smi": {
+        "samples": 17,
+        "power_w_mean": 69.9,
+        "power_w_max": 74.0,
+        "temp_c_max": 47.0,
+        "sm_clock_mhz_median": 1485.0,
+        "util_pct_mean": 71.0,
+        "mem_used_mib_max": 339.0
+      },
+      "warmup": 30,
+      "label": "Kaggle Tesla T4 / Intel(R) Xeon(R) CPU @ 2.00GHz (4 cores) - NOT Jetson",
+      "energy_j_per_image_board": 0.8167
+    },
+    {
+      "model": "yolo11n",
+      "device": "cuda:0",
+      "precision": "fp16",
+      "batch": 16,
+      "imgsz": 640,
+      "call_ms": {
+        "p50": 56.924,
+        "p90": 71.67,
+        "p95": 156.064,
+        "p99": 238.771,
+        "mean": 69.179,
+        "n": 30
+      },
+      "per_image_ms": {
+        "p50": 3.558,
+        "p90": 4.479,
+        "p95": 9.754,
+        "p99": 14.923,
+        "mean": 4.324,
+        "n": 30
+      },
+      "fps_images": 231.3,
+      "ultralytics_stage_ms_per_image": {
+        "preprocess": 1.555,
+        "inference": 1.095,
+        "postprocess": 0.848
+      },
+      "gpu_peak_mem_mib": 310.8,
+      "nvidia_smi": {
+        "samples": 10,
+        "power_w_mean": 50.3,
+        "power_w_max": 75.9,
+        "temp_c_max": 47.0,
+        "sm_clock_mhz_median": 1455.0,
+        "util_pct_mean": 32.6,
+        "mem_used_mib_max": 611.0
+      },
+      "warmup": 30,
+      "label": "Kaggle Tesla T4 / Intel(R) Xeon(R) CPU @ 2.00GHz (4 cores) - NOT Jetson",
+      "energy_j_per_image_board": 0.2175
+    },
+    {
+      "model": "yolo11s",
+      "device": "cuda:0",
+      "precision": "fp16",
+      "batch": 16,
+      "imgsz": 640,
+      "call_ms": {
+        "p50": 73.243,
+        "p90": 94.966,
+        "p95": 137.223,
+        "p99": 190.564,
+        "mean": 80.84,
+        "n": 30
+      },
+      "per_image_ms": {
+        "p50": 4.578,
+        "p90": 5.935,
+        "p95": 8.576,
+        "p99": 11.91,
+        "mean": 5.053,
+        "n": 30
+      },
+      "fps_images": 197.9,
+      "ultralytics_stage_ms_per_image": {
+        "preprocess": 1.545,
+        "inference": 2.113,
+        "postprocess": 0.853
+      },
+      "gpu_peak_mem_mib": 632.9,
+      "nvidia_smi": {
+        "samples": 12,
+        "power_w_mean": 64.2,
+        "power_w_max": 96.2,
+        "temp_c_max": 50.0,
+        "sm_clock_mhz_median": 1500.0,
+        "util_pct_mean": 49.6,
+        "mem_used_mib_max": 1201.0
+      },
+      "warmup": 30,
+      "label": "Kaggle Tesla T4 / Intel(R) Xeon(R) CPU @ 2.00GHz (4 cores) - NOT Jetson",
+      "energy_j_per_image_board": 0.3244
+    },
+    {
+      "model": "yolo11n",
+      "device": "cpu",
+      "precision": "fp32",
+      "batch": 1,
+      "imgsz": 640,
+      "call_ms": {
+        "p50": 79.099,
+        "p90": 80.259,
+        "p95": 80.413,
+        "p99": 82.111,
+        "mean": 78.984,
+        "n": 40
+      },
+      "per_image_ms": {
+        "p50": 79.099,
+        "p90": 80.259,
+        "p95": 80.413,
+        "p99": 82.111,
+        "mean": 78.984,
+        "n": 40
+      },
+      "fps_images": 12.7,
+      "ultralytics_stage_ms_per_image": {
+        "preprocess": 2.946,
+        "inference": 74.877,
+        "postprocess": 0.959
+      },
+      "gpu_peak_mem_mib": null,
+      "nvidia_smi": null,
+      "warmup": 30,
+      "label": "Kaggle Tesla T4 / Intel(R) Xeon(R) CPU @ 2.00GHz (4 cores) - NOT Jetson"
+    },
+    {
+      "model": "yolo11s",
+      "device": "cpu",
+      "precision": "fp32",
+      "batch": 1,
+      "imgsz": 640,
+      "call_ms": {
+        "p50": 169.481,
+        "p90": 175.241,
+        "p95": 181.792,
+        "p99": 194.603,
+        "mean": 170.67,
+        "n": 40
+      },
+      "per_image_ms": {
+        "p50": 169.481,
+        "p90": 175.241,
+        "p95": 181.792,
+        "p99": 194.603,
+        "mean": 170.67,
+        "n": 40
+      },
+      "fps_images": 5.9,
+      "ultralytics_stage_ms_per_image": {
+        "preprocess": 2.53,
+        "inference": 165.386,
+        "postprocess": 0.923
+      },
+      "gpu_peak_mem_mib": null,
+      "nvidia_smi": null,
+      "warmup": 30,
+      "label": "Kaggle Tesla T4 / Intel(R) Xeon(R) CPU @ 2.00GHz (4 cores) - NOT Jetson"
+    }
+  ],
+  "latency_ratio_s_over_n": {
+    "gpu_fp16_b1": 1.008,
+    "gpu_fp32_b1": 1.071,
+    "gpu_fp16_b16": 1.287,
+    "cpu_fp32_b1": 2.143
+  },
+  "onnx": {
+    "yolo11n": {
+      "status": "OK",
+      "file": "/kaggle/working/artifacts/benchmark_kaggle/onnx/yolo11n/best.onnx",
+      "sha256": "a91eb75cba3d8cacc3dd486b9a06e94be036efa65343d4abdc95102ffa3d6344",
+      "size_mb": 10.07,
+      "export_s": 5.6,
+      "opset": 12,
+      "images": 2597,
+      "box_match_share_mean": 0.9623,
+      "box_match_share_min": 0.0,
+      "box_match_share_at_operating_threshold": 0.9899,
+      "conf_abs_diff_max": 0.73754,
+      "coord_abs_diff_max_px": 124.979,
+      "onnxruntime_cpu_ms": {
+        "p50": 55.719,
+        "p90": 58.667,
+        "p95": 60.667,
+        "p99": 86.265,
+        "mean": 56.506,
+        "n": 2596
+      },
+      "pytorch_cpu_ms_same_images": {
+        "p50": 70.81,
+        "p90": 82.739,
+        "p95": 85.09,
+        "p99": 119.23,
+        "mean": 73.77,
+        "n": 2596
+      },
+      "label": "Kaggle Tesla T4 / Intel(R) Xeon(R) CPU @ 2.00GHz (4 cores) - NOT Jetson",
+      "onnxruntime": "1.32.0"
+    },
+    "yolo11s": {
+      "status": "OK",
+      "file": "/kaggle/working/artifacts/benchmark_kaggle/onnx/yolo11s/best.onnx",
+      "sha256": "f4a9d44adef717c52896a6070dde1cb31c4707de2d3c29300798273d50966fad",
+      "size_mb": 36.13,
+      "export_s": 1.9,
+      "opset": 12,
+      "images": 2597,
+      "box_match_share_mean": 0.9837,
+      "box_match_share_min": 0.0,
+      "box_match_share_at_operating_threshold": 0.9918,
+      "conf_abs_diff_max": 0.68733,
+      "coord_abs_diff_max_px": 93.667,
+      "onnxruntime_cpu_ms": {
+        "p50": 129.252,
+        "p90": 144.938,
+        "p95": 226.939,
+        "p99": 236.407,
+        "mean": 137.25,
+        "n": 2596
+      },
+      "pytorch_cpu_ms_same_images": {
+        "p50": 146.041,
+        "p90": 176.666,
+        "p95": 180.702,
+        "p99": 193.799,
+        "mean": 152.157,
+        "n": 2596
+      },
+      "label": "Kaggle Tesla T4 / Intel(R) Xeon(R) CPU @ 2.00GHz (4 cores) - NOT Jetson",
+      "onnxruntime": "1.32.0"
+    }
+  },
+  "pipeline": {
+    "fixed_n | live": {
+      "frames": 2597,
+      "total_ms": {
+        "p50": 37.955,
+        "p90": 47.29,
+        "p95": 50.664,
+        "p99": 53.829,
+        "mean": 39.072,
+        "n": 2597
+      },
+      "fps": 25.6,
+      "stage_mean_ms": {
+        "decode": 7.962,
+        "scene": 4.625,
+        "decide": 0.412,
+        "detect": 20.735,
+        "associate": 4.797,
+        "update": 0.136,
+        "drift": 0.404
+      },
+      "detect_ms_executed_frames": {
+        "p50": 20.603,
+        "p90": 21.651,
+        "p95": 22.241,
+        "p99": 24.119,
+        "mean": 20.735,
+        "n": 2597
+      },
+      "calls": {
+        "yolo11n": 2597,
+        "yolo11s": 0
+      },
+      "skipped": 0,
+      "accuracy": 0.9959,
+      "drift_alert_frames": 0,
+      "label": "Kaggle Tesla T4 / Intel(R) Xeon(R) CPU @ 2.00GHz (4 cores) - NOT Jetson"
+    },
+    "fixed_s | live": {
+      "frames": 2597,
+      "total_ms": {
+        "p50": 37.508,
+        "p90": 46.669,
+        "p95": 49.659,
+        "p99": 53.093,
+        "mean": 38.55,
+        "n": 2597
+      },
+      "fps": 25.9,
+      "stage_mean_ms": {
+        "decode": 7.808,
+        "scene": 4.568,
+        "decide": 0.403,
+        "detect": 20.599,
+        "associate": 4.637,
+        "update": 0.133,
+        "drift": 0.403
+      },
+      "detect_ms_executed_frames": {
+        "p50": 20.453,
+        "p90": 21.569,
+        "p95": 22.053,
+        "p99": 25.394,
+        "mean": 20.599,
+        "n": 2597
+      },
+      "calls": {
+        "yolo11n": 0,
+        "yolo11s": 2597
+      },
+      "skipped": 0,
+      "accuracy": 0.9975,
+      "drift_alert_frames": 0,
+      "label": "Kaggle Tesla T4 / Intel(R) Xeon(R) CPU @ 2.00GHz (4 cores) - NOT Jetson"
+    },
+    "adaptive | live": {
+      "frames": 2597,
+      "total_ms": {
+        "p50": 37.678,
+        "p90": 46.828,
+        "p95": 50.016,
+        "p99": 52.725,
+        "mean": 37.39,
+        "n": 2597
+      },
+      "fps": 26.7,
+      "stage_mean_ms": {
+        "decode": 7.89,
+        "scene": 4.567,
+        "decide": 0.426,
+        "detect": 19.309,
+        "associate": 4.663,
+        "update": 0.126,
+        "drift": 0.407
+      },
+      "detect_ms_executed_frames": {
+        "p50": 20.456,
+        "p90": 21.498,
+        "p95": 21.977,
+        "p99": 23.807,
+        "mean": 20.594,
+        "n": 2435
+      },
+      "calls": {
+        "yolo11n": 1706,
+        "yolo11s": 729
+      },
+      "skipped": 162,
+      "accuracy": 0.9969,
+      "drift_alert_frames": 0,
+      "label": "Kaggle Tesla T4 / Intel(R) Xeon(R) CPU @ 2.00GHz (4 cores) - NOT Jetson"
+    },
+    "adaptive | cached nb07 detections": {
+      "frames": 2597,
+      "total_ms": {
+        "p50": 16.334,
+        "p90": 25.191,
+        "p95": 28.083,
+        "p99": 30.574,
+        "mean": 17.364,
+        "n": 2597
+      },
+      "fps": 57.6,
+      "stage_mean_ms": {
+        "decode": 7.285,
+        "scene": 4.616,
+        "decide": 0.394,
+        "detect": 0.012,
+        "associate": 4.542,
+        "update": 0.116,
+        "drift": 0.399
+      },
+      "detect_ms_executed_frames": {
+        "p50": 0.012,
+        "p90": 0.015,
+        "p95": 0.022,
+        "p99": 0.037,
+        "mean": 0.013,
+        "n": 2439
+      },
+      "calls": {
+        "yolo11n": 1713,
+        "yolo11s": 726
+      },
+      "skipped": 158,
+      "accuracy": 0.9967,
+      "drift_alert_frames": 0,
+      "label": "Kaggle Tesla T4 / Intel(R) Xeon(R) CPU @ 2.00GHz (4 cores) - NOT Jetson"
+    }
+  },
+  "pipeline_sequences": [
+    {
+      "camera": "CNRPark-EXT/camera5",
+      "frames": 20
+    },
+    {
+      "camera": "PKLot/PUCPR",
+      "frames": 150
+    },
+    {
+      "camera": "PKLot/UFPR04",
+      "frames": 83
+    },
+    {
+      "camera": "PKLot/UFPR05",
+      "frames": 147
+    },
+    {
+      "camera": "CNRPark-EXT/camera5",
+      "frames": 20
+    },
+    {
+      "camera": "PKLot/PUCPR",
+      "frames": 149
+    },
+    {
+      "camera": "PKLot/UFPR04",
+      "frames": 77
+    },
+    {
+      "camera": "PKLot/UFPR05",
+      "frames": 143
+    },
+    {
+      "camera": "CNRPark-EXT/camera5",
+      "frames": 20
+    },
+    {
+      "camera": "PKLot/PUCPR",
+      "frames": 154
+    },
+    {
+      "camera": "PKLot/UFPR04",
+      "frames": 156
+    },
+    {
+      "camera": "PKLot/UFPR05",
+      "frames": 146
+    },
+    {
+      "camera": "CNRPark-EXT/camera6",
+      "frames": 20
+    },
+    {
+      "camera": "PKLot/PUCPR",
+      "frames": 148
+    },
+    {
+      "camera": "PKLot/UFPR04",
+      "frames": 64
+    },
+    {
+      "camera": "PKLot/UFPR05",
+      "frames": 143
+    },
+    {
+      "camera": "CNRPark-EXT/camera4",
+      "frames": 18
+    },
+    {
+      "camera": "PKLot/PUCPR",
+      "frames": 160
+    },
+    {
+      "camera": "PKLot/UFPR04",
+      "frames": 137
+    },
+    {
+      "camera": "PKLot/UFPR05",
+      "frames": 69
+    },
+    {
+      "camera": "CNRPark-EXT/camera6",
+      "frames": 19
+    },
+    {
+      "camera": "PKLot/PUCPR",
+      "frames": 141
+    },
+    {
+      "camera": "CNRPark-EXT/camera4",
+      "frames": 19
+    },
+    {
+      "camera": "CNRPark-EXT/camera6",
+      "frames": 20
+    },
+    {
+      "camera": "CNRPark-EXT/camera4",
+      "frames": 20
+    },
+    {
+      "camera": "CNRPark-EXT/camera7",
+      "frames": 20
+    },
+    {
+      "camera": "CNRPark-EXT/camera3",
+      "frames": 19
+    },
+    {
+      "camera": "CNRPark-EXT/camera7",
+      "frames": 19
+    },
+    {
+      "camera": "CNRPark-EXT/camera3",
+      "frames": 19
+    },
+    {
+      "camera": "CNRPark-EXT/camera7",
+      "frames": 20
+    },
+    {
+      "camera": "CNRPark-EXT/camera3",
+      "frames": 20
+    },
+    {
+      "camera": "CNRPark-EXT/camera8",
+      "frames": 20
+    },
+    {
+      "camera": "CNRPark-EXT/camera2",
+      "frames": 19
+    },
+    {
+      "camera": "CNRPark-EXT/camera8",
+      "frames": 19
+    },
+    {
+      "camera": "CNRPark-EXT/camera2",
+      "frames": 19
+    },
+    {
+      "camera": "CNRPark-EXT/camera8",
+      "frames": 19
+    },
+    {
+      "camera": "CNRPark-EXT/camera2",
+      "frames": 21
+    },
+    {
+      "camera": "CNRPark-EXT/camera9",
+      "frames": 21
+    },
+    {
+      "camera": "CNRPark-EXT/camera1",
+      "frames": 19
+    },
+    {
+      "camera": "CNRPark-EXT/camera9",
+      "frames": 20
+    },
+    {
+      "camera": "CNRPark-EXT/camera1",
+      "frames": 19
+    },
+    {
+      "camera": "CNRPark-EXT/camera9",
+      "frames": 20
+    },
+    {
+      "camera": "CNRPark-EXT/camera1",
+      "frames": 21
+    }
+  ],
+  "pipeline_parity_live_vs_cached": {
+    "frames": 2597,
+    "same_model_choice": 0.9915,
+    "same_slot_state": 0.99987
+  },
+  "derived_compute": {
+    "basis": "GPU FP16 batch 1 median per-image latency",
+    "yolo11n_ms": 12.423,
+    "yolo11s_ms": 12.519,
+    "ratio_batch1": 1.008,
+    "ratio_used_in_nb10_nb13": 2.48,
+    "strategies": {
+      "fixed YOLO11n": {
+        "detector_ms_per_frame": 12.423,
+        "relative_to_fixed_n": 1.0,
+        "compute_units_nb10": 1.0
+      },
+      "fixed YOLO11s": {
+        "detector_ms_per_frame": 12.519,
+        "relative_to_fixed_n": 1.008,
+        "compute_units_nb10": 2.48
+      },
+      "AdaptivePark (accuracy point)": {
+        "detector_ms_per_frame": 11.694,
+        "relative_to_fixed_n": 0.941,
+        "compute_units_nb10": 1.3529
+      },
+      "AdaptivePark (efficiency point)": {
+        "detector_ms_per_frame": 10.967,
+        "relative_to_fixed_n": 0.883,
+        "compute_units_nb10": 1.1504
+      }
+    }
+  },
+  "energy_note": "energy_j_per_image_board = nvidia-smi board power x latency on a shared Kaggle GPU; includes idle power; not a Jetson energy figure",
+  "limitation": "shared cloud machine; timings vary between sessions; TensorRT not built (Orin only)"
+}

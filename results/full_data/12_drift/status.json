@@ -1,0 +1,26 @@
+{
+  "notebook": "12_drift_monitoring",
+  "run_id": "drf-20261130-163601-a2935a",
+  "state": "COMPLETE",
+  "config_hash": "dada05a0d59d",
+  "message": "smoke=False",
+  "updated_utc": "2026-11-30T17:20:02Z",
+  "extra": {
+    "test": "median_shift",
+    "test_alert_rate_drifted": {
+      "none": 0.0,
+      "dark_mild": 0.625,
+      "dark_strong": 0.625,
+      "haze_mild": 0.315,
+      "haze_strong": 0.414,
+      "blur_mild": 0.0,
+      "blur_strong": 0.048,
+      "noise_mild": 0.0,
+      "noise_strong": 0.0,
+      "jpeg_mild": 0.0,
+      "jpeg_strong": 0.148,
+      "shift_mild": 0.0,
+      "shift_strong": 0.001
+    }
+  }
+}

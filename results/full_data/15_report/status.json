@@ -1,0 +1,12 @@
+{
+  "notebook": "15_final_results_and_report",
+  "run_id": "rep-20261130-184551-a70012",
+  "state": "COMPLETE",
+  "config_hash": "bcc277bc936c",
+  "message": "PARTIAL",
+  "updated_utc": "2026-11-30T18:46:05Z",
+  "extra": {
+    "failed_checks": 0,
+    "missing": []
+  }
+}

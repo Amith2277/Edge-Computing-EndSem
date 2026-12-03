@@ -1,0 +1,2241 @@
+{
+ "run_id": "rep-20261130-184551-a70012",
+ "config_hash": "bcc277bc936c",
+ "commit": "e8c71042714de0dc7178cb98a59fe00486a808fc 2026-12-01T00:04:18+05:30 Batch-1 cost ratio note from the full-data notebook 14 run (Kaggle, not Jetson)",
+ "status": {
+  "state": "PARTIAL",
+  "missing_records": [],
+  "failed_checks": [],
+  "gaps": [
+   "Jetson AGX Orin deployment and measurements (plan G)",
+   "FastAPI backend (plan H1)",
+   "dashboard (plan H2)",
+   "Orin scripts (plan G1-G8)"
+  ]
+ },
+ "checks": [
+  {
+   "check": "split present (notebook 03)",
+   "result": "PASS",
+   "detail": "/kaggle/input/notebooks/amith23263/03-prepare-splits-and-data/artifacts/splits/split_info.json"
+  },
+  {
+   "check": "split status COMPLETE",
+   "result": "PASS",
+   "detail": "split-20261129-172530-5555e2"
+  },
+  {
+   "check": "train:yolo11n present (notebook 04)",
+   "result": "PASS",
+   "detail": "/kaggle/input/notebooks/amith23263/04-train-yolo11n-not-smoked/artifacts/train/yolo11n_f1.0/training_record.json"
+  },
+  {
+   "check": "train:yolo11n is a full run",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "train:yolo11n status COMPLETE",
+   "result": "PASS",
+   "detail": "yolo11n-20261129-174650-9b0a4d"
+  },
+  {
+   "check": "train:yolo11s present (notebook 05)",
+   "result": "PASS",
+   "detail": "/kaggle/input/notebooks/amith23263/05-train-yolo11s-not-smoked/artifacts/train/yolo11s_f1.0/training_record.json"
+  },
+  {
+   "check": "train:yolo11s is a full run",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "train:yolo11s status COMPLETE",
+   "result": "PASS",
+   "detail": "yolo11s-20261129-200854-7d1172"
+  },
+  {
+   "check": "det:yolo11n present (notebook 06)",
+   "result": "PASS",
+   "detail": "/kaggle/input/notebooks/amith23263/06-eval-detection-not-smoked/artifacts/eval_det/yolo11n/eval_record.json"
+  },
+  {
+   "check": "det:yolo11n is a full run",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "det:yolo11n status COMPLETE",
+   "result": "PASS",
+   "detail": "evaldet-20261130-054609-c01d48"
+  },
+  {
+   "check": "occ:yolo11n present (notebook 07)",
+   "result": "PASS",
+   "detail": "/kaggle/input/notebooks/amith23263/07-slot-occupancy-not-smoked/artifacts/occupancy/occupancy_record_yolo11n.json"
+  },
+  {
+   "check": "occ:yolo11n is a full run",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "occ:yolo11n status COMPLETE",
+   "result": "PASS",
+   "detail": "occ-20261130-093652-9e07cc"
+  },
+  {
+   "check": "tmp:yolo11n present (notebook 08)",
+   "result": "PASS",
+   "detail": "/kaggle/input/notebooks/amith23263/08-temporal-validation/artifacts/temporal/temporal_record_yolo11n.json"
+  },
+  {
+   "check": "tmp:yolo11n is a full run",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "tmp:yolo11n status COMPLETE",
+   "result": "PASS",
+   "detail": "tmp-20261130-094727-a1a4eb"
+  },
+  {
+   "check": "det:yolo11s present (notebook 06)",
+   "result": "PASS",
+   "detail": "/kaggle/input/notebooks/amith23263/06-eval-detection-not-smoked/artifacts/eval_det/yolo11s/eval_record.json"
+  },
+  {
+   "check": "det:yolo11s is a full run",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "det:yolo11s status COMPLETE",
+   "result": "PASS",
+   "detail": "evaldet-20261130-054609-c01d48"
+  },
+  {
+   "check": "occ:yolo11s present (notebook 07)",
+   "result": "PASS",
+   "detail": "/kaggle/input/notebooks/amith23263/07-slot-occupancy-not-smoked/artifacts/occupancy/occupancy_record_yolo11s.json"
+  },
+  {
+   "check": "occ:yolo11s is a full run",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "occ:yolo11s status COMPLETE",
+   "result": "PASS",
+   "detail": "occ-20261130-093652-9e07cc"
+  },
+  {
+   "check": "tmp:yolo11s present (notebook 08)",
+   "result": "PASS",
+   "detail": "/kaggle/input/notebooks/amith23263/08-temporal-validation/artifacts/temporal/temporal_record_yolo11s.json"
+  },
+  {
+   "check": "tmp:yolo11s is a full run",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "tmp:yolo11s status COMPLETE",
+   "result": "PASS",
+   "detail": "tmp-20261130-094727-a1a4eb"
+  },
+  {
+   "check": "scene present (notebook 09)",
+   "result": "PASS",
+   "detail": "/kaggle/input/notebooks/amith23263/09-scene-difficulty-and-slot-risk/artifacts/scene_risk/scene_risk_record.json"
+  },
+  {
+   "check": "scene is a full run",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "scene status COMPLETE",
+   "result": "PASS",
+   "detail": "scn-20261130-095109-46f465"
+  },
+  {
+   "check": "ctl present (notebook 10)",
+   "result": "PASS",
+   "detail": "/kaggle/input/notebooks/amith23263/10-adaptive-controller-experiments/artifacts/controller/controller_record.json"
+  },
+  {
+   "check": "ctl is a full run",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "ctl status COMPLETE",
+   "result": "PASS",
+   "detail": "ctl-20261130-161619-a743b4"
+  },
+  {
+   "check": "cost present (notebook 11)",
+   "result": "PASS",
+   "detail": "/kaggle/input/notebooks/amith23263/11-cost-sensitive-occupancy-and-calibration/artifacts/cost_sensitive/cost_sensitive_record.json"
+  },
+  {
+   "check": "cost is a full run",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "cost status COMPLETE",
+   "result": "PASS",
+   "detail": "cst-20261130-161007-5c6c73"
+  },
+  {
+   "check": "drift present (notebook 12)",
+   "result": "PASS",
+   "detail": "/kaggle/input/notebooks/amith23263/12-drift-monitoring/artifacts/drift/drift_record.json"
+  },
+  {
+   "check": "drift is a full run",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "drift status COMPLETE",
+   "result": "PASS",
+   "detail": "drf-20261130-163601-a2935a"
+  },
+  {
+   "check": "eval present (notebook 13)",
+   "result": "PASS",
+   "detail": "/kaggle/input/notebooks/amith23263/13-end-to-end-evaluation/artifacts/evaluation/evaluation_record.json"
+  },
+  {
+   "check": "eval is a full run",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "eval status COMPLETE",
+   "result": "PASS",
+   "detail": "evl-20261130-172811-ad22a6"
+  },
+  {
+   "check": "bench present (notebook 14)",
+   "result": "PASS",
+   "detail": "/kaggle/input/notebooks/amith23263/14-edge-benchmark-kaggle/artifacts/benchmark_kaggle/benchmark_record.json"
+  },
+  {
+   "check": "bench is a full run",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "bench status COMPLETE",
+   "result": "PASS",
+   "detail": "bmk-20261130-175837-b2bce7"
+  },
+  {
+   "check": "jetson present (notebook Orin (plan G8))",
+   "result": "SKIP",
+   "detail": "optional, not available"
+  },
+  {
+   "check": "train:yolo11n split hash = notebook 03",
+   "result": "PASS",
+   "detail": "e55166f79393dda0 vs e55166f79393dda0"
+  },
+  {
+   "check": "train:yolo11s split hash = notebook 03",
+   "result": "PASS",
+   "detail": "e55166f79393dda0 vs e55166f79393dda0"
+  },
+  {
+   "check": "det:yolo11n split hash = notebook 03",
+   "result": "PASS",
+   "detail": "e55166f79393dda0 vs e55166f79393dda0"
+  },
+  {
+   "check": "occ:yolo11n split hash = notebook 03",
+   "result": "PASS",
+   "detail": "e55166f79393dda0 vs e55166f79393dda0"
+  },
+  {
+   "check": "tmp:yolo11n split hash = notebook 03",
+   "result": "PASS",
+   "detail": "e55166f79393dda0 vs e55166f79393dda0"
+  },
+  {
+   "check": "det:yolo11s split hash = notebook 03",
+   "result": "PASS",
+   "detail": "e55166f79393dda0 vs e55166f79393dda0"
+  },
+  {
+   "check": "occ:yolo11s split hash = notebook 03",
+   "result": "PASS",
+   "detail": "e55166f79393dda0 vs e55166f79393dda0"
+  },
+  {
+   "check": "tmp:yolo11s split hash = notebook 03",
+   "result": "PASS",
+   "detail": "e55166f79393dda0 vs e55166f79393dda0"
+  },
+  {
+   "check": "scene split hash = notebook 03",
+   "result": "PASS",
+   "detail": "e55166f79393dda0 vs e55166f79393dda0"
+  },
+  {
+   "check": "ctl split hash = notebook 03",
+   "result": "PASS",
+   "detail": "e55166f79393dda0 vs e55166f79393dda0"
+  },
+  {
+   "check": "cost split hash = notebook 03",
+   "result": "PASS",
+   "detail": "e55166f79393dda0 vs e55166f79393dda0"
+  },
+  {
+   "check": "drift split hash = notebook 03",
+   "result": "PASS",
+   "detail": "e55166f79393dda0 vs e55166f79393dda0"
+  },
+  {
+   "check": "eval split hash = notebook 03",
+   "result": "PASS",
+   "detail": "e55166f79393dda0 vs e55166f79393dda0"
+  },
+  {
+   "check": "bench split hash = notebook 03",
+   "result": "PASS",
+   "detail": "e55166f79393dda0 vs e55166f79393dda0"
+  },
+  {
+   "check": "det:yolo11n weights = notebook 04 checkpoint",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "occ:yolo11n weights = notebook 04 checkpoint",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "bench weights yolo11n = training checkpoint",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "det:yolo11s weights = notebook 05 checkpoint",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "occ:yolo11s weights = notebook 05 checkpoint",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "bench weights yolo11s = training checkpoint",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "tmp:yolo11n notebook07_run_id = upstream run",
+   "result": "PASS",
+   "detail": "occ-20261130-093652-9e07cc vs occ-20261130-093652-9e07cc"
+  },
+  {
+   "check": "tmp:yolo11s notebook07_run_id = upstream run",
+   "result": "PASS",
+   "detail": "occ-20261130-093652-9e07cc vs occ-20261130-093652-9e07cc"
+  },
+  {
+   "check": "scene notebook07_run_id = upstream run",
+   "result": "PASS",
+   "detail": "occ-20261130-093652-9e07cc vs occ-20261130-093652-9e07cc"
+  },
+  {
+   "check": "ctl notebook07_run_id = upstream run",
+   "result": "PASS",
+   "detail": "occ-20261130-093652-9e07cc vs occ-20261130-093652-9e07cc"
+  },
+  {
+   "check": "cost notebook07_run_id = upstream run",
+   "result": "PASS",
+   "detail": "occ-20261130-093652-9e07cc vs occ-20261130-093652-9e07cc"
+  },
+  {
+   "check": "drift notebook07_run_id = upstream run",
+   "result": "PASS",
+   "detail": "occ-20261130-093652-9e07cc vs occ-20261130-093652-9e07cc"
+  },
+  {
+   "check": "eval notebook07_run_id = upstream run",
+   "result": "PASS",
+   "detail": "occ-20261130-093652-9e07cc vs occ-20261130-093652-9e07cc"
+  },
+  {
+   "check": "ctl notebook09_run_id = upstream run",
+   "result": "PASS",
+   "detail": "scn-20261130-095109-46f465 vs scn-20261130-095109-46f465"
+  },
+  {
+   "check": "drift notebook09_run_id = upstream run",
+   "result": "PASS",
+   "detail": "scn-20261130-095109-46f465 vs scn-20261130-095109-46f465"
+  },
+  {
+   "check": "eval notebook09_run_id = upstream run",
+   "result": "PASS",
+   "detail": "scn-20261130-095109-46f465 vs scn-20261130-095109-46f465"
+  },
+  {
+   "check": "eval notebook10_run_id = upstream run",
+   "result": "PASS",
+   "detail": "ctl-20261130-161619-a743b4 vs ctl-20261130-161619-a743b4"
+  },
+  {
+   "check": "eval notebook11_run_id = upstream run",
+   "result": "PASS",
+   "detail": "cst-20261130-161007-5c6c73 vs cst-20261130-161007-5c6c73"
+  }
+ ],
+ "tests": {
+  "run": true,
+  "returncode": 0,
+  "summary": "90 passed in 6.08s"
+ },
+ "repo_has": {
+  "FastAPI backend (plan H1)": false,
+  "dashboard (plan H2)": false,
+  "Orin scripts (plan G1-G8)": false
+ },
+ "records": {
+  "split": {
+   "notebook": "03",
+   "path": "/kaggle/input/notebooks/amith23263/03-prepare-splits-and-data/artifacts/splits/split_info.json",
+   "run_id": null
+  },
+  "train:yolo11n": {
+   "notebook": "04",
+   "path": "/kaggle/input/notebooks/amith23263/04-train-yolo11n-not-smoked/artifacts/train/yolo11n_f1.0/training_record.json",
+   "run_id": "yolo11n-20261129-174650-9b0a4d"
+  },
+  "train:yolo11s": {
+   "notebook": "05",
+   "path": "/kaggle/input/notebooks/amith23263/05-train-yolo11s-not-smoked/artifacts/train/yolo11s_f1.0/training_record.json",
+   "run_id": "yolo11s-20261129-200854-7d1172"
+  },
+  "det:yolo11n": {
+   "notebook": "06",
+   "path": "/kaggle/input/notebooks/amith23263/06-eval-detection-not-smoked/artifacts/eval_det/yolo11n/eval_record.json",
+   "run_id": "evaldet-20261130-054609-c01d48"
+  },
+  "occ:yolo11n": {
+   "notebook": "07",
+   "path": "/kaggle/input/notebooks/amith23263/07-slot-occupancy-not-smoked/artifacts/occupancy/occupancy_record_yolo11n.json",
+   "run_id": "occ-20261130-093652-9e07cc"
+  },
+  "tmp:yolo11n": {
+   "notebook": "08",
+   "path": "/kaggle/input/notebooks/amith23263/08-temporal-validation/artifacts/temporal/temporal_record_yolo11n.json",
+   "run_id": "tmp-20261130-094727-a1a4eb"
+  },
+  "det:yolo11s": {
+   "notebook": "06",
+   "path": "/kaggle/input/notebooks/amith23263/06-eval-detection-not-smoked/artifacts/eval_det/yolo11s/eval_record.json",
+   "run_id": "evaldet-20261130-054609-c01d48"
+  },
+  "occ:yolo11s": {
+   "notebook": "07",
+   "path": "/kaggle/input/notebooks/amith23263/07-slot-occupancy-not-smoked/artifacts/occupancy/occupancy_record_yolo11s.json",
+   "run_id": "occ-20261130-093652-9e07cc"
+  },
+  "tmp:yolo11s": {
+   "notebook": "08",
+   "path": "/kaggle/input/notebooks/amith23263/08-temporal-validation/artifacts/temporal/temporal_record_yolo11s.json",
+   "run_id": "tmp-20261130-094727-a1a4eb"
+  },
+  "scene": {
+   "notebook": "09",
+   "path": "/kaggle/input/notebooks/amith23263/09-scene-difficulty-and-slot-risk/artifacts/scene_risk/scene_risk_record.json",
+   "run_id": "scn-20261130-095109-46f465"
+  },
+  "ctl": {
+   "notebook": "10",
+   "path": "/kaggle/input/notebooks/amith23263/10-adaptive-controller-experiments/artifacts/controller/controller_record.json",
+   "run_id": "ctl-20261130-161619-a743b4"
+  },
+  "cost": {
+   "notebook": "11",
+   "path": "/kaggle/input/notebooks/amith23263/11-cost-sensitive-occupancy-and-calibration/artifacts/cost_sensitive/cost_sensitive_record.json",
+   "run_id": "cst-20261130-161007-5c6c73"
+  },
+  "drift": {
+   "notebook": "12",
+   "path": "/kaggle/input/notebooks/amith23263/12-drift-monitoring/artifacts/drift/drift_record.json",
+   "run_id": "drf-20261130-163601-a2935a"
+  },
+  "eval": {
+   "notebook": "13",
+   "path": "/kaggle/input/notebooks/amith23263/13-end-to-end-evaluation/artifacts/evaluation/evaluation_record.json",
+   "run_id": "evl-20261130-172811-ad22a6"
+  },
+  "bench": {
+   "notebook": "14",
+   "path": "/kaggle/input/notebooks/amith23263/14-edge-benchmark-kaggle/artifacts/benchmark_kaggle/benchmark_record.json",
+   "run_id": "bmk-20261130-175837-b2bce7"
+  },
+  "jetson": {
+   "notebook": "Orin (plan G8)",
+   "path": null,
+   "run_id": null
+  }
+ },
+ "catalogue": [
+  {
+   "section": "17 detection",
+   "metric": "precision",
+   "definition": "TP / (TP + FP) at the val-chosen operating confidence",
+   "unit": "ratio",
+   "aggregation": "all test boxes",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "det:{v} : test/at_operating_conf/precision",
+   "values": {
+    "yolo11n": 0.9928,
+    "yolo11s": 0.9918
+   },
+   "note": ""
+  },
+  {
+   "section": "17 detection",
+   "metric": "recall",
+   "definition": "TP / (TP + FN) at the operating confidence",
+   "unit": "ratio",
+   "aggregation": "all test boxes",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "det:{v} : test/at_operating_conf/recall",
+   "values": {
+    "yolo11n": 0.9881,
+    "yolo11s": 0.9915
+   },
+   "note": ""
+  },
+  {
+   "section": "17 detection",
+   "metric": "F1",
+   "definition": "harmonic mean of precision and recall at the operating confidence",
+   "unit": "ratio",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "det:{v} : test/at_operating_conf/f1",
+   "values": {
+    "yolo11n": 0.9904,
+    "yolo11s": 0.9916
+   },
+   "note": ""
+  },
+  {
+   "section": "17 detection",
+   "metric": "operating confidence",
+   "definition": "detector confidence with max val F1",
+   "unit": "score",
+   "aggregation": "",
+   "split": "val",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "det:{v} : operating_conf/conf",
+   "values": {
+    "yolo11n": 0.5185,
+    "yolo11s": 0.4625
+   },
+   "note": ""
+  },
+  {
+   "section": "17 detection",
+   "metric": "AP@0.5",
+   "definition": "area under the PR curve at IoU 0.5 (single class: = mAP@0.5)",
+   "unit": "ratio",
+   "aggregation": "ultralytics val",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "det:{v} : test/mAP50",
+   "values": {
+    "yolo11n": 0.9947,
+    "yolo11s": 0.9947
+   },
+   "note": ""
+  },
+  {
+   "section": "17 detection",
+   "metric": "AP@0.5:0.95",
+   "definition": "AP averaged over IoU 0.5..0.95",
+   "unit": "ratio",
+   "aggregation": "ultralytics val",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "det:{v} : test/mAP50-95",
+   "values": {
+    "yolo11n": 0.8616,
+    "yolo11s": 0.8753
+   },
+   "note": ""
+  },
+  {
+   "section": "17 detection",
+   "metric": "per-class AP",
+   "definition": "AP@0.5:0.95 per class (one class: car)",
+   "unit": "ratio",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "det:{v} : test/per_class_ap",
+   "values": {
+    "yolo11n": {
+     "car": {
+      "AP50": 0.9947,
+      "AP50-95": 0.8616
+     }
+    },
+    "yolo11s": {
+     "car": {
+      "AP50": 0.9947,
+      "AP50-95": 0.8753
+     }
+    }
+   },
+   "note": ""
+  },
+  {
+   "section": "17 detection",
+   "metric": "true positives",
+   "definition": "matched boxes at the operating confidence (IoU 0.45)",
+   "unit": "count",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "det:{v} : confusion_matrix_at_operating_conf/true_positives",
+   "values": {
+    "yolo11n": 134779,
+    "yolo11s": 135243
+   },
+   "note": ""
+  },
+  {
+   "section": "17 detection",
+   "metric": "false positives",
+   "definition": "unmatched predictions",
+   "unit": "count",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "det:{v} : confusion_matrix_at_operating_conf/false_positives",
+   "values": {
+    "yolo11n": 897,
+    "yolo11s": 1042
+   },
+   "note": ""
+  },
+  {
+   "section": "17 detection",
+   "metric": "false negatives",
+   "definition": "unmatched ground-truth boxes",
+   "unit": "count",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "det:{v} : confusion_matrix_at_operating_conf/false_negatives",
+   "values": {
+    "yolo11n": 1548,
+    "yolo11s": 1084
+   },
+   "note": ""
+  },
+  {
+   "section": "17 detection",
+   "metric": "test images",
+   "definition": "images in the test split",
+   "unit": "count",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "det:{v} : test/images",
+   "values": {
+    "yolo11n": 2597,
+    "yolo11s": 2597
+   },
+   "note": ""
+  },
+  {
+   "section": "17 detection",
+   "metric": "test cars",
+   "definition": "ground-truth boxes in the test split",
+   "unit": "count",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "det:{v} : test/cars",
+   "values": {
+    "yolo11n": 136327,
+    "yolo11s": 136327
+   },
+   "note": ""
+  },
+  {
+   "section": "17 detection",
+   "metric": "PR curve, F1-confidence curve, confusion matrix plot",
+   "definition": "plots per model",
+   "unit": "plot",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "",
+   "source": "",
+   "values": {
+    "value": "PLOT"
+   },
+   "note": "saved by notebook 06 (artifacts/eval_det/<model>/)"
+  },
+  {
+   "section": "17 detection",
+   "metric": "detection count error",
+   "definition": "|predicted - true| cars per image",
+   "unit": "count",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "",
+   "source": "",
+   "values": {
+    "value": "NOT MEASURED"
+   },
+   "note": "not computed; the free-slot count error per image is reported under occupancy"
+  },
+  {
+   "section": "17 detection",
+   "metric": "confidence distribution, failure examples",
+   "definition": "",
+   "unit": "",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "",
+   "source": "",
+   "values": {
+    "value": "NOT MEASURED"
+   },
+   "note": "not produced by notebook 06"
+  },
+  {
+   "section": "18 occupancy",
+   "metric": "accuracy",
+   "definition": "correct slot decisions / all valid slot decisions",
+   "unit": "ratio",
+   "aggregation": "slot-frames",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "occ:{v} : test/accuracy",
+   "values": {
+    "yolo11n": 0.9969,
+    "yolo11s": 0.9978
+   },
+   "note": ""
+  },
+  {
+   "section": "18 occupancy",
+   "metric": "occupied precision",
+   "definition": "",
+   "unit": "ratio",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "occ:{v} : test/occupied_precision",
+   "values": {
+    "yolo11n": 0.9961,
+    "yolo11s": 0.9971
+   },
+   "note": ""
+  },
+  {
+   "section": "18 occupancy",
+   "metric": "occupied recall",
+   "definition": "",
+   "unit": "ratio",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "occ:{v} : test/occupied_recall",
+   "values": {
+    "yolo11n": 0.9975,
+    "yolo11s": 0.9984
+   },
+   "note": ""
+  },
+  {
+   "section": "18 occupancy",
+   "metric": "occupied F1",
+   "definition": "",
+   "unit": "ratio",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "occ:{v} : test/occupied_f1",
+   "values": {
+    "yolo11n": 0.9968,
+    "yolo11s": 0.9977
+   },
+   "note": ""
+  },
+  {
+   "section": "18 occupancy",
+   "metric": "vacant precision",
+   "definition": "",
+   "unit": "ratio",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "occ:{v} : test/vacant_precision",
+   "values": {
+    "yolo11n": 0.9977,
+    "yolo11s": 0.9985
+   },
+   "note": ""
+  },
+  {
+   "section": "18 occupancy",
+   "metric": "vacant recall",
+   "definition": "",
+   "unit": "ratio",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "occ:{v} : test/vacant_recall",
+   "values": {
+    "yolo11n": 0.9964,
+    "yolo11s": 0.9973
+   },
+   "note": ""
+  },
+  {
+   "section": "18 occupancy",
+   "metric": "vacant F1",
+   "definition": "",
+   "unit": "ratio",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "occ:{v} : test/vacant_f1",
+   "values": {
+    "yolo11n": 0.997,
+    "yolo11s": 0.9979
+   },
+   "note": ""
+  },
+  {
+   "section": "18 occupancy",
+   "metric": "macro-F1",
+   "definition": "mean of occupied and vacant F1",
+   "unit": "ratio",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "occ:{v} : test/macro_f1",
+   "values": {
+    "yolo11n": 0.9969,
+    "yolo11s": 0.9978
+   },
+   "note": ""
+  },
+  {
+   "section": "18 occupancy",
+   "metric": "balanced accuracy",
+   "definition": "mean of occupied and vacant recall",
+   "unit": "ratio",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "occ:{v} : test/balanced_accuracy",
+   "values": {
+    "yolo11n": 0.9969,
+    "yolo11s": 0.9979
+   },
+   "note": ""
+  },
+  {
+   "section": "18 occupancy",
+   "metric": "false vacant (count)",
+   "definition": "occupied slot shown vacant (nb07 score threshold)",
+   "unit": "count",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "occ:{v} : test/FV",
+   "values": {
+    "yolo11n": 292,
+    "yolo11s": 188
+   },
+   "note": ""
+  },
+  {
+   "section": "18 occupancy",
+   "metric": "false vacant rate",
+   "definition": "FV / occupied slots",
+   "unit": "ratio",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "occ:{v} : test/false_vacant_rate",
+   "values": {
+    "yolo11n": 0.0025,
+    "yolo11s": 0.0016
+   },
+   "note": ""
+  },
+  {
+   "section": "18 occupancy",
+   "metric": "false occupied (count)",
+   "definition": "vacant slot shown occupied",
+   "unit": "count",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "occ:{v} : test/FO",
+   "values": {
+    "yolo11n": 466,
+    "yolo11s": 345
+   },
+   "note": ""
+  },
+  {
+   "section": "18 occupancy",
+   "metric": "false occupied rate",
+   "definition": "FO / vacant slots",
+   "unit": "ratio",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "occ:{v} : test/false_occupied_rate",
+   "values": {
+    "yolo11n": 0.0036,
+    "yolo11s": 0.0027
+   },
+   "note": ""
+  },
+  {
+   "section": "18 occupancy",
+   "metric": "slot decisions",
+   "definition": "valid test slot-frames",
+   "unit": "count",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "occ:{v} : test/slots",
+   "values": {
+    "yolo11n": 245938,
+    "yolo11s": 245938
+   },
+   "note": ""
+  },
+  {
+   "section": "18 occupancy",
+   "metric": "free-slot count MAE",
+   "definition": "mean |predicted - true| free slots per image",
+   "unit": "slots",
+   "aggregation": "per image",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "occ:{v} : test_free_slot_count_error/mae",
+   "values": {
+    "yolo11n": 0.232,
+    "yolo11s": 0.171
+   },
+   "note": ""
+  },
+  {
+   "section": "18 occupancy",
+   "metric": "unknown slots",
+   "definition": "slots < 50% inside the annotation rectangle (never decided)",
+   "unit": "count",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "occ:{v} : test_unknown_slots",
+   "values": {
+    "yolo11n": 0,
+    "yolo11s": 0
+   },
+   "note": ""
+  },
+  {
+   "section": "18 occupancy",
+   "metric": "cost-weighted error (deployed rule)",
+   "definition": "(5 FV + FO) per 1000 slot decisions, isotonic P > 1/6",
+   "unit": "per 1000",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "cost : test_rows[model={v},ratio_fv_fo=5,rule=calibrated isotonic + Bayes]/cost_per_1000",
+   "values": {
+    "yolo11n": 7.604,
+    "yolo11s": 4.704
+   },
+   "note": ""
+  },
+  {
+   "section": "18 occupancy",
+   "metric": "prediction coverage",
+   "definition": "share of slot decisions with a probability",
+   "unit": "ratio",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "cost : test_rows[model={v},ratio_fv_fo=5,rule=calibrated isotonic + Bayes]/coverage",
+   "values": {
+    "yolo11n": 1.0,
+    "yolo11s": 1.0
+   },
+   "note": ""
+  },
+  {
+   "section": "18 occupancy",
+   "metric": "Brier score (isotonic)",
+   "definition": "mean (P - y)^2",
+   "unit": "",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "cost : calibration/{v}/quality/isotonic/test/brier",
+   "values": {
+    "yolo11n": 0.00261,
+    "yolo11s": 0.00187
+   },
+   "note": ""
+  },
+  {
+   "section": "18 occupancy",
+   "metric": "ECE (isotonic)",
+   "definition": "expected calibration error, 10 bins",
+   "unit": "",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "cost : calibration/{v}/quality/isotonic/test/ece",
+   "values": {
+    "yolo11n": 0.00067,
+    "yolo11s": 0.00069
+   },
+   "note": ""
+  },
+  {
+   "section": "18 occupancy",
+   "metric": "ECE (raw score)",
+   "definition": "ECE of the uncalibrated score read as a probability",
+   "unit": "",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "cost : calibration/{v}/quality/raw score (not a probability)/test/ece",
+   "values": {
+    "yolo11n": 0.05103,
+    "yolo11s": 0.0397
+   },
+   "note": ""
+  },
+  {
+   "section": "18 occupancy",
+   "metric": "stale-state fraction (AdaptivePark)",
+   "definition": "slot-frames served from an earlier frame",
+   "unit": "ratio",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "eval : results/test/AdaptivePark (accuracy point) | deployed/stale_share",
+   "values": {
+    "value": 0.0655
+   },
+   "note": ""
+  },
+  {
+   "section": "18 occupancy",
+   "metric": "per-camera / per-site / per-climate metrics",
+   "definition": "",
+   "unit": "",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "",
+   "source": "",
+   "values": {
+    "value": "TABLE"
+   },
+   "note": "tables T3 (notebook 07 groups) and T6b (notebook 13 sites)"
+  },
+  {
+   "section": "18 occupancy",
+   "metric": "per-slot metrics",
+   "definition": "",
+   "unit": "",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "",
+   "source": "",
+   "values": {
+    "value": "NOT MEASURED"
+   },
+   "note": "saved per-slot scores exist (notebook 07) but no per-slot table was produced"
+  },
+  {
+   "section": "18 occupancy",
+   "metric": "reliability diagram",
+   "definition": "",
+   "unit": "plot",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "",
+   "source": "",
+   "values": {
+    "value": "PLOT"
+   },
+   "note": "notebook 11 reliability.png"
+  },
+  {
+   "section": "19 temporal",
+   "metric": "transition recall",
+   "definition": "true state changes shown within 3 frames / all true changes",
+   "unit": "ratio",
+   "aggregation": "nb08 filter",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "tmp:{v} : test_chosen/detection_rate",
+   "values": {
+    "yolo11n": 0.9905,
+    "yolo11s": 0.993
+   },
+   "note": ""
+  },
+  {
+   "section": "19 temporal",
+   "metric": "missed transitions",
+   "definition": "",
+   "unit": "count",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "tmp:{v} : test_chosen/missed",
+   "values": {
+    "yolo11n": 56,
+    "yolo11s": 41
+   },
+   "note": ""
+  },
+  {
+   "section": "19 temporal",
+   "metric": "transition precision / F1",
+   "definition": "",
+   "unit": "",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "",
+   "source": "",
+   "values": {
+    "value": "NOT MEASURED"
+   },
+   "note": "notebook 08 saves false transitions and recall but not the predicted-transition count; false transitions per 1000 slot-frames is reported instead"
+  },
+  {
+   "section": "19 temporal",
+   "metric": "false transitions per 1000 slot-frames",
+   "definition": "",
+   "unit": "per 1000",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "tmp:{v} : test_chosen/false_per_1000_slot_frames",
+   "values": {
+    "yolo11n": 0.492,
+    "yolo11s": 0.3497
+   },
+   "note": ""
+  },
+  {
+   "section": "19 temporal",
+   "metric": "state flips per slot-hour",
+   "definition": "predicted state changes per slot-hour",
+   "unit": "1/h",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "tmp:{v} : test_chosen/pred_transitions_per_slot_hour",
+   "values": {
+    "yolo11n": 0.2018,
+    "yolo11s": 0.2001
+   },
+   "note": ""
+  },
+  {
+   "section": "19 temporal",
+   "metric": "mean transition delay",
+   "definition": "frames until the output shows a true change",
+   "unit": "frames",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "tmp:{v} : test_chosen/mean_delay_frames",
+   "values": {
+    "yolo11n": 0.034,
+    "yolo11s": 0.016
+   },
+   "note": ""
+  },
+  {
+   "section": "19 temporal",
+   "metric": "mean transition delay (minutes)",
+   "definition": "",
+   "unit": "min",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "tmp:{v} : test_chosen/mean_delay_minutes",
+   "values": {
+    "yolo11n": 0.68,
+    "yolo11s": 0.34
+   },
+   "note": ""
+  },
+  {
+   "section": "19 temporal",
+   "metric": "P90 transition delay",
+   "definition": "(P95 and median not saved; P90 is)",
+   "unit": "frames",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "tmp:{v} : test_chosen/p90_delay_frames",
+   "values": {
+    "yolo11n": 0.0,
+    "yolo11s": 0.0
+   },
+   "note": ""
+  },
+  {
+   "section": "19 temporal",
+   "metric": "deployed filter: false flips per 1000 (AdaptivePark)",
+   "definition": "",
+   "unit": "per 1000",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "eval : results/test/AdaptivePark (accuracy point) | deployed/false_flips_per_1000",
+   "values": {
+    "value": 1.0572
+   },
+   "note": ""
+  },
+  {
+   "section": "19 temporal",
+   "metric": "deployed filter: transition delay (AdaptivePark)",
+   "definition": "",
+   "unit": "frames",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "eval : results/test/AdaptivePark (accuracy point) | deployed/transition_delay_frames",
+   "values": {
+    "value": 0.01
+   },
+   "note": ""
+  },
+  {
+   "section": "19 temporal",
+   "metric": "mean served state age (AdaptivePark)",
+   "definition": "",
+   "unit": "min",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "eval : results/test/AdaptivePark (accuracy point) | deployed/mean_served_age_min",
+   "values": {
+    "value": 0.33
+   },
+   "note": ""
+  },
+  {
+   "section": "19 temporal",
+   "metric": "observations to confirm a change",
+   "definition": "k_occ (to occupied) / k_vac (to vacant) of the deployed filter",
+   "unit": "frames",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "eval : decision/deployed/filter",
+   "values": {
+    "value": {
+     "method": "asymmetric",
+     "k_occ": 1,
+     "k_vac": 3,
+     "gate": 0.75
+    }
+   },
+   "note": ""
+  },
+  {
+   "section": "19 temporal",
+   "metric": "median / P95 delay, time-to-correct-state, stale and unknown duration",
+   "definition": "",
+   "unit": "",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "",
+   "source": "",
+   "values": {
+    "value": "NOT MEASURED"
+   },
+   "note": "not saved by notebooks 08 / 13 (mean and P90 delay are)"
+  },
+  {
+   "section": "20 controller",
+   "metric": "total frames",
+   "definition": "",
+   "unit": "count",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "eval : results/test/AdaptivePark (accuracy point) | deployed/frames",
+   "values": {
+    "value": 2597
+   },
+   "note": ""
+  },
+  {
+   "section": "20 controller",
+   "metric": "model calls",
+   "definition": "YOLO11n / YOLO11s invocations",
+   "unit": "count",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "eval : results/test/AdaptivePark (accuracy point) | deployed/calls",
+   "values": {
+    "value": {
+     "yolo11n": 1713,
+     "yolo11s": 726
+    }
+   },
+   "note": ""
+  },
+  {
+   "section": "20 controller",
+   "metric": "skipped frames",
+   "definition": "",
+   "unit": "count",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "eval : results/test/AdaptivePark (accuracy point) | deployed/skipped_frames",
+   "values": {
+    "value": 158
+   },
+   "note": ""
+  },
+  {
+   "section": "20 controller",
+   "metric": "mode distribution",
+   "definition": "share of frames per mode",
+   "unit": "ratio",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "eval : results/test/AdaptivePark (accuracy point) | deployed/mode_share",
+   "values": {
+    "value": {
+     "enhanced": 0.2796,
+     "reduced": 0.0608,
+     "standard": 0.6596
+    }
+   },
+   "note": ""
+  },
+  {
+   "section": "20 controller",
+   "metric": "escalation / refresh reasons",
+   "definition": "count of each trigger",
+   "unit": "count",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "eval : results/test/AdaptivePark (accuracy point) | deployed/reasons",
+   "values": {
+    "value": {
+     "sequence_start": 43,
+     "max_age": 546,
+     "global_slot_risk": 608,
+     "critical_slot_risk": 205,
+     "difficulty": 204
+    }
+   },
+   "note": ""
+  },
+  {
+   "section": "20 controller",
+   "metric": "max-age violations",
+   "definition": "slot-frames served older than the max age",
+   "unit": "count",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "eval : results/test/AdaptivePark (accuracy point) | deployed/max_age_violations",
+   "values": {
+    "value": 0
+   },
+   "note": ""
+  },
+  {
+   "section": "20 controller",
+   "metric": "mode switches per hour",
+   "definition": "",
+   "unit": "1/h",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "eval : results/test/AdaptivePark (accuracy point) | deployed/mode_switches_per_hour",
+   "values": {
+    "value": 2.204
+   },
+   "note": ""
+  },
+  {
+   "section": "20 controller",
+   "metric": "compute per frame",
+   "definition": "YOLO11n units (Kaggle T4 batched ratio from notebook 06)",
+   "unit": "n units",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "Kaggle (see notebook 14 label)",
+   "source": "eval : results/test/AdaptivePark (accuracy point) | deployed/cost_per_frame",
+   "values": {
+    "value": 1.3529
+   },
+   "note": ""
+  },
+  {
+   "section": "20 controller",
+   "metric": "efficiency point: skipped share",
+   "definition": "",
+   "unit": "ratio",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "eval : results/test/AdaptivePark (efficiency point) | deployed/skipped_share",
+   "values": {
+    "value": 0.1186
+   },
+   "note": ""
+  },
+  {
+   "section": "20 controller",
+   "metric": "controller decision overhead",
+   "definition": "mean wall time of the decide stage per frame",
+   "unit": "ms",
+   "aggregation": "569 frames",
+   "split": "test",
+   "hardware": "Kaggle (see notebook 14 label)",
+   "source": "bench : pipeline/adaptive | live/stage_mean_ms/decide",
+   "values": {
+    "value": 0.426
+   },
+   "note": ""
+  },
+  {
+   "section": "20 controller",
+   "metric": "accuracy-efficiency trade-off",
+   "definition": "",
+   "unit": "",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "",
+   "source": "",
+   "values": {
+    "value": "TABLE"
+   },
+   "note": "tables T6 / T7 / T8 (notebook 13)"
+  },
+  {
+   "section": "20 controller",
+   "metric": "threshold / weight / max-age sensitivity",
+   "definition": "",
+   "unit": "",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "",
+   "source": "",
+   "values": {
+    "value": "TABLE"
+   },
+   "note": "notebook 13 ablations (T7); notebook 10 val grid"
+  },
+  {
+   "section": "20 controller",
+   "metric": "energy-efficiency trade-off",
+   "definition": "",
+   "unit": "",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "",
+   "source": "",
+   "values": {
+    "value": "NOT MEASURED"
+   },
+   "note": "Jetson AGX Orin runbook (plan G) not run yet: no Orin measurement exists"
+  },
+  {
+   "section": "21 efficiency",
+   "metric": "parameters",
+   "definition": "",
+   "unit": "count",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "train:{v} : parameters",
+   "values": {
+    "yolo11n": 2590035,
+    "yolo11s": 9428179
+   },
+   "note": ""
+  },
+  {
+   "section": "21 efficiency",
+   "metric": "GFLOPs",
+   "definition": "at the training input size",
+   "unit": "GFLOPs",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "train:{v} : gflops_at_imgsz",
+   "values": {
+    "yolo11n": 6.44,
+    "yolo11s": 21.54
+   },
+   "note": ""
+  },
+  {
+   "section": "21 efficiency",
+   "metric": "checkpoint size",
+   "definition": "best.pt",
+   "unit": "bytes",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "train:{v} : checkpoint_size_bytes",
+   "values": {
+    "yolo11n": 5458906,
+    "yolo11s": 19164058
+   },
+   "note": ""
+  },
+  {
+   "section": "21 efficiency",
+   "metric": "input resolution",
+   "definition": "",
+   "unit": "px",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "train:{v} : imgsz",
+   "values": {
+    "yolo11n": 640,
+    "yolo11s": 640
+   },
+   "note": ""
+  },
+  {
+   "section": "21 efficiency",
+   "metric": "best epoch",
+   "definition": "",
+   "unit": "epoch",
+   "aggregation": "",
+   "split": "val",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "train:{v} : best_epoch/epoch",
+   "values": {
+    "yolo11n": 48,
+    "yolo11s": 48
+   },
+   "note": ""
+  },
+  {
+   "section": "21 efficiency",
+   "metric": "training time",
+   "definition": "",
+   "unit": "s",
+   "aggregation": "",
+   "split": "train",
+   "hardware": "Kaggle",
+   "source": "train:{v} : training_duration_s",
+   "values": {
+    "yolo11n": 7896.5,
+    "yolo11s": 13819.7
+   },
+   "note": ""
+  },
+  {
+   "section": "21 efficiency",
+   "metric": "latency p50, GPU FP16 batch 1",
+   "definition": "wall time per image, PyTorch",
+   "unit": "ms",
+   "aggregation": "median",
+   "split": "test",
+   "hardware": "Kaggle (see notebook 14 label)",
+   "source": "bench : model_latency[model={v},device=cuda:0,precision=fp16,batch=1]/per_image_ms/p50",
+   "values": {
+    "yolo11n": 12.423,
+    "yolo11s": 12.519
+   },
+   "note": ""
+  },
+  {
+   "section": "21 efficiency",
+   "metric": "latency p95, GPU FP16 batch 1",
+   "definition": "",
+   "unit": "ms",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "Kaggle (see notebook 14 label)",
+   "source": "bench : model_latency[model={v},device=cuda:0,precision=fp16,batch=1]/per_image_ms/p95",
+   "values": {
+    "yolo11n": 13.581,
+    "yolo11s": 13.265
+   },
+   "note": ""
+  },
+  {
+   "section": "21 efficiency",
+   "metric": "latency p99, GPU FP16 batch 1",
+   "definition": "",
+   "unit": "ms",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "Kaggle (see notebook 14 label)",
+   "source": "bench : model_latency[model={v},device=cuda:0,precision=fp16,batch=1]/per_image_ms/p99",
+   "values": {
+    "yolo11n": 18.011,
+    "yolo11s": 14.972
+   },
+   "note": ""
+  },
+  {
+   "section": "21 efficiency",
+   "metric": "throughput, GPU FP16 batch 1",
+   "definition": "images per second",
+   "unit": "img/s",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "Kaggle (see notebook 14 label)",
+   "source": "bench : model_latency[model={v},device=cuda:0,precision=fp16,batch=1]/fps_images",
+   "values": {
+    "yolo11n": 77.6,
+    "yolo11s": 79.4
+   },
+   "note": ""
+  },
+  {
+   "section": "21 efficiency",
+   "metric": "latency p50, GPU FP32 batch 1",
+   "definition": "wall time per image, PyTorch",
+   "unit": "ms",
+   "aggregation": "median",
+   "split": "test",
+   "hardware": "Kaggle (see notebook 14 label)",
+   "source": "bench : model_latency[model={v},device=cuda:0,precision=fp32,batch=1]/per_image_ms/p50",
+   "values": {
+    "yolo11n": 10.865,
+    "yolo11s": 11.635
+   },
+   "note": ""
+  },
+  {
+   "section": "21 efficiency",
+   "metric": "latency p95, GPU FP32 batch 1",
+   "definition": "",
+   "unit": "ms",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "Kaggle (see notebook 14 label)",
+   "source": "bench : model_latency[model={v},device=cuda:0,precision=fp32,batch=1]/per_image_ms/p95",
+   "values": {
+    "yolo11n": 12.406,
+    "yolo11s": 12.129
+   },
+   "note": ""
+  },
+  {
+   "section": "21 efficiency",
+   "metric": "latency p99, GPU FP32 batch 1",
+   "definition": "",
+   "unit": "ms",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "Kaggle (see notebook 14 label)",
+   "source": "bench : model_latency[model={v},device=cuda:0,precision=fp32,batch=1]/per_image_ms/p99",
+   "values": {
+    "yolo11n": 16.966,
+    "yolo11s": 12.499
+   },
+   "note": ""
+  },
+  {
+   "section": "21 efficiency",
+   "metric": "throughput, GPU FP32 batch 1",
+   "definition": "images per second",
+   "unit": "img/s",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "Kaggle (see notebook 14 label)",
+   "source": "bench : model_latency[model={v},device=cuda:0,precision=fp32,batch=1]/fps_images",
+   "values": {
+    "yolo11n": 90.2,
+    "yolo11s": 85.6
+   },
+   "note": ""
+  },
+  {
+   "section": "21 efficiency",
+   "metric": "latency p50, GPU FP16 batch 16",
+   "definition": "wall time per image, PyTorch",
+   "unit": "ms",
+   "aggregation": "median",
+   "split": "test",
+   "hardware": "Kaggle (see notebook 14 label)",
+   "source": "bench : model_latency[model={v},device=cuda:0,precision=fp16,batch=16]/per_image_ms/p50",
+   "values": {
+    "yolo11n": 3.558,
+    "yolo11s": 4.578
+   },
+   "note": ""
+  },
+  {
+   "section": "21 efficiency",
+   "metric": "latency p95, GPU FP16 batch 16",
+   "definition": "",
+   "unit": "ms",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "Kaggle (see notebook 14 label)",
+   "source": "bench : model_latency[model={v},device=cuda:0,precision=fp16,batch=16]/per_image_ms/p95",
+   "values": {
+    "yolo11n": 9.754,
+    "yolo11s": 8.576
+   },
+   "note": ""
+  },
+  {
+   "section": "21 efficiency",
+   "metric": "latency p99, GPU FP16 batch 16",
+   "definition": "",
+   "unit": "ms",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "Kaggle (see notebook 14 label)",
+   "source": "bench : model_latency[model={v},device=cuda:0,precision=fp16,batch=16]/per_image_ms/p99",
+   "values": {
+    "yolo11n": 14.923,
+    "yolo11s": 11.91
+   },
+   "note": ""
+  },
+  {
+   "section": "21 efficiency",
+   "metric": "throughput, GPU FP16 batch 16",
+   "definition": "images per second",
+   "unit": "img/s",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "Kaggle (see notebook 14 label)",
+   "source": "bench : model_latency[model={v},device=cuda:0,precision=fp16,batch=16]/fps_images",
+   "values": {
+    "yolo11n": 231.3,
+    "yolo11s": 197.9
+   },
+   "note": ""
+  },
+  {
+   "section": "21 efficiency",
+   "metric": "latency p50, CPU FP32 batch 1",
+   "definition": "wall time per image, PyTorch",
+   "unit": "ms",
+   "aggregation": "median",
+   "split": "test",
+   "hardware": "Kaggle (see notebook 14 label)",
+   "source": "bench : model_latency[model={v},device=cpu,precision=fp32,batch=1]/per_image_ms/p50",
+   "values": {
+    "yolo11n": 79.099,
+    "yolo11s": 169.481
+   },
+   "note": ""
+  },
+  {
+   "section": "21 efficiency",
+   "metric": "latency p95, CPU FP32 batch 1",
+   "definition": "",
+   "unit": "ms",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "Kaggle (see notebook 14 label)",
+   "source": "bench : model_latency[model={v},device=cpu,precision=fp32,batch=1]/per_image_ms/p95",
+   "values": {
+    "yolo11n": 80.413,
+    "yolo11s": 181.792
+   },
+   "note": ""
+  },
+  {
+   "section": "21 efficiency",
+   "metric": "latency p99, CPU FP32 batch 1",
+   "definition": "",
+   "unit": "ms",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "Kaggle (see notebook 14 label)",
+   "source": "bench : model_latency[model={v},device=cpu,precision=fp32,batch=1]/per_image_ms/p99",
+   "values": {
+    "yolo11n": 82.111,
+    "yolo11s": 194.603
+   },
+   "note": ""
+  },
+  {
+   "section": "21 efficiency",
+   "metric": "throughput, CPU FP32 batch 1",
+   "definition": "images per second",
+   "unit": "img/s",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "Kaggle (see notebook 14 label)",
+   "source": "bench : model_latency[model={v},device=cpu,precision=fp32,batch=1]/fps_images",
+   "values": {
+    "yolo11n": 12.7,
+    "yolo11s": 5.9
+   },
+   "note": ""
+  },
+  {
+   "section": "21 efficiency",
+   "metric": "pre / inference / post-processing, GPU FP16 batch 1",
+   "definition": "ultralytics stage medians",
+   "unit": "ms",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "Kaggle (see notebook 14 label)",
+   "source": "bench : model_latency[model={v},device=cuda:0,precision=fp16,batch=1]/ultralytics_stage_ms_per_image",
+   "values": {
+    "yolo11n": {
+     "preprocess": 2.27,
+     "inference": 8.742,
+     "postprocess": 1.148
+    },
+    "yolo11s": {
+     "preprocess": 2.26,
+     "inference": 8.854,
+     "postprocess": 1.115
+    }
+   },
+   "note": ""
+  },
+  {
+   "section": "21 efficiency",
+   "metric": "peak GPU memory, GPU FP16 batch 1",
+   "definition": "torch max_memory_allocated",
+   "unit": "MiB",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "Kaggle (see notebook 14 label)",
+   "source": "bench : model_latency[model={v},device=cuda:0,precision=fp16,batch=1]/gpu_peak_mem_mib",
+   "values": {
+    "yolo11n": 68.8,
+    "yolo11s": 95.2
+   },
+   "note": ""
+  },
+  {
+   "section": "21 efficiency",
+   "metric": "YOLO11s / YOLO11n latency ratio",
+   "definition": "median per-image latency ratio",
+   "unit": "x",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "Kaggle (see notebook 14 label)",
+   "source": "bench : latency_ratio_s_over_n",
+   "values": {
+    "value": {
+     "gpu_fp16_b1": 1.008,
+     "gpu_fp32_b1": 1.071,
+     "gpu_fp16_b16": 1.287,
+     "cpu_fp32_b1": 2.143
+    }
+   },
+   "note": ""
+  },
+  {
+   "section": "21 efficiency",
+   "metric": "model loading time, average memory, max latency, performance per watt",
+   "definition": "",
+   "unit": "",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "",
+   "source": "",
+   "values": {
+    "value": "NOT MEASURED"
+   },
+   "note": "not saved by notebook 14; Orin measurements pending (plan G7)"
+  },
+  {
+   "section": "22 Jetson AGX Orin",
+   "metric": "preprocessing / inference / postprocessing latency",
+   "definition": "measured on the Orin",
+   "unit": "",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "",
+   "source": "jetson : (derived)",
+   "values": {
+    "value": "NOT MEASURED"
+   },
+   "note": "Jetson AGX Orin runbook (plan G) not run yet: no Orin measurement exists"
+  },
+  {
+   "section": "22 Jetson AGX Orin",
+   "metric": "slot-association latency",
+   "definition": "measured on the Orin",
+   "unit": "",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "",
+   "source": "jetson : (derived)",
+   "values": {
+    "value": "NOT MEASURED"
+   },
+   "note": "Jetson AGX Orin runbook (plan G) not run yet: no Orin measurement exists"
+  },
+  {
+   "section": "22 Jetson AGX Orin",
+   "metric": "temporal / controller latency",
+   "definition": "measured on the Orin",
+   "unit": "",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "",
+   "source": "jetson : (derived)",
+   "values": {
+    "value": "NOT MEASURED"
+   },
+   "note": "Jetson AGX Orin runbook (plan G) not run yet: no Orin measurement exists"
+  },
+  {
+   "section": "22 Jetson AGX Orin",
+   "metric": "end-to-end frame latency (mean, P50, P90, P95, P99, max)",
+   "definition": "measured on the Orin",
+   "unit": "",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "",
+   "source": "jetson : (derived)",
+   "values": {
+    "value": "NOT MEASURED"
+   },
+   "note": "Jetson AGX Orin runbook (plan G) not run yet: no Orin measurement exists"
+  },
+  {
+   "section": "22 Jetson AGX Orin",
+   "metric": "FPS, dropped frames",
+   "definition": "measured on the Orin",
+   "unit": "",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "",
+   "source": "jetson : (derived)",
+   "values": {
+    "value": "NOT MEASURED"
+   },
+   "note": "Jetson AGX Orin runbook (plan G) not run yet: no Orin measurement exists"
+  },
+  {
+   "section": "22 Jetson AGX Orin",
+   "metric": "CPU / GPU utilisation",
+   "definition": "measured on the Orin",
+   "unit": "",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "",
+   "source": "jetson : (derived)",
+   "values": {
+    "value": "NOT MEASURED"
+   },
+   "note": "Jetson AGX Orin runbook (plan G) not run yet: no Orin measurement exists"
+  },
+  {
+   "section": "22 Jetson AGX Orin",
+   "metric": "RAM / GPU memory, memory growth",
+   "definition": "measured on the Orin",
+   "unit": "",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "",
+   "source": "jetson : (derived)",
+   "values": {
+    "value": "NOT MEASURED"
+   },
+   "note": "Jetson AGX Orin runbook (plan G) not run yet: no Orin measurement exists"
+  },
+  {
+   "section": "22 Jetson AGX Orin",
+   "metric": "model loading and startup time",
+   "definition": "measured on the Orin",
+   "unit": "",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "",
+   "source": "jetson : (derived)",
+   "values": {
+    "value": "NOT MEASURED"
+   },
+   "note": "Jetson AGX Orin runbook (plan G) not run yet: no Orin measurement exists"
+  },
+  {
+   "section": "22 Jetson AGX Orin",
+   "metric": "temperature, clocks, throttling events",
+   "definition": "measured on the Orin",
+   "unit": "",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "",
+   "source": "jetson : (derived)",
+   "values": {
+    "value": "NOT MEASURED"
+   },
+   "note": "Jetson AGX Orin runbook (plan G) not run yet: no Orin measurement exists"
+  },
+  {
+   "section": "22 Jetson AGX Orin",
+   "metric": "average / peak power, energy per frame, performance per watt",
+   "definition": "measured on the Orin",
+   "unit": "",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "",
+   "source": "jetson : (derived)",
+   "values": {
+    "value": "NOT MEASURED"
+   },
+   "note": "Jetson AGX Orin runbook (plan G) not run yet: no Orin measurement exists"
+  },
+  {
+   "section": "22 Jetson AGX Orin",
+   "metric": "uptime, failures, recovery, API errors",
+   "definition": "measured on the Orin",
+   "unit": "",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "",
+   "source": "jetson : (derived)",
+   "values": {
+    "value": "NOT MEASURED"
+   },
+   "note": "Jetson AGX Orin runbook (plan G) not run yet: no Orin measurement exists"
+  },
+  {
+   "section": "22 Jetson AGX Orin",
+   "metric": "TensorRT FP16 vs PyTorch (n, s)",
+   "definition": "measured on the Orin",
+   "unit": "",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "",
+   "source": "jetson : (derived)",
+   "values": {
+    "value": "NOT MEASURED"
+   },
+   "note": "Jetson AGX Orin runbook (plan G) not run yet: no Orin measurement exists"
+  },
+  {
+   "section": "22 Jetson AGX Orin",
+   "metric": "INT8",
+   "definition": "measured on the Orin",
+   "unit": "",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "",
+   "source": "jetson : (derived)",
+   "values": {
+    "value": "NOT MEASURED"
+   },
+   "note": "Jetson AGX Orin runbook (plan G) not run yet: no Orin measurement exists"
+  },
+  {
+   "section": "22 Jetson AGX Orin (Kaggle stand-in)",
+   "metric": "end-to-end frame latency, AdaptivePark",
+   "definition": "FramePipeline per frame incl. decode",
+   "unit": "ms",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "Kaggle (see notebook 14 label) - NOT Jetson",
+   "source": "bench : pipeline/adaptive | live/total_ms/mean",
+   "values": {
+    "value": 37.39
+   },
+   "note": ""
+  },
+  {
+   "section": "22 Jetson AGX Orin (Kaggle stand-in)",
+   "metric": "slot-association latency",
+   "definition": "",
+   "unit": "ms",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "Kaggle (see notebook 14 label) - NOT Jetson",
+   "source": "bench : pipeline/adaptive | live/stage_mean_ms/associate",
+   "values": {
+    "value": 4.663
+   },
+   "note": ""
+  },
+  {
+   "section": "22 Jetson AGX Orin (Kaggle stand-in)",
+   "metric": "ONNX export",
+   "definition": "status / box match at the operating threshold",
+   "unit": "",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "Kaggle (see notebook 14 label)",
+   "source": "bench : onnx/{v}/status",
+   "values": {
+    "yolo11n": "OK",
+    "yolo11s": "OK"
+   },
+   "note": ""
+  },
+  {
+   "section": "22 Jetson AGX Orin (Kaggle stand-in)",
+   "metric": "ONNX box match at operating threshold",
+   "definition": "share of PyTorch boxes matched by ONNX Runtime (IoU 0.5)",
+   "unit": "ratio",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "Kaggle (see notebook 14 label)",
+   "source": "bench : onnx/{v}/box_match_share_at_operating_threshold",
+   "values": {
+    "yolo11n": 0.9899,
+    "yolo11s": 0.9918
+   },
+   "note": ""
+  },
+  {
+   "section": "16 drift",
+   "metric": "drift test chosen on val",
+   "definition": "",
+   "unit": "",
+   "aggregation": "",
+   "split": "val",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "drift : test_chosen_on_val",
+   "values": {
+    "value": "median_shift"
+   },
+   "note": ""
+  },
+  {
+   "section": "16 drift",
+   "metric": "window",
+   "definition": "rolling window",
+   "unit": "frames",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "drift : window_frames",
+   "values": {
+    "value": 8
+   },
+   "note": ""
+  },
+  {
+   "section": "16 drift",
+   "metric": "clean val alert rate",
+   "definition": "share of clean val windows at warning or critical (target <= 5%)",
+   "unit": "ratio",
+   "aggregation": "",
+   "split": "val",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "drift : (derived)",
+   "values": {
+    "value": 0.0312
+   },
+   "note": ""
+  },
+  {
+   "section": "16 drift",
+   "metric": "natural test drift alerts",
+   "definition": "windows warning or worse, by site",
+   "unit": "ratio",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "drift : natural_test/by_site",
+   "values": {
+    "value": {
+     "CNRPark-EXT": {
+      "windows": 341,
+      "warning_or_worse": 0.0,
+      "critical": 0.0
+     },
+     "PUCPR": {
+      "windows": 860,
+      "warning_or_worse": 0.0,
+      "critical": 0.0
+     },
+     "UFPR04": {
+      "windows": 482,
+      "warning_or_worse": 0.0,
+      "critical": 0.0
+     },
+     "UFPR05": {
+      "windows": 613,
+      "warning_or_worse": 0.0,
+      "critical": 0.0
+     }
+    }
+   },
+   "note": ""
+  },
+  {
+   "section": "16 drift",
+   "metric": "re-detection agreement",
+   "definition": "re-run YOLO11n vs cached notebook 07 slot decisions",
+   "unit": "ratio",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "replay of saved detections / Kaggle",
+   "source": "drift : redetection_agreement_with_nb07",
+   "values": {
+    "value": 0.9999408852434789
+   },
+   "note": ""
+  },
+  {
+   "section": "16 drift",
+   "metric": "synthetic drift alert rates",
+   "definition": "",
+   "unit": "",
+   "aggregation": "",
+   "split": "test",
+   "hardware": "",
+   "source": "",
+   "values": {
+    "value": "TABLE"
+   },
+   "note": "table T9 (notebook 12)"
+  }
+ ],
+ "plots": [
+  "/kaggle/working/artifacts/report/plots/strategies_cost_vs_compute.png",
+  "/kaggle/working/artifacts/report/plots/cost_vs_ratio.png",
+  "/kaggle/working/artifacts/report/plots/drift_alert_vs_accuracy_drop.png",
+  "/kaggle/working/artifacts/report/plots/kaggle_latency.png"
+ ]
+}

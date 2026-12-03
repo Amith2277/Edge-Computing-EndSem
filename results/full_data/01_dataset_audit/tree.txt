@@ -1,0 +1,97 @@
+/kaggle/input/datasets/dsbd-research/metapklot-dataset
+  [2 files: {'.md': 1, '.txt': 1}]
+  CNRPark-EXT/
+    camera1/
+      OVERCAST/
+      RAINY/
+      SUNNY/
+    camera2/
+      OVERCAST/
+      RAINY/
+      SUNNY/
+    camera3/
+      OVERCAST/
+      RAINY/
+      SUNNY/
+    camera4/
+      OVERCAST/
+      RAINY/
+      SUNNY/
+    camera5/
+      OVERCAST/
+      RAINY/
+      SUNNY/
+    camera6/
+      OVERCAST/
+      RAINY/
+      SUNNY/
+    camera7/
+      OVERCAST/
+      RAINY/
+      SUNNY/
+    camera8/
+      OVERCAST/
+      RAINY/
+      SUNNY/
+    camera9/
+      OVERCAST/
+      RAINY/
+      SUNNY/
+  PKLot/
+    PUCPR/
+      Cloudy/
+      Rainy/
+      Sunny/
+    UFPR04/
+      Cloudy/
+      Rainy/
+      Sunny/
+    UFPR05/
+      Cloudy/
+      Rainy/
+      Sunny/
+  annotations/
+    cropped/
+      cars/
+      spots/
+    original/
+      cars/
+      spots/
+  non_representative_days/
+    CNRPark-EXT/
+      camera1/
+      camera2/
+      camera3/
+      camera4/
+      camera5/
+      camera6/
+      camera7/
+      camera8/
+      camera9/
+    PKLot/
+      PUCPR/
+      UFPR04/
+      UFPR05/
+    PLds/
+      ISSHK/
+      QRIDR/
+      VMLIX/
+      VXUSD/
+  non_working_days/
+    CNRPark-EXT/
+      [1 files: {'<none>': 1}]
+    PKLot/
+      PUCPR/
+      UFPR04/
+      UFPR05/
+  readme_images/
+    [3 files: {'.jpg': 3}]
+  removed_images/
+    [3 files: {'.txt': 3}]
+  tools/
+    PLds/
+      [2 files: {'.md': 1, '.py': 1}]
+    ParkingSpacesMarker/
+      [27 files: {'.py': 27}]
+    Validators/
+      [9 files: {'.py': 8, '.sh': 1}]

@@ -1,0 +1,163 @@
+{
+  "all": {
+    "slots": 245938,
+    "both_right": 245071,
+    "n_wrong_s_right": 334,
+    "n_right_s_wrong": 109,
+    "both_wrong": 424
+  },
+  "camera:CNRPark-EXT/camera1": {
+    "slots": 2065,
+    "both_right": 1977,
+    "n_wrong_s_right": 30,
+    "n_right_s_wrong": 7,
+    "both_wrong": 51
+  },
+  "camera:CNRPark-EXT/camera2": {
+    "slots": 590,
+    "both_right": 590,
+    "n_wrong_s_right": 0,
+    "n_right_s_wrong": 0,
+    "both_wrong": 0
+  },
+  "camera:CNRPark-EXT/camera3": {
+    "slots": 1334,
+    "both_right": 1328,
+    "n_wrong_s_right": 1,
+    "n_right_s_wrong": 0,
+    "both_wrong": 5
+  },
+  "camera:CNRPark-EXT/camera4": {
+    "slots": 2451,
+    "both_right": 2441,
+    "n_wrong_s_right": 1,
+    "n_right_s_wrong": 1,
+    "both_wrong": 8
+  },
+  "camera:CNRPark-EXT/camera5": {
+    "slots": 3300,
+    "both_right": 3258,
+    "n_wrong_s_right": 5,
+    "n_right_s_wrong": 5,
+    "both_wrong": 32
+  },
+  "camera:CNRPark-EXT/camera6": {
+    "slots": 3245,
+    "both_right": 3197,
+    "n_wrong_s_right": 18,
+    "n_right_s_wrong": 5,
+    "both_wrong": 25
+  },
+  "camera:CNRPark-EXT/camera7": {
+    "slots": 3127,
+    "both_right": 3022,
+    "n_wrong_s_right": 31,
+    "n_right_s_wrong": 13,
+    "both_wrong": 61
+  },
+  "camera:CNRPark-EXT/camera8": {
+    "slots": 3190,
+    "both_right": 3184,
+    "n_wrong_s_right": 1,
+    "n_right_s_wrong": 0,
+    "both_wrong": 5
+  },
+  "camera:CNRPark-EXT/camera9": {
+    "slots": 2257,
+    "both_right": 2240,
+    "n_wrong_s_right": 10,
+    "n_right_s_wrong": 2,
+    "both_wrong": 5
+  },
+  "camera:PKLot/PUCPR": {
+    "slots": 175890,
+    "both_right": 175534,
+    "n_wrong_s_right": 139,
+    "n_right_s_wrong": 66,
+    "both_wrong": 151
+  },
+  "camera:PKLot/UFPR04": {
+    "slots": 18681,
+    "both_right": 18668,
+    "n_wrong_s_right": 8,
+    "n_right_s_wrong": 2,
+    "both_wrong": 3
+  },
+  "camera:PKLot/UFPR05": {
+    "slots": 29808,
+    "both_right": 29632,
+    "n_wrong_s_right": 90,
+    "n_right_s_wrong": 8,
+    "both_wrong": 78
+  },
+  "climate:cloudy": {
+    "slots": 83522,
+    "both_right": 83454,
+    "n_wrong_s_right": 18,
+    "n_right_s_wrong": 18,
+    "both_wrong": 32
+  },
+  "climate:overcast": {
+    "slots": 7402,
+    "both_right": 7312,
+    "n_wrong_s_right": 21,
+    "n_right_s_wrong": 5,
+    "both_wrong": 64
+  },
+  "climate:rainy": {
+    "slots": 20206,
+    "both_right": 20012,
+    "n_wrong_s_right": 56,
+    "n_right_s_wrong": 27,
+    "both_wrong": 111
+  },
+  "climate:sunny": {
+    "slots": 134808,
+    "both_right": 134293,
+    "n_wrong_s_right": 239,
+    "n_right_s_wrong": 59,
+    "both_wrong": 217
+  },
+  "day_type:flagged": {
+    "slots": 81604,
+    "both_right": 81508,
+    "n_wrong_s_right": 24,
+    "n_right_s_wrong": 29,
+    "both_wrong": 43
+  },
+  "day_type:normal": {
+    "slots": 164334,
+    "both_right": 163563,
+    "n_wrong_s_right": 310,
+    "n_right_s_wrong": 80,
+    "both_wrong": 381
+  },
+  "site:CNRPark-EXT": {
+    "slots": 21559,
+    "both_right": 21237,
+    "n_wrong_s_right": 97,
+    "n_right_s_wrong": 33,
+    "both_wrong": 192
+  },
+  "site:PUCPR": {
+    "slots": 175890,
+    "both_right": 175534,
+    "n_wrong_s_right": 139,
+    "n_right_s_wrong": 66,
+    "both_wrong": 151
+  },
+  "site:UFPR04": {
+    "slots": 18681,
+    "both_right": 18668,
+    "n_wrong_s_right": 8,
+    "n_right_s_wrong": 2,
+    "both_wrong": 3
+  },
+  "site:UFPR05": {
+    "slots": 29808,
+    "both_right": 29632,
+    "n_wrong_s_right": 90,
+    "n_right_s_wrong": 8,
+    "both_wrong": 78
+  }
+}

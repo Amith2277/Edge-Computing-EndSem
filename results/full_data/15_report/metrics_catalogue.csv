@@ -1,0 +1,116 @@
+section,metric,definition,unit,aggregation,split,hardware,source,note,value,value_yolo11n,value_yolo11s
+17 detection,precision,TP / (TP + FP) at the val-chosen operating confidence,ratio,all test boxes,test,replay of saved detections / Kaggle,det:{v} : test/at_operating_conf/precision,,,0.9928,0.9918
+17 detection,recall,TP / (TP + FN) at the operating confidence,ratio,all test boxes,test,replay of saved detections / Kaggle,det:{v} : test/at_operating_conf/recall,,,0.9881,0.9915
+17 detection,F1,harmonic mean of precision and recall at the operating confidence,ratio,,test,replay of saved detections / Kaggle,det:{v} : test/at_operating_conf/f1,,,0.9904,0.9916
+17 detection,operating confidence,detector confidence with max val F1,score,,val,replay of saved detections / Kaggle,det:{v} : operating_conf/conf,,,0.5185,0.4625
+17 detection,AP@0.5,area under the PR curve at IoU 0.5 (single class: = mAP@0.5),ratio,ultralytics val,test,replay of saved detections / Kaggle,det:{v} : test/mAP50,,,0.9947,0.9947
+17 detection,AP@0.5:0.95,AP averaged over IoU 0.5..0.95,ratio,ultralytics val,test,replay of saved detections / Kaggle,det:{v} : test/mAP50-95,,,0.8616,0.8753
+17 detection,per-class AP,AP@0.5:0.95 per class (one class: car),ratio,,test,replay of saved detections / Kaggle,det:{v} : test/per_class_ap,,,"car AP50 0.9947, AP50-95 0.8616","car AP50 0.9947, AP50-95 0.8753"
+17 detection,true positives,matched boxes at the operating confidence (IoU 0.45),count,,test,replay of saved detections / Kaggle,det:{v} : confusion_matrix_at_operating_conf/true_positives,,,134779,135243
+17 detection,false positives,unmatched predictions,count,,test,replay of saved detections / Kaggle,det:{v} : confusion_matrix_at_operating_conf/false_positives,,,897,1042
+17 detection,false negatives,unmatched ground-truth boxes,count,,test,replay of saved detections / Kaggle,det:{v} : confusion_matrix_at_operating_conf/false_negatives,,,1548,1084
+17 detection,test images,images in the test split,count,,test,replay of saved detections / Kaggle,det:{v} : test/images,,,2597,2597
+17 detection,test cars,ground-truth boxes in the test split,count,,test,replay of saved detections / Kaggle,det:{v} : test/cars,,,136327,136327
+17 detection,"PR curve, F1-confidence curve, confusion matrix plot",plots per model,plot,,test,,,saved by notebook 06 (artifacts/eval_det/<model>/),,,
+17 detection,detection count error,|predicted - true| cars per image,count,,test,,,not computed; the free-slot count error per image is reported under occupancy,,,
+17 detection,"confidence distribution, failure examples",,,,test,,,not produced by notebook 06,,,
+18 occupancy,accuracy,correct slot decisions / all valid slot decisions,ratio,slot-frames,test,replay of saved detections / Kaggle,occ:{v} : test/accuracy,,,0.9969,0.9978
+18 occupancy,occupied precision,,ratio,,test,replay of saved detections / Kaggle,occ:{v} : test/occupied_precision,,,0.9961,0.9971
+18 occupancy,occupied recall,,ratio,,test,replay of saved detections / Kaggle,occ:{v} : test/occupied_recall,,,0.9975,0.9984
+18 occupancy,occupied F1,,ratio,,test,replay of saved detections / Kaggle,occ:{v} : test/occupied_f1,,,0.9968,0.9977
+18 occupancy,vacant precision,,ratio,,test,replay of saved detections / Kaggle,occ:{v} : test/vacant_precision,,,0.9977,0.9985
+18 occupancy,vacant recall,,ratio,,test,replay of saved detections / Kaggle,occ:{v} : test/vacant_recall,,,0.9964,0.9973
+18 occupancy,vacant F1,,ratio,,test,replay of saved detections / Kaggle,occ:{v} : test/vacant_f1,,,0.997,0.9979
+18 occupancy,macro-F1,mean of occupied and vacant F1,ratio,,test,replay of saved detections / Kaggle,occ:{v} : test/macro_f1,,,0.9969,0.9978
+18 occupancy,balanced accuracy,mean of occupied and vacant recall,ratio,,test,replay of saved detections / Kaggle,occ:{v} : test/balanced_accuracy,,,0.9969,0.9979
+18 occupancy,false vacant (count),occupied slot shown vacant (nb07 score threshold),count,,test,replay of saved detections / Kaggle,occ:{v} : test/FV,,,292,188
+18 occupancy,false vacant rate,FV / occupied slots,ratio,,test,replay of saved detections / Kaggle,occ:{v} : test/false_vacant_rate,,,0.0025,0.0016
+18 occupancy,false occupied (count),vacant slot shown occupied,count,,test,replay of saved detections / Kaggle,occ:{v} : test/FO,,,466,345
+18 occupancy,false occupied rate,FO / vacant slots,ratio,,test,replay of saved detections / Kaggle,occ:{v} : test/false_occupied_rate,,,0.0036,0.0027
+18 occupancy,slot decisions,valid test slot-frames,count,,test,replay of saved detections / Kaggle,occ:{v} : test/slots,,,245938,245938
+18 occupancy,free-slot count MAE,mean |predicted - true| free slots per image,slots,per image,test,replay of saved detections / Kaggle,occ:{v} : test_free_slot_count_error/mae,,,0.232,0.171
+18 occupancy,unknown slots,slots < 50% inside the annotation rectangle (never decided),count,,test,replay of saved detections / Kaggle,occ:{v} : test_unknown_slots,,,0,0
+18 occupancy,cost-weighted error (deployed rule),"(5 FV + FO) per 1000 slot decisions, isotonic P > 1/6",per 1000,,test,replay of saved detections / Kaggle,"cost : test_rows[model={v},ratio_fv_fo=5,rule=calibrated isotonic + Bayes]/cost_per_1000",,,7.604,4.704
+18 occupancy,prediction coverage,share of slot decisions with a probability,ratio,,test,replay of saved detections / Kaggle,"cost : test_rows[model={v},ratio_fv_fo=5,rule=calibrated isotonic + Bayes]/coverage",,,1,1
+18 occupancy,Brier score (isotonic),mean (P - y)^2,,,test,replay of saved detections / Kaggle,cost : calibration/{v}/quality/isotonic/test/brier,,,0.00261,0.00187
+18 occupancy,ECE (isotonic),"expected calibration error, 10 bins",,,test,replay of saved detections / Kaggle,cost : calibration/{v}/quality/isotonic/test/ece,,,0.00067,0.00069
+18 occupancy,ECE (raw score),ECE of the uncalibrated score read as a probability,,,test,replay of saved detections / Kaggle,cost : calibration/{v}/quality/raw score (not a probability)/test/ece,,,0.05103,0.0397
+18 occupancy,stale-state fraction (AdaptivePark),slot-frames served from an earlier frame,ratio,,test,replay of saved detections / Kaggle,eval : results/test/AdaptivePark (accuracy point) | deployed/stale_share,,,,
+18 occupancy,per-camera / per-site / per-climate metrics,,,,test,,,tables T3 (notebook 07 groups) and T6b (notebook 13 sites),,,
+18 occupancy,per-slot metrics,,,,test,,,saved per-slot scores exist (notebook 07) but no per-slot table was produced,,,
+18 occupancy,reliability diagram,,plot,,test,,,notebook 11 reliability.png,,,
+19 temporal,transition recall,true state changes shown within 3 frames / all true changes,ratio,nb08 filter,test,replay of saved detections / Kaggle,tmp:{v} : test_chosen/detection_rate,,,0.9905,0.993
+19 temporal,missed transitions,,count,,test,replay of saved detections / Kaggle,tmp:{v} : test_chosen/missed,,,56,41
+19 temporal,transition precision / F1,,,,test,,,notebook 08 saves false transitions and recall but not the predicted-transition count; false transitions per 1000 slot-frames is reported instead,,,
+19 temporal,false transitions per 1000 slot-frames,,per 1000,,test,replay of saved detections / Kaggle,tmp:{v} : test_chosen/false_per_1000_slot_frames,,,0.492,0.3497
+19 temporal,state flips per slot-hour,predicted state changes per slot-hour,1/h,,test,replay of saved detections / Kaggle,tmp:{v} : test_chosen/pred_transitions_per_slot_hour,,,0.2018,0.2001
+19 temporal,mean transition delay,frames until the output shows a true change,frames,,test,replay of saved detections / Kaggle,tmp:{v} : test_chosen/mean_delay_frames,,,0.034,0.016
+19 temporal,mean transition delay (minutes),,min,,test,replay of saved detections / Kaggle,tmp:{v} : test_chosen/mean_delay_minutes,,,0.68,0.34
+19 temporal,P90 transition delay,(P95 and median not saved; P90 is),frames,,test,replay of saved detections / Kaggle,tmp:{v} : test_chosen/p90_delay_frames,,,0,0
+19 temporal,deployed filter: false flips per 1000 (AdaptivePark),,per 1000,,test,replay of saved detections / Kaggle,eval : results/test/AdaptivePark (accuracy point) | deployed/false_flips_per_1000,,,,
+19 temporal,deployed filter: transition delay (AdaptivePark),,frames,,test,replay of saved detections / Kaggle,eval : results/test/AdaptivePark (accuracy point) | deployed/transition_delay_frames,,,,
+19 temporal,mean served state age (AdaptivePark),,min,,test,replay of saved detections / Kaggle,eval : results/test/AdaptivePark (accuracy point) | deployed/mean_served_age_min,,,,
+19 temporal,observations to confirm a change,k_occ (to occupied) / k_vac (to vacant) of the deployed filter,frames,,test,replay of saved detections / Kaggle,eval : decision/deployed/filter,,,,
+19 temporal,"median / P95 delay, time-to-correct-state, stale and unknown duration",,,,test,,,not saved by notebooks 08 / 13 (mean and P90 delay are),,,
+20 controller,total frames,,count,,test,replay of saved detections / Kaggle,eval : results/test/AdaptivePark (accuracy point) | deployed/frames,,,,
+20 controller,model calls,YOLO11n / YOLO11s invocations,count,,test,replay of saved detections / Kaggle,eval : results/test/AdaptivePark (accuracy point) | deployed/calls,,,,
+20 controller,skipped frames,,count,,test,replay of saved detections / Kaggle,eval : results/test/AdaptivePark (accuracy point) | deployed/skipped_frames,,,,
+20 controller,mode distribution,share of frames per mode,ratio,,test,replay of saved detections / Kaggle,eval : results/test/AdaptivePark (accuracy point) | deployed/mode_share,,,,
+20 controller,escalation / refresh reasons,count of each trigger,count,,test,replay of saved detections / Kaggle,eval : results/test/AdaptivePark (accuracy point) | deployed/reasons,,,,
+20 controller,max-age violations,slot-frames served older than the max age,count,,test,replay of saved detections / Kaggle,eval : results/test/AdaptivePark (accuracy point) | deployed/max_age_violations,,,,
+20 controller,mode switches per hour,,1/h,,test,replay of saved detections / Kaggle,eval : results/test/AdaptivePark (accuracy point) | deployed/mode_switches_per_hour,,,,
+20 controller,compute per frame,YOLO11n units (Kaggle T4 batched ratio from notebook 06),n units,,test,Kaggle (see notebook 14 label),eval : results/test/AdaptivePark (accuracy point) | deployed/cost_per_frame,,,,
+20 controller,efficiency point: skipped share,,ratio,,test,replay of saved detections / Kaggle,eval : results/test/AdaptivePark (efficiency point) | deployed/skipped_share,,,,
+20 controller,controller decision overhead,mean wall time of the decide stage per frame,ms,569 frames,test,Kaggle (see notebook 14 label),bench : pipeline/adaptive | live/stage_mean_ms/decide,,,,
+20 controller,accuracy-efficiency trade-off,,,,test,,,tables T6 / T7 / T8 (notebook 13),,,
+20 controller,threshold / weight / max-age sensitivity,,,,test,,,notebook 13 ablations (T7); notebook 10 val grid,,,
+20 controller,energy-efficiency trade-off,,,,test,,,Jetson AGX Orin runbook (plan G) not run yet: no Orin measurement exists,,,
+21 efficiency,parameters,,count,,test,replay of saved detections / Kaggle,train:{v} : parameters,,,2590035,9428179
+21 efficiency,GFLOPs,at the training input size,GFLOPs,,test,replay of saved detections / Kaggle,train:{v} : gflops_at_imgsz,,,6.44,21.54
+21 efficiency,checkpoint size,best.pt,bytes,,test,replay of saved detections / Kaggle,train:{v} : checkpoint_size_bytes,,,5458906,19164058
+21 efficiency,input resolution,,px,,test,replay of saved detections / Kaggle,train:{v} : imgsz,,,640,640
+21 efficiency,best epoch,,epoch,,val,replay of saved detections / Kaggle,train:{v} : best_epoch/epoch,,,48,48
+21 efficiency,training time,,s,,train,Kaggle,train:{v} : training_duration_s,,,7896,1.382e+04
+21 efficiency,"latency p50, GPU FP16 batch 1","wall time per image, PyTorch",ms,median,test,Kaggle (see notebook 14 label),"bench : model_latency[model={v},device=cuda:0,precision=fp16,batch=1]/per_image_ms/p50",,,12.42,12.52
+21 efficiency,"latency p95, GPU FP16 batch 1",,ms,,test,Kaggle (see notebook 14 label),"bench : model_latency[model={v},device=cuda:0,precision=fp16,batch=1]/per_image_ms/p95",,,13.58,13.27
+21 efficiency,"latency p99, GPU FP16 batch 1",,ms,,test,Kaggle (see notebook 14 label),"bench : model_latency[model={v},device=cuda:0,precision=fp16,batch=1]/per_image_ms/p99",,,18.01,14.97
+21 efficiency,"throughput, GPU FP16 batch 1",images per second,img/s,,test,Kaggle (see notebook 14 label),"bench : model_latency[model={v},device=cuda:0,precision=fp16,batch=1]/fps_images",,,77.6,79.4
+21 efficiency,"latency p50, GPU FP32 batch 1","wall time per image, PyTorch",ms,median,test,Kaggle (see notebook 14 label),"bench : model_latency[model={v},device=cuda:0,precision=fp32,batch=1]/per_image_ms/p50",,,10.87,11.63
+21 efficiency,"latency p95, GPU FP32 batch 1",,ms,,test,Kaggle (see notebook 14 label),"bench : model_latency[model={v},device=cuda:0,precision=fp32,batch=1]/per_image_ms/p95",,,12.41,12.13
+21 efficiency,"latency p99, GPU FP32 batch 1",,ms,,test,Kaggle (see notebook 14 label),"bench : model_latency[model={v},device=cuda:0,precision=fp32,batch=1]/per_image_ms/p99",,,16.97,12.5
+21 efficiency,"throughput, GPU FP32 batch 1",images per second,img/s,,test,Kaggle (see notebook 14 label),"bench : model_latency[model={v},device=cuda:0,precision=fp32,batch=1]/fps_images",,,90.2,85.6
+21 efficiency,"latency p50, GPU FP16 batch 16","wall time per image, PyTorch",ms,median,test,Kaggle (see notebook 14 label),"bench : model_latency[model={v},device=cuda:0,precision=fp16,batch=16]/per_image_ms/p50",,,3.558,4.578
+21 efficiency,"latency p95, GPU FP16 batch 16",,ms,,test,Kaggle (see notebook 14 label),"bench : model_latency[model={v},device=cuda:0,precision=fp16,batch=16]/per_image_ms/p95",,,9.754,8.576
+21 efficiency,"latency p99, GPU FP16 batch 16",,ms,,test,Kaggle (see notebook 14 label),"bench : model_latency[model={v},device=cuda:0,precision=fp16,batch=16]/per_image_ms/p99",,,14.92,11.91
+21 efficiency,"throughput, GPU FP16 batch 16",images per second,img/s,,test,Kaggle (see notebook 14 label),"bench : model_latency[model={v},device=cuda:0,precision=fp16,batch=16]/fps_images",,,231.3,197.9
+21 efficiency,"latency p50, CPU FP32 batch 1","wall time per image, PyTorch",ms,median,test,Kaggle (see notebook 14 label),"bench : model_latency[model={v},device=cpu,precision=fp32,batch=1]/per_image_ms/p50",,,79.1,169.5
+21 efficiency,"latency p95, CPU FP32 batch 1",,ms,,test,Kaggle (see notebook 14 label),"bench : model_latency[model={v},device=cpu,precision=fp32,batch=1]/per_image_ms/p95",,,80.41,181.8
+21 efficiency,"latency p99, CPU FP32 batch 1",,ms,,test,Kaggle (see notebook 14 label),"bench : model_latency[model={v},device=cpu,precision=fp32,batch=1]/per_image_ms/p99",,,82.11,194.6
+21 efficiency,"throughput, CPU FP32 batch 1",images per second,img/s,,test,Kaggle (see notebook 14 label),"bench : model_latency[model={v},device=cpu,precision=fp32,batch=1]/fps_images",,,12.7,5.9
+21 efficiency,"pre / inference / post-processing, GPU FP16 batch 1",ultralytics stage medians,ms,,test,Kaggle (see notebook 14 label),"bench : model_latency[model={v},device=cuda:0,precision=fp16,batch=1]/ultralytics_stage_ms_per_image",,,"preprocess 2.27, inference 8.742, postprocess 1.148","preprocess 2.26, inference 8.854, postprocess 1.115"
+21 efficiency,"peak GPU memory, GPU FP16 batch 1",torch max_memory_allocated,MiB,,test,Kaggle (see notebook 14 label),"bench : model_latency[model={v},device=cuda:0,precision=fp16,batch=1]/gpu_peak_mem_mib",,,68.8,95.2
+21 efficiency,YOLO11s / YOLO11n latency ratio,median per-image latency ratio,x,,test,Kaggle (see notebook 14 label),bench : latency_ratio_s_over_n,,,,
+21 efficiency,"model loading time, average memory, max latency, performance per watt",,,,test,,,not saved by notebook 14; Orin measurements pending (plan G7),,,
+22 Jetson AGX Orin,preprocessing / inference / postprocessing latency,measured on the Orin,,,test,,jetson : (derived),Jetson AGX Orin runbook (plan G) not run yet: no Orin measurement exists,,,
+22 Jetson AGX Orin,slot-association latency,measured on the Orin,,,test,,jetson : (derived),Jetson AGX Orin runbook (plan G) not run yet: no Orin measurement exists,,,
+22 Jetson AGX Orin,temporal / controller latency,measured on the Orin,,,test,,jetson : (derived),Jetson AGX Orin runbook (plan G) not run yet: no Orin measurement exists,,,
+22 Jetson AGX Orin,"end-to-end frame latency (mean, P50, P90, P95, P99, max)",measured on the Orin,,,test,,jetson : (derived),Jetson AGX Orin runbook (plan G) not run yet: no Orin measurement exists,,,
+22 Jetson AGX Orin,"FPS, dropped frames",measured on the Orin,,,test,,jetson : (derived),Jetson AGX Orin runbook (plan G) not run yet: no Orin measurement exists,,,
+22 Jetson AGX Orin,CPU / GPU utilisation,measured on the Orin,,,test,,jetson : (derived),Jetson AGX Orin runbook (plan G) not run yet: no Orin measurement exists,,,
+22 Jetson AGX Orin,"RAM / GPU memory, memory growth",measured on the Orin,,,test,,jetson : (derived),Jetson AGX Orin runbook (plan G) not run yet: no Orin measurement exists,,,
+22 Jetson AGX Orin,model loading and startup time,measured on the Orin,,,test,,jetson : (derived),Jetson AGX Orin runbook (plan G) not run yet: no Orin measurement exists,,,
+22 Jetson AGX Orin,"temperature, clocks, throttling events",measured on the Orin,,,test,,jetson : (derived),Jetson AGX Orin runbook (plan G) not run yet: no Orin measurement exists,,,
+22 Jetson AGX Orin,"average / peak power, energy per frame, performance per watt",measured on the Orin,,,test,,jetson : (derived),Jetson AGX Orin runbook (plan G) not run yet: no Orin measurement exists,,,
+22 Jetson AGX Orin,"uptime, failures, recovery, API errors",measured on the Orin,,,test,,jetson : (derived),Jetson AGX Orin runbook (plan G) not run yet: no Orin measurement exists,,,
+22 Jetson AGX Orin,"TensorRT FP16 vs PyTorch (n, s)",measured on the Orin,,,test,,jetson : (derived),Jetson AGX Orin runbook (plan G) not run yet: no Orin measurement exists,,,
+22 Jetson AGX Orin,INT8,measured on the Orin,,,test,,jetson : (derived),Jetson AGX Orin runbook (plan G) not run yet: no Orin measurement exists,,,
+22 Jetson AGX Orin (Kaggle stand-in),"end-to-end frame latency, AdaptivePark",FramePipeline per frame incl. decode,ms,,test,Kaggle (see notebook 14 label) - NOT Jetson,bench : pipeline/adaptive | live/total_ms/mean,,,,
+22 Jetson AGX Orin (Kaggle stand-in),slot-association latency,,ms,,test,Kaggle (see notebook 14 label) - NOT Jetson,bench : pipeline/adaptive | live/stage_mean_ms/associate,,,,
+22 Jetson AGX Orin (Kaggle stand-in),ONNX export,status / box match at the operating threshold,,,test,Kaggle (see notebook 14 label),bench : onnx/{v}/status,,,OK,OK
+22 Jetson AGX Orin (Kaggle stand-in),ONNX box match at operating threshold,share of PyTorch boxes matched by ONNX Runtime (IoU 0.5),ratio,,test,Kaggle (see notebook 14 label),bench : onnx/{v}/box_match_share_at_operating_threshold,,,0.9899,0.9918
+16 drift,drift test chosen on val,,,,val,replay of saved detections / Kaggle,drift : test_chosen_on_val,,,,
+16 drift,window,rolling window,frames,,test,replay of saved detections / Kaggle,drift : window_frames,,,,
+16 drift,clean val alert rate,share of clean val windows at warning or critical (target <= 5%),ratio,,val,replay of saved detections / Kaggle,drift : (derived),,,,
+16 drift,natural test drift alerts,"windows warning or worse, by site",ratio,,test,replay of saved detections / Kaggle,drift : natural_test/by_site,,,,
+16 drift,re-detection agreement,re-run YOLO11n vs cached notebook 07 slot decisions,ratio,,test,replay of saved detections / Kaggle,drift : redetection_agreement_with_nb07,,,,
+16 drift,synthetic drift alert rates,,,,test,,,table T9 (notebook 12),,,

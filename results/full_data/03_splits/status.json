@@ -1,0 +1,18 @@
+{
+  "notebook": "03_splits",
+  "run_id": "split-20261129-172530-5555e2",
+  "state": "COMPLETE",
+  "config_hash": "cbf9f6a7e63f",
+  "message": "subset_fraction=1.0 manifest=e55166f79393dda0",
+  "updated_utc": "2026-11-29T17:28:00Z",
+  "extra": {
+    "export": {
+      "copied": 11096,
+      "masked": 5377,
+      "skipped_existing": 0,
+      "boxes": 751447,
+      "empty_label_images": 2223,
+      "images": 16473
+    }
+  }
+}

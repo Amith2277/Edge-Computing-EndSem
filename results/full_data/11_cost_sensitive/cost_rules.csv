@@ -1,0 +1,97 @@
+model,split,ratio_fv_fo,rule,threshold,threshold_type,val_cv_cost_per_1000,chosen_on_val,coverage,FV,FO,false_vacant_rate,false_occupied_rate,cost_per_1000,accuracy,macro_f1,decisions,equivalent_score_threshold
+yolo11n,test,0.5,nb07 score threshold,0.275,score,3.171,False,1.0,292,466,0.0025,0.0036,2.488,0.9969,0.9969,245938,
+yolo11n,val_in_sample,0.5,nb07 score threshold,0.275,score,3.171,False,1.0,358,472,0.0034,0.0047,3.171,0.996,0.996,205291,
+yolo11n,test,0.5,val score threshold,0.37,score,3.069,True,1.0,326,405,0.0028,0.0032,2.31,0.997,0.997,245938,
+yolo11n,val_in_sample,0.5,val score threshold,0.37,score,3.069,True,1.0,459,380,0.0044,0.0037,2.969,0.9959,0.9959,205291,
+yolo11n,test,0.5,calibrated platt + Bayes,0.6667,probability (platt),3.088,False,1.0,382,347,0.0032,0.0027,2.188,0.997,0.997,245938,0.4593
+yolo11n,val_in_sample,0.5,calibrated platt + Bayes,0.6667,probability (platt),3.088,False,1.0,590,328,0.0057,0.0032,3.035,0.9955,0.9955,205291,0.4593
+yolo11n,test,0.5,calibrated isotonic + Bayes,0.6667,probability (isotonic),3.069,False,1.0,333,397,0.0028,0.0031,2.291,0.997,0.997,245938,0.3784
+yolo11n,val_in_sample,0.5,calibrated isotonic + Bayes,0.6667,probability (isotonic),3.069,False,1.0,469,374,0.0045,0.0037,2.964,0.9959,0.9959,205291,0.3784
+yolo11n,test,1,nb07 score threshold,0.275,score,4.043,False,1.0,292,466,0.0025,0.0036,3.082,0.9969,0.9969,245938,
+yolo11n,val_in_sample,1,nb07 score threshold,0.275,score,4.043,False,1.0,358,472,0.0034,0.0047,4.043,0.996,0.996,205291,
+yolo11n,test,1,val score threshold,0.325,score,4.033,True,1.0,315,428,0.0027,0.0033,3.021,0.997,0.997,245938,
+yolo11n,val_in_sample,1,val score threshold,0.325,score,4.033,True,1.0,399,417,0.0038,0.0041,3.975,0.996,0.996,205291,
+yolo11n,test,1,calibrated platt + Bayes,0.5,probability (platt),4.394,False,1.0,347,372,0.0029,0.0029,2.924,0.9971,0.9971,245938,0.41
+yolo11n,val_in_sample,1,calibrated platt + Bayes,0.5,probability (platt),4.394,False,1.0,523,353,0.005,0.0035,4.267,0.9957,0.9957,205291,0.41
+yolo11n,test,1,calibrated isotonic + Bayes,0.5,probability (isotonic),4.033,False,1.0,316,425,0.0027,0.0033,3.013,0.997,0.997,245938,0.3269
+yolo11n,val_in_sample,1,calibrated isotonic + Bayes,0.5,probability (isotonic),4.033,False,1.0,401,415,0.0039,0.0041,3.975,0.996,0.996,205291,0.3269
+yolo11n,test,2,nb07 score threshold,0.275,score,5.787,False,1.0,292,466,0.0025,0.0036,4.269,0.9969,0.9969,245938,
+yolo11n,val_in_sample,2,nb07 score threshold,0.275,score,5.787,False,1.0,358,472,0.0034,0.0047,5.787,0.996,0.996,205291,
+yolo11n,test,2,val score threshold,0.21,score,5.738,True,1.0,271,538,0.0023,0.0042,4.391,0.9967,0.9967,245938,
+yolo11n,val_in_sample,2,val score threshold,0.21,score,5.738,True,1.0,294,571,0.0028,0.0056,5.646,0.9958,0.9958,205291,
+yolo11n,test,2,calibrated platt + Bayes,0.3333,probability (platt),6.386,False,1.0,324,407,0.0027,0.0032,4.29,0.997,0.997,245938,0.3607
+yolo11n,val_in_sample,2,calibrated platt + Bayes,0.3333,probability (platt),6.386,False,1.0,448,388,0.0043,0.0038,6.255,0.9959,0.9959,205291,0.3607
+yolo11n,test,2,calibrated isotonic + Bayes,0.3333,probability (isotonic),5.772,False,1.0,271,540,0.0023,0.0042,4.399,0.9967,0.9967,245938,0.2081
+yolo11n,val_in_sample,2,calibrated isotonic + Bayes,0.3333,probability (isotonic),5.772,False,1.0,292,571,0.0028,0.0056,5.626,0.9958,0.9958,205291,0.2081
+yolo11n,test,5,nb07 score threshold,0.275,score,11.019,False,1.0,292,466,0.0025,0.0036,7.831,0.9969,0.9969,245938,
+yolo11n,val_in_sample,5,nb07 score threshold,0.275,score,11.019,False,1.0,358,472,0.0034,0.0047,11.019,0.996,0.996,205291,
+yolo11n,test,5,val score threshold,0.1,score,9.114,False,1.0,227,744,0.0019,0.0058,7.64,0.9961,0.996,245938,
+yolo11n,val_in_sample,5,val score threshold,0.1,score,9.114,False,1.0,187,899,0.0018,0.0089,8.934,0.9947,0.9947,205291,
+yolo11n,test,5,calibrated platt + Bayes,0.1667,probability (platt),11.559,False,1.0,302,453,0.0026,0.0035,7.982,0.9969,0.9969,245938,0.2955
+yolo11n,val_in_sample,5,calibrated platt + Bayes,0.1667,probability (platt),11.559,False,1.0,373,445,0.0036,0.0044,11.252,0.996,0.996,205291,0.2955
+yolo11n,test,5,calibrated isotonic + Bayes,0.1667,probability (isotonic),9.109,True,1.0,224,750,0.0019,0.0059,7.604,0.996,0.996,245938,0.0975
+yolo11n,val_in_sample,5,calibrated isotonic + Bayes,0.1667,probability (isotonic),9.109,True,1.0,184,907,0.0018,0.0089,8.9,0.9947,0.9947,205291,0.0975
+yolo11n,test,10,nb07 score threshold,0.275,score,19.738,False,1.0,292,466,0.0025,0.0036,13.768,0.9969,0.9969,245938,
+yolo11n,val_in_sample,10,nb07 score threshold,0.275,score,19.738,False,1.0,358,472,0.0034,0.0047,19.738,0.996,0.996,205291,
+yolo11n,test,10,val score threshold,0.05,score,12.767,True,1.0,190,993,0.0016,0.0078,11.763,0.9952,0.9952,245938,
+yolo11n,val_in_sample,10,val score threshold,0.05,score,12.767,True,1.0,135,1243,0.0013,0.0123,12.631,0.9933,0.9933,205291,
+yolo11n,test,10,calibrated platt + Bayes,0.0909,probability (platt),19.533,False,1.0,286,494,0.0024,0.0039,13.638,0.9968,0.9968,245938,0.2462
+yolo11n,val_in_sample,10,calibrated platt + Bayes,0.0909,probability (platt),19.533,False,1.0,333,513,0.0032,0.0051,18.72,0.9959,0.9959,205291,0.2462
+yolo11n,test,10,calibrated isotonic + Bayes,0.0909,probability (isotonic),12.767,False,1.0,192,967,0.0016,0.0076,11.739,0.9953,0.9953,245938,0.053
+yolo11n,val_in_sample,10,calibrated isotonic + Bayes,0.0909,probability (isotonic),12.767,False,1.0,137,1210,0.0013,0.0119,12.568,0.9934,0.9934,205291,0.053
+yolo11n,test,20,nb07 score threshold,0.275,score,37.176,False,1.0,292,466,0.0025,0.0036,25.641,0.9969,0.9969,245938,
+yolo11n,val_in_sample,20,nb07 score threshold,0.275,score,37.176,False,1.0,358,472,0.0034,0.0047,37.176,0.996,0.996,205291,
+yolo11n,test,20,val score threshold,0.05,score,19.207,True,1.0,190,993,0.0016,0.0078,19.489,0.9952,0.9952,245938,
+yolo11n,val_in_sample,20,val score threshold,0.05,score,19.207,True,1.0,135,1243,0.0013,0.0123,19.207,0.9933,0.9933,205291,
+yolo11n,test,20,calibrated platt + Bayes,0.0476,probability (platt),31.789,False,1.0,267,549,0.0023,0.0043,23.945,0.9967,0.9967,245938,0.1969
+yolo11n,val_in_sample,20,calibrated platt + Bayes,0.0476,probability (platt),31.789,False,1.0,286,601,0.0028,0.0059,30.79,0.9957,0.9957,205291,0.1969
+yolo11n,test,20,calibrated isotonic + Bayes,0.0476,probability (isotonic),19.285,False,1.0,190,991,0.0016,0.0078,19.481,0.9952,0.9952,245938,0.0503
+yolo11n,val_in_sample,20,calibrated isotonic + Bayes,0.0476,probability (isotonic),19.285,False,1.0,135,1240,0.0013,0.0122,19.192,0.9933,0.9933,205291,0.0503
+yolo11s,test,0.5,nb07 score threshold,0.25,score,2.55,False,1.0,188,345,0.0016,0.0027,1.785,0.9978,0.9978,245938,
+yolo11s,val_in_sample,0.5,nb07 score threshold,0.25,score,2.55,False,1.0,245,401,0.0024,0.004,2.55,0.9969,0.9969,205291,
+yolo11s,test,0.5,val score threshold,0.385,score,2.384,False,1.0,237,310,0.002,0.0024,1.742,0.9978,0.9978,245938,
+yolo11s,val_in_sample,0.5,val score threshold,0.385,score,2.384,False,1.0,320,307,0.0031,0.003,2.275,0.9969,0.9969,205291,
+yolo11s,test,0.5,calibrated platt + Bayes,0.6667,probability (platt),2.336,True,1.0,299,287,0.0025,0.0022,1.775,0.9976,0.9976,245938,0.485
+yolo11s,val_in_sample,0.5,calibrated platt + Bayes,0.6667,probability (platt),2.336,True,1.0,415,269,0.004,0.0027,2.321,0.9967,0.9967,205291,0.485
+yolo11s,test,0.5,calibrated isotonic + Bayes,0.6667,probability (isotonic),2.397,False,1.0,237,310,0.002,0.0024,1.742,0.9978,0.9978,245938,0.3857
+yolo11s,val_in_sample,0.5,calibrated isotonic + Bayes,0.6667,probability (isotonic),2.397,False,1.0,320,307,0.0031,0.003,2.275,0.9969,0.9969,205291,0.3857
+yolo11s,test,1,nb07 score threshold,0.25,score,3.147,True,1.0,188,345,0.0016,0.0027,2.167,0.9978,0.9978,245938,
+yolo11s,val_in_sample,1,nb07 score threshold,0.25,score,3.147,True,1.0,245,401,0.0024,0.004,3.147,0.9969,0.9969,205291,
+yolo11s,test,1,val score threshold,0.38,score,3.161,False,1.0,235,312,0.002,0.0024,2.224,0.9978,0.9978,245938,
+yolo11s,val_in_sample,1,val score threshold,0.38,score,3.161,False,1.0,318,309,0.0031,0.003,3.054,0.9969,0.9969,205291,
+yolo11s,test,1,calibrated platt + Bayes,0.5,probability (platt),3.264,False,1.0,262,299,0.0022,0.0023,2.281,0.9977,0.9977,245938,0.4352
+yolo11s,val_in_sample,1,calibrated platt + Bayes,0.5,probability (platt),3.264,False,1.0,370,293,0.0036,0.0029,3.23,0.9968,0.9968,205291,0.4352
+yolo11s,test,1,calibrated isotonic + Bayes,0.5,probability (isotonic),3.171,False,1.0,235,312,0.002,0.0024,2.224,0.9978,0.9978,245938,0.3784
+yolo11s,val_in_sample,1,calibrated isotonic + Bayes,0.5,probability (isotonic),3.171,False,1.0,317,309,0.003,0.003,3.049,0.997,0.997,205291,0.3784
+yolo11s,test,2,nb07 score threshold,0.25,score,4.34,True,1.0,188,345,0.0016,0.0027,2.932,0.9978,0.9978,245938,
+yolo11s,val_in_sample,2,nb07 score threshold,0.25,score,4.34,True,1.0,245,401,0.0024,0.004,4.34,0.9969,0.9969,205291,
+yolo11s,test,2,val score threshold,0.17,score,4.501,False,1.0,159,388,0.0013,0.003,2.871,0.9978,0.9978,245938,
+yolo11s,val_in_sample,2,val score threshold,0.17,score,4.501,False,1.0,210,456,0.002,0.0045,4.267,0.9968,0.9968,205291,
+yolo11s,test,2,calibrated platt + Bayes,0.3333,probability (platt),4.73,False,1.0,237,310,0.002,0.0024,3.188,0.9978,0.9978,245938,0.3853
+yolo11s,val_in_sample,2,calibrated platt + Bayes,0.3333,probability (platt),4.73,False,1.0,320,307,0.0031,0.003,4.613,0.9969,0.9969,205291,0.3853
+yolo11s,test,2,calibrated isotonic + Bayes,0.3333,probability (isotonic),4.501,False,1.0,159,388,0.0013,0.003,2.871,0.9978,0.9978,245938,0.1694
+yolo11s,val_in_sample,2,calibrated isotonic + Bayes,0.3333,probability (isotonic),4.501,False,1.0,209,457,0.002,0.0045,4.262,0.9968,0.9968,205291,0.1694
+yolo11s,test,5,nb07 score threshold,0.25,score,7.92,False,1.0,188,345,0.0016,0.0027,5.225,0.9978,0.9978,245938,
+yolo11s,val_in_sample,5,nb07 score threshold,0.25,score,7.92,False,1.0,245,401,0.0024,0.004,7.92,0.9969,0.9969,205291,
+yolo11s,test,5,val score threshold,0.075,score,7.351,False,1.0,136,477,0.0012,0.0037,4.704,0.9975,0.9975,245938,
+yolo11s,val_in_sample,5,val score threshold,0.075,score,7.351,False,1.0,173,600,0.0017,0.0059,7.136,0.9962,0.9962,205291,
+yolo11s,test,5,calibrated platt + Bayes,0.1667,probability (platt),8.895,False,1.0,209,324,0.0018,0.0025,5.566,0.9978,0.9978,245938,0.3193
+yolo11s,val_in_sample,5,calibrated platt + Bayes,0.1667,probability (platt),8.895,False,1.0,288,346,0.0028,0.0034,8.7,0.9969,0.9969,205291,0.3193
+yolo11s,test,5,calibrated isotonic + Bayes,0.1667,probability (isotonic),7.214,True,1.0,136,477,0.0012,0.0037,4.704,0.9975,0.9975,245938,0.0745
+yolo11s,val_in_sample,5,calibrated isotonic + Bayes,0.1667,probability (isotonic),7.214,True,1.0,171,600,0.0016,0.0059,7.088,0.9962,0.9962,205291,0.0745
+yolo11s,test,10,nb07 score threshold,0.25,score,13.888,False,1.0,188,345,0.0016,0.0027,9.047,0.9978,0.9978,245938,
+yolo11s,val_in_sample,10,nb07 score threshold,0.25,score,13.888,False,1.0,245,401,0.0024,0.004,13.888,0.9969,0.9969,205291,
+yolo11s,test,10,val score threshold,0.055,score,11.126,True,1.0,131,513,0.0011,0.004,7.412,0.9974,0.9974,245938,
+yolo11s,val_in_sample,10,val score threshold,0.055,score,11.126,True,1.0,162,664,0.0016,0.0066,11.126,0.996,0.996,205291,
+yolo11s,test,10,calibrated platt + Bayes,0.0909,probability (platt),14.643,False,1.0,193,337,0.0016,0.0026,9.218,0.9978,0.9978,245938,0.2694
+yolo11s,val_in_sample,10,calibrated platt + Bayes,0.0909,probability (platt),14.643,False,1.0,255,388,0.0025,0.0038,14.311,0.9969,0.9969,205291,0.2694
+yolo11s,test,10,calibrated isotonic + Bayes,0.0909,probability (isotonic),11.131,False,1.0,131,514,0.0011,0.004,7.417,0.9974,0.9974,245938,0.054
+yolo11s,val_in_sample,10,calibrated isotonic + Bayes,0.0909,probability (isotonic),11.131,False,1.0,161,667,0.0015,0.0066,11.092,0.996,0.996,205291,0.054
+yolo11s,test,20,nb07 score threshold,0.25,score,25.822,False,1.0,188,345,0.0016,0.0027,16.691,0.9978,0.9978,245938,
+yolo11s,val_in_sample,20,nb07 score threshold,0.25,score,25.822,False,1.0,245,401,0.0024,0.004,25.822,0.9969,0.9969,205291,
+yolo11s,test,20,val score threshold,0.055,score,19.075,False,1.0,131,513,0.0011,0.004,12.739,0.9974,0.9974,245938,
+yolo11s,val_in_sample,20,val score threshold,0.055,score,19.075,False,1.0,162,664,0.0016,0.0066,19.017,0.996,0.996,205291,
+yolo11s,test,20,calibrated platt + Bayes,0.0476,probability (platt),25.208,False,1.0,179,358,0.0015,0.0028,16.012,0.9978,0.9978,245938,0.2195
+yolo11s,val_in_sample,20,calibrated platt + Bayes,0.0476,probability (platt),25.208,False,1.0,233,423,0.0022,0.0042,24.76,0.9968,0.9968,205291,0.2195
+yolo11s,test,20,calibrated isotonic + Bayes,0.0476,probability (isotonic),19.022,True,1.0,131,514,0.0011,0.004,12.743,0.9974,0.9974,245938,0.054
+yolo11s,val_in_sample,20,calibrated isotonic + Bayes,0.0476,probability (isotonic),19.022,True,1.0,161,667,0.0015,0.0066,18.934,0.996,0.996,205291,0.054

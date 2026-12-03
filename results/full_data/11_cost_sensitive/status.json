@@ -1,0 +1,34 @@
+{
+  "notebook": "11_cost_sensitive_occupancy_and_calibration",
+  "run_id": "cst-20261130-161007-5c6c73",
+  "state": "COMPLETE",
+  "config_hash": "ec9eafe012ee",
+  "message": "smoke=False",
+  "updated_utc": "2026-11-30T16:10:28Z",
+  "extra": {
+    "yolo11n": {
+      "calibrator": "isotonic",
+      "test_ece": 0.00067,
+      "rule_per_ratio": {
+        "0.5": "val score threshold",
+        "1": "val score threshold",
+        "2": "val score threshold",
+        "5": "calibrated isotonic + Bayes",
+        "10": "val score threshold",
+        "20": "val score threshold"
+      }
+    },
+    "yolo11s": {
+      "calibrator": "isotonic",
+      "test_ece": 0.00069,
+      "rule_per_ratio": {
+        "0.5": "calibrated platt + Bayes",
+        "1": "nb07 score threshold",
+        "2": "nb07 score threshold",
+        "5": "calibrated isotonic + Bayes",
+        "10": "val score threshold",
+        "20": "calibrated isotonic + Bayes"
+      }
+    }
+  }
+}

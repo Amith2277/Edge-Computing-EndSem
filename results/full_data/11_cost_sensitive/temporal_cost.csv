@@ -1,0 +1,33 @@
+model,split,setting,FV,FO,n,macro_f1,false_per_1000,missed,delay_fr
+yolo11n,val,none,358,472,205291,0.996,1.3298,32,0.005
+yolo11n,val,gated k=2 gate=0.75,473,403,205291,0.9957,0.4676,47,0.037
+yolo11n,val,asymmetric k_occ=1 k_vac=2,223,2241,205291,0.988,0.7355,361,0.329
+yolo11n,val,asymmetric gate=0.5 k_occ=1 k_vac=2,284,522,205291,0.9961,0.984,33,0.007
+yolo11n,val,asymmetric gate=0.75 k_occ=1 k_vac=2,263,555,205291,0.996,0.8768,36,0.009
+yolo11n,val,asymmetric k_occ=1 k_vac=3,184,3645,205291,0.9813,0.5797,573,0.576
+yolo11n,val,asymmetric gate=0.5 k_occ=1 k_vac=3,273,541,205291,0.996,0.9401,34,0.007
+yolo11n,val,asymmetric gate=0.75 k_occ=1 k_vac=3,242,591,205291,0.9959,0.794,40,0.008
+yolo11n,test,none,292,466,245938,0.9969,1.0165,37,0.005
+yolo11n,test,gated k=2 gate=0.75,458,400,245938,0.9965,0.492,56,0.034
+yolo11n,test,asymmetric k_occ=1 k_vac=2,174,2764,245938,0.988,0.6384,523,0.325
+yolo11n,test,asymmetric gate=0.5 k_occ=1 k_vac=2,256,501,245938,0.9969,0.8783,43,0.007
+yolo11n,test,asymmetric gate=0.75 k_occ=1 k_vac=2,242,522,245938,0.9969,0.8498,46,0.008
+yolo11n,test,asymmetric k_occ=1 k_vac=3,128,4559,245938,0.9809,0.4635,803,0.575
+yolo11n,test,asymmetric gate=0.5 k_occ=1 k_vac=3,253,506,245938,0.9969,0.8661,45,0.007
+yolo11n,test,asymmetric gate=0.75 k_occ=1 k_vac=3,234,541,245938,0.9968,0.8173,49,0.009
+yolo11s,val,none,245,401,205291,0.9969,0.9206,27,0.004
+yolo11s,val,gated k=2 gate=0.75,298,356,205291,0.9968,0.3556,35,0.019
+yolo11s,val,asymmetric k_occ=1 k_vac=2,171,2160,205291,0.9886,0.4969,355,0.329
+yolo11s,val,asymmetric gate=0.5 k_occ=1 k_vac=2,209,433,205291,0.9969,0.7112,28,0.005
+yolo11s,val,asymmetric gate=0.75 k_occ=1 k_vac=2,200,454,205291,0.9968,0.6284,29,0.005
+yolo11s,val,asymmetric k_occ=1 k_vac=3,151,3552,205291,0.9819,0.414,564,0.578
+yolo11s,val,asymmetric gate=0.5 k_occ=1 k_vac=3,206,438,205291,0.9969,0.6966,28,0.005
+yolo11s,val,asymmetric gate=0.75 k_occ=1 k_vac=3,193,466,205291,0.9968,0.6138,30,0.005
+yolo11s,test,none,188,345,245938,0.9978,0.6384,33,0.003
+yolo11s,test,gated k=2 gate=0.75,254,293,245938,0.9978,0.3497,41,0.016
+yolo11s,test,asymmetric k_occ=1 k_vac=2,118,2618,245938,0.9889,0.3985,516,0.325
+yolo11s,test,asymmetric gate=0.5 k_occ=1 k_vac=2,163,363,245938,0.9979,0.553,34,0.003
+yolo11s,test,asymmetric gate=0.75 k_occ=1 k_vac=2,155,371,245938,0.9979,0.5245,34,0.004
+yolo11s,test,asymmetric k_occ=1 k_vac=3,95,4398,245938,0.9817,0.3294,795,0.574
+yolo11s,test,asymmetric gate=0.5 k_occ=1 k_vac=3,159,366,245938,0.9979,0.5449,34,0.003
+yolo11s,test,asymmetric gate=0.75 k_occ=1 k_vac=3,150,376,245938,0.9979,0.5123,34,0.004

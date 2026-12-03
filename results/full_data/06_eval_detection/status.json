@@ -1,0 +1,18 @@
+{
+  "notebook": "06_eval_detection",
+  "run_id": "evaldet-20261130-054609-c01d48",
+  "state": "COMPLETE",
+  "config_hash": "d00e15dc0608",
+  "message": "smoke=False evaluated=['yolo11n', 'yolo11s'] missing=[]",
+  "updated_utc": "2026-11-30T06:01:32Z",
+  "extra": {
+    "yolo11n": {
+      "test_mAP50-95": 0.8616,
+      "operating_conf": 0.5185
+    },
+    "yolo11s": {
+      "test_mAP50-95": 0.8753,
+      "operating_conf": 0.4625
+    }
+  }
+}

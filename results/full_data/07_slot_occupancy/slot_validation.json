@@ -1,0 +1,46 @@
+{
+  "slots": 717,
+  "slots_per_camera": {
+    "CNRPark-EXT/camera1": 35,
+    "CNRPark-EXT/camera2": 10,
+    "CNRPark-EXT/camera3": 23,
+    "CNRPark-EXT/camera4": 43,
+    "CNRPark-EXT/camera5": 55,
+    "CNRPark-EXT/camera6": 55,
+    "CNRPark-EXT/camera7": 53,
+    "CNRPark-EXT/camera8": 55,
+    "CNRPark-EXT/camera9": 37,
+    "PKLot/PUCPR": 195,
+    "PKLot/UFPR04": 110,
+    "PKLot/UFPR05": 46
+  },
+  "duplicate_slot_ids": [],
+  "same_slot_twice_in_one_image": 0,
+  "out_of_range": {
+    "count": 0,
+    "sample": []
+  },
+  "zero_area": {
+    "count": 0,
+    "sample": []
+  },
+  "not_simple": {
+    "count": 0,
+    "sample": []
+  },
+  "too_few_points": {
+    "count": 0,
+    "sample": []
+  },
+  "mixed_ref_sizes": {
+    "count": 0,
+    "sample": []
+  },
+  "ok": true,
+  "transform": {
+    "checked": 40,
+    "size_mismatch": 0,
+    "sample": [],
+    "rule": "identity (export keeps the original resolution)"
+  }
+}

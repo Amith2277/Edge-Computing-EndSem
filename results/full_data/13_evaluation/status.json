@@ -1,0 +1,45 @@
+{
+  "notebook": "13_end_to_end_evaluation",
+  "run_id": "evl-20261130-172811-ad22a6",
+  "state": "COMPLETE",
+  "config_hash": "6096997852f9",
+  "message": "smoke=False",
+  "updated_utc": "2026-11-30T17:30:16Z",
+  "extra": {
+    "fixed YOLO11n": {
+      "macro_f1": 0.9958,
+      "cost_per_1000_decisions": 7.388,
+      "cost_per_frame": 1.0
+    },
+    "fixed YOLO11s": {
+      "macro_f1": 0.9975,
+      "cost_per_1000_decisions": 4.664,
+      "cost_per_frame": 2.48
+    },
+    "periodic YOLO11n c=2": {
+      "macro_f1": 0.984,
+      "cost_per_1000_decisions": 48.695,
+      "cost_per_frame": 0.5044
+    },
+    "scene-triggered, no slot risk": {
+      "macro_f1": 0.9965,
+      "cost_per_1000_decisions": 6.172,
+      "cost_per_frame": 1.4548
+    },
+    "AdaptivePark (accuracy point)": {
+      "macro_f1": 0.9967,
+      "cost_per_1000_decisions": 6.164,
+      "cost_per_frame": 1.3529
+    },
+    "AdaptivePark (efficiency point)": {
+      "macro_f1": 0.9962,
+      "cost_per_1000_decisions": 7.286,
+      "cost_per_frame": 1.1504
+    },
+    "oracle (labels; upper bound)": {
+      "macro_f1": 0.9978,
+      "cost_per_1000_decisions": 4.107,
+      "cost_per_frame": 1.212
+    }
+  }
+}

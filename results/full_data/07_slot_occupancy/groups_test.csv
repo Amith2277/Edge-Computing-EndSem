@@ -1,0 +1,47 @@
+model,group,images,days,slots,accuracy,macro_f1,FV,FO,false_vacant_rate,false_occupied_rate,note,n_wrong_s_right,n_right_s_wrong
+yolo11n,all,2597,18,245938,0.9969,0.9969,292,466,0.0025,0.0036,,334,109
+yolo11n,camera:CNRPark-EXT/camera1,59,3,2065,0.9608,0.9462,61,20,0.0384,0.0421,fewer than 100 images,30,7
+yolo11n,camera:CNRPark-EXT/camera2,59,3,590,1.0,1.0,0,0,0.0,0.0,fewer than 100 images,0,0
+yolo11n,camera:CNRPark-EXT/camera3,58,3,1334,0.9955,0.9936,4,2,0.0039,0.0066,fewer than 100 images,1,0
+yolo11n,camera:CNRPark-EXT/camera4,57,3,2451,0.9963,0.9954,0,9,0.0,0.0134,fewer than 100 images,1,1
+yolo11n,camera:CNRPark-EXT/camera5,60,3,3300,0.9888,0.9867,3,34,0.0013,0.0337,fewer than 100 images,5,5
+yolo11n,camera:CNRPark-EXT/camera6,59,3,3245,0.9867,0.9844,8,35,0.0036,0.0347,fewer than 100 images,18,5
+yolo11n,camera:CNRPark-EXT/camera7,59,3,3127,0.9706,0.9655,38,54,0.0176,0.0557,fewer than 100 images,31,13
+yolo11n,camera:CNRPark-EXT/camera8,58,3,3190,0.9981,0.9975,1,5,0.0004,0.0063,fewer than 100 images,1,0
+yolo11n,camera:CNRPark-EXT/camera9,61,3,2257,0.9934,0.9923,7,8,0.0045,0.0112,fewer than 100 images,10,2
+yolo11n,camera:PKLot/PUCPR,902,6,175890,0.9984,0.9983,61,229,0.0008,0.0023,,139,66
+yolo11n,camera:PKLot/UFPR04,517,4,18681,0.9994,0.9994,4,7,0.0005,0.0006,,8,2
+yolo11n,camera:PKLot/UFPR05,648,5,29808,0.9944,0.9935,105,63,0.0052,0.0066,,90,8
+yolo11n,climate:cloudy,776,8,83522,0.9994,0.9994,8,42,0.0003,0.0008,,18,18
+yolo11n,climate:overcast,183,1,7402,0.9885,0.9858,15,70,0.0028,0.0331,fewer than 3 days,21,5
+yolo11n,climate:rainy,266,5,20206,0.9917,0.9917,87,80,0.0081,0.0085,,56,27
+yolo11n,climate:sunny,1372,13,134808,0.9966,0.9966,182,274,0.0026,0.0042,,239,59
+yolo11n,day_type:flagged,841,6,81604,0.9992,0.9986,29,38,0.002,0.0006,,24,29
+yolo11n,day_type:normal,1756,12,164334,0.9958,0.9955,263,428,0.0025,0.007,,310,80
+yolo11n,site:CNRPark-EXT,530,3,21559,0.9866,0.9834,122,167,0.0079,0.0276,,97,33
+yolo11n,site:PUCPR,902,6,175890,0.9984,0.9983,61,229,0.0008,0.0023,,139,66
+yolo11n,site:UFPR04,517,4,18681,0.9994,0.9994,4,7,0.0005,0.0006,,8,2
+yolo11n,site:UFPR05,648,5,29808,0.9944,0.9935,105,63,0.0052,0.0066,,90,8
+yolo11s,all,2597,18,245938,0.9978,0.9978,188,345,0.0016,0.0027,,334,109
+yolo11s,camera:CNRPark-EXT/camera1,59,3,2065,0.9719,0.9609,39,19,0.0245,0.04,fewer than 100 images,30,7
+yolo11s,camera:CNRPark-EXT/camera2,59,3,590,1.0,1.0,0,0,0.0,0.0,fewer than 100 images,0,0
+yolo11s,camera:CNRPark-EXT/camera3,58,3,1334,0.9963,0.9947,3,2,0.0029,0.0066,fewer than 100 images,1,0
+yolo11s,camera:CNRPark-EXT/camera4,57,3,2451,0.9963,0.9954,1,8,0.0006,0.0119,fewer than 100 images,1,1
+yolo11s,camera:CNRPark-EXT/camera5,60,3,3300,0.9888,0.9867,4,33,0.0017,0.0327,fewer than 100 images,5,5
+yolo11s,camera:CNRPark-EXT/camera6,59,3,3245,0.9908,0.9892,12,18,0.0054,0.0178,fewer than 100 images,18,5
+yolo11s,camera:CNRPark-EXT/camera7,59,3,3127,0.9763,0.9723,33,41,0.0153,0.0423,fewer than 100 images,31,13
+yolo11s,camera:CNRPark-EXT/camera8,58,3,3190,0.9984,0.9979,1,4,0.0004,0.0051,fewer than 100 images,1,0
+yolo11s,camera:CNRPark-EXT/camera9,61,3,2257,0.9969,0.9964,3,4,0.0019,0.0056,fewer than 100 images,10,2
+yolo11s,camera:PKLot/PUCPR,902,6,175890,0.9988,0.9987,43,174,0.0006,0.0017,,139,66
+yolo11s,camera:PKLot/UFPR04,517,4,18681,0.9997,0.9997,1,4,0.0001,0.0004,,8,2
+yolo11s,camera:PKLot/UFPR05,648,5,29808,0.9971,0.9967,48,38,0.0024,0.004,,90,8
+yolo11s,climate:cloudy,776,8,83522,0.9994,0.9994,5,45,0.0002,0.0009,,18,18
+yolo11s,climate:overcast,183,1,7402,0.9907,0.9885,12,57,0.0023,0.0269,fewer than 3 days,21,5
+yolo11s,climate:rainy,266,5,20206,0.9932,0.9931,75,63,0.0069,0.0067,,56,27
+yolo11s,climate:sunny,1372,13,134808,0.998,0.9979,96,180,0.0014,0.0028,,239,59
+yolo11s,day_type:flagged,841,6,81604,0.9991,0.9985,18,54,0.0012,0.0008,,24,29
+yolo11s,day_type:normal,1756,12,164334,0.9972,0.997,170,291,0.0016,0.0048,,310,80
+yolo11s,site:CNRPark-EXT,530,3,21559,0.9896,0.9871,96,129,0.0062,0.0213,,97,33
+yolo11s,site:PUCPR,902,6,175890,0.9988,0.9987,43,174,0.0006,0.0017,,139,66
+yolo11s,site:UFPR04,517,4,18681,0.9997,0.9997,1,4,0.0001,0.0004,,8,2
+yolo11s,site:UFPR05,648,5,29808,0.9971,0.9967,48,38,0.0024,0.004,,90,8

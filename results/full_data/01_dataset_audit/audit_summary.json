@@ -1,0 +1,195 @@
+{
+  "mode": "full",
+  "root": "/kaggle/input/datasets/dsbd-research/metapklot-dataset",
+  "total_files": 16603,
+  "image_files": 16476,
+  "annotation_like_files": 4,
+  "video_files": 0,
+  "other_extensions": {
+    ".xz": 64,
+    ".py": 36,
+    "<none>": 20,
+    ".md": 2,
+    ".sh": 1
+  },
+  "images_inspected": 16476,
+  "annotation_files_summarized": 4,
+  "corrupt_or_unreadable_images": 0,
+  "exact_duplicate_groups": 1,
+  "near_duplicate_pairs_found": 2000,
+  "near_duplicate_note": "Pairs capped at 2000; hash buckets use top-16-bit prefix, so this is a lower bound.",
+  "image_size_distribution_top": [
+    {
+      "size": [
+        1280,
+        720
+      ],
+      "count": 12403
+    },
+    {
+      "size": [
+        1000,
+        750
+      ],
+      "count": 4073
+    }
+  ],
+  "image_formats": {
+    "JPEG": 16476
+  },
+  "images_with_same_stem_annotation_file": 0,
+  "annotation_kinds": {
+    "txt": 4
+  },
+  "metadata_hints": {
+    "folder_names_by_depth": {
+      "0": {
+        "distinct": 3,
+        "top": [
+          [
+            "PKLot",
+            12400
+          ],
+          [
+            "CNRPark-EXT",
+            4073
+          ],
+          [
+            "readme_images",
+            3
+          ]
+        ]
+      },
+      "1": {
+        "distinct": 12,
+        "top": [
+          [
+            "PUCPR",
+            4474
+          ],
+          [
+            "UFPR05",
+            4135
+          ],
+          [
+            "UFPR04",
+            3791
+          ],
+          [
+            "camera2",
+            457
+          ],
+          [
+            "camera6",
+            455
+          ],
+          [
+            "camera7",
+            455
+          ],
+          [
+            "camera5",
+            454
+          ],
+          [
+            "camera1",
+            452
+          ],
+          [
+            "camera3",
+            452
+          ],
+          [
+            "camera9",
+            451
+          ]
+        ]
+      },
+      "2": {
+        "distinct": 6,
+        "top": [
+          [
+            "Sunny",
+            6897
+          ],
+          [
+            "Cloudy",
+            4161
+          ],
+          [
+            "SUNNY",
+            1780
+          ],
+          [
+            "Rainy",
+            1342
+          ],
+          [
+            "OVERCAST",
+            1240
+          ],
+          [
+            "RAINY",
+            1053
+          ]
+        ]
+      },
+      "3": {
+        "distinct": 123,
+        "top": [
+          [
+            "2016-02-12",
+            190
+          ],
+          [
+            "2015-11-12",
+            186
+          ],
+          [
+            "2012-10-11",
+            185
+          ],
+          [
+            "2015-11-16",
+            183
+          ],
+          [
+            "2015-11-22",
+            182
+          ],
+          [
+            "2016-01-16",
+            180
+          ],
+          [
+            "2015-11-20",
+            179
+          ],
+          [
+            "2015-11-25",
+            179
+          ],
+          [
+            "2015-11-29",
+            179
+          ],
+          [
+            "2015-11-27",
+            179
+          ]
+        ]
+      }
+    },
+    "paths_with_date_like_token": 16473,
+    "filenames_with_time_like_token": 16473,
+    "date_like_fraction": 0.9998,
+    "time_like_fraction": 0.9998,
+    "caveat": "Pattern hints only. Real timestamps/sequence ids must come from annotation or metadata files."
+  },
+  "not_determined_here": [
+    "Vehicle bounding boxes vs masks, class mapping: read the annotation_inventory details.",
+    "Slot polygons and slot occupancy ground truth: confirm in notebook 02 by inspecting annotation files.",
+    "Real timestamps/sequence ids: only if present in annotations or metadata."
+  ],
+  "smoke_warning": ""
+}

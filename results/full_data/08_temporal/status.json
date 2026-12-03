@@ -1,0 +1,24 @@
+{
+  "notebook": "08_temporal_validation",
+  "run_id": "tmp-20261130-094727-a1a4eb",
+  "state": "COMPLETE",
+  "config_hash": "3015356e19b8",
+  "message": "smoke=False models=['yolo11n', 'yolo11s']",
+  "updated_utc": "2026-11-30T09:47:45Z",
+  "extra": {
+    "yolo11n": {
+      "chosen_on_val": "gated k=2 gate=0.75",
+      "test_none_accuracy": 0.9969,
+      "test_chosen_accuracy": 0.9965,
+      "test_false_per_1000_none": 1.0165,
+      "test_false_per_1000_chosen": 0.492
+    },
+    "yolo11s": {
+      "chosen_on_val": "gated k=2 gate=0.75",
+      "test_none_accuracy": 0.9978,
+      "test_chosen_accuracy": 0.9978,
+      "test_false_per_1000_none": 0.6384,
+      "test_false_per_1000_chosen": 0.3497
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "run_id": "yolo11n-20261129-174650-9b0a4d",
+  "config_hash": "13f88746b74b",
+  "smoke_test": false,
+  "model_variant": "yolo11n",
+  "status": "fine-tuned from COCO-pretrained yolo11n.pt on MetaPKLot (single class car)",
+  "checkpoint_path": "/kaggle/working/artifacts/train/yolo11n_f1.0/best.pt",
+  "checkpoint_sha256": "826522fcfbd48f38f77e4ea5b8f432dfb488fa1f3f3795a4e7c62cc069a3ef8b",
+  "checkpoint_size_bytes": 5458906,
+  "dataset_split_hash": "e55166f79393dda0",
+  "subset_fraction": 1.0,
+  "class_names": {
+    "0": "car"
+  },
+  "imgsz": 640,
+  "batch": 32,
+  "epochs_configured": 50,
+  "epochs_completed": 50,
+  "optimizer_config": "auto",
+  "optimizer_used": "AdamW(lr=0.002, momentum=0.9)",
+  "lr_schedule": {
+    "lr0": 0.01,
+    "lrf": 0.01,
+    "cos_lr": false,
+    "momentum": 0.937,
+    "weight_decay": 0.0005,
+    "warmup_epochs": 3.0,
+    "warmup_momentum": 0.8,
+    "warmup_bias_lr": 0.1
+  },
+  "augmentation": {
+    "hsv_h": 0.015,
+    "hsv_s": 0.7,
+    "hsv_v": 0.4,
+    "degrees": 0.0,
+    "translate": 0.1,
+    "scale": 0.5,
+    "shear": 0.0,
+    "perspective": 0.0,
+    "flipud": 0.0,
+    "fliplr": 0.5,
+    "bgr": 0.0,
+    "mosaic": 1.0,
+    "mixup": 0.0,
+    "copy_paste": 0.0,
+    "copy_paste_mode": "flip",
+    "auto_augment": "randaugment",
+    "erasing": 0.4,
+    "crop_fraction": 1.0,
+    "close_mosaic": 10
+  },
+  "seed": 42,
+  "deterministic": true,
+  "early_stopping": {
+    "patience": 20,
+    "stopped_early": false
+  },
+  "best_epoch": {
+    "epoch": 48,
+    "fitness": 0.873882,
+    "metrics": {
+      "metrics/precision(B)": 0.99355,
+      "metrics/recall(B)": 0.98379,
+      "metrics/mAP50(B)": 0.99468,
+      "metrics/mAP50-95(B)": 0.86046
+    }
+  },
+  "training_duration_s": 7896.5,
+  "training_precision": "AMP (mixed fp16/fp32)",
+  "parameters": 2590035,
+  "gflops_at_imgsz": 6.44,
+  "kaggle_benchmark": {
+    "environment": "Kaggle Tesla T4",
+    "precision": "fp16",
+    "imgsz": 640,
+    "batch": 1,
+    "warmup_images": 10,
+    "model_load_s": 0.078,
+    "inference_ms": {
+      "n": 100,
+      "mean_ms": 10.391,
+      "min_ms": 8.363,
+      "p50_ms": 8.532,
+      "p90_ms": 9.825,
+      "p95_ms": 9.96,
+      "p99_ms": 12.721,
+      "max_ms": 173.706
+    },
+    "end_to_end_ms": {
+      "n": 100,
+      "mean_ms": 13.309,
+      "min_ms": 10.345,
+      "p50_ms": 11.41,
+      "p90_ms": 12.967,
+      "p95_ms": 13.918,
+      "p99_ms": 16.952,
+      "max_ms": 177.354
+    },
+    "peak_gpu_memory_mb": 161.6
+  },
+  "resumed": false,
+  "training_duration_note": "wall time of this session",
+  "val_metrics_best_pt": {
+    "precision": 0.9934480785482482,
+    "recall": 0.9838236145455147,
+    "mAP50": 0.994675815232615,
+    "mAP50-95": 0.8617452843932506,
+    "speed_ms_per_image": {
+      "preprocess": 0.15,
+      "inference": 2.811,
+      "loss": 0.0,
+      "postprocess": 0.899
+    }
+  },
+  "lr_schedule_note": "lr_schedule holds the configured values; with optimizer=auto ultralytics picks lr0 and momentum itself (see optimizer_used)",
+  "train_args_requested": {
+    "imgsz": 640,
+    "epochs": 50,
+    "batch": 32,
+    "optimizer": "auto",
+    "patience": 20,
+    "seed": 42,
+    "deterministic": true,
+    "workers": 4,
+    "cache": "ram",
+    "save_period": 10,
+    "amp": true,
+    "data": "/kaggle/working/data/data_f1.0.yaml",
+    "project": "/kaggle/working/runs",
+    "name": "yolo11n_f1.0",
+    "exist_ok": true,
+    "single_cls": true,
+    "plots": true,
+    "val": true,
+    "device": 0
+  }
+}

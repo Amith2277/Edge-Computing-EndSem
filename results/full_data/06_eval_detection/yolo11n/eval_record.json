@@ -1,0 +1,540 @@
+{
+  "run_id": "evaldet-20261130-054609-c01d48",
+  "config_hash": "d00e15dc0608",
+  "smoke_test": false,
+  "model_variant": "yolo11n",
+  "weights": "/kaggle/input/notebooks/amith23263/04-train-yolo11n-not-smoked/artifacts/train/yolo11n_f1.0/best.pt",
+  "checkpoint_sha256": "826522fcfbd48f38f77e4ea5b8f432dfb488fa1f3f3795a4e7c62cc069a3ef8b",
+  "dataset_split_hash": "e55166f79393dda0",
+  "split": "test",
+  "imgsz": 640,
+  "batch": 32,
+  "environment": "Kaggle Tesla T4",
+  "operating_conf": {
+    "chosen_on": "val (2304 images)",
+    "rule": "max F1 (class mean, unsmoothed)",
+    "conf": 0.5185,
+    "f1": 0.9886
+  },
+  "test": {
+    "precision_at_best_f1": 0.9936,
+    "recall_at_best_f1": 0.9875,
+    "mAP50": 0.9947,
+    "mAP50-95": 0.8616,
+    "best_f1_on_this_set": {
+      "conf": 0.5485,
+      "f1": 0.9906
+    },
+    "at_operating_conf": {
+      "precision": 0.9928,
+      "recall": 0.9881,
+      "f1": 0.9904,
+      "conf": 0.5185
+    },
+    "images": 2597,
+    "cars": 136327,
+    "days": 18,
+    "note": "",
+    "eval_seconds": 45.6,
+    "speed_ms_per_image_kaggle_t4": {
+      "preprocess": 0.237,
+      "inference": 3.031,
+      "loss": 0.001,
+      "postprocess": 0.881
+    },
+    "per_class_ap": {
+      "car": {
+        "AP50": 0.9947,
+        "AP50-95": 0.8616
+      }
+    }
+  },
+  "groups": {
+    "camera:CNRPark-EXT/camera1": {
+      "precision_at_best_f1": 0.9588,
+      "recall_at_best_f1": 0.9383,
+      "mAP50": 0.9779,
+      "mAP50-95": 0.8298,
+      "best_f1_on_this_set": {
+        "conf": 0.4925,
+        "f1": 0.9494
+      },
+      "at_operating_conf": {
+        "precision": 0.9719,
+        "recall": 0.9241,
+        "f1": 0.9474,
+        "conf": 0.5185
+      },
+      "images": 59,
+      "cars": 1909,
+      "days": 3,
+      "note": "fewer than 100 images",
+      "eval_seconds": 1.5
+    },
+    "camera:CNRPark-EXT/camera2": {
+      "precision_at_best_f1": 0.9925,
+      "recall_at_best_f1": 0.9475,
+      "mAP50": 0.9901,
+      "mAP50-95": 0.8971,
+      "best_f1_on_this_set": {
+        "conf": 0.4735,
+        "f1": 0.9705
+      },
+      "at_operating_conf": {
+        "precision": 0.9937,
+        "recall": 0.9467,
+        "f1": 0.9696,
+        "conf": 0.5185
+      },
+      "images": 59,
+      "cars": 833,
+      "days": 3,
+      "note": "fewer than 100 images",
+      "eval_seconds": 1.4
+    },
+    "camera:CNRPark-EXT/camera3": {
+      "precision_at_best_f1": 0.9836,
+      "recall_at_best_f1": 0.9639,
+      "mAP50": 0.9905,
+      "mAP50-95": 0.8541,
+      "best_f1_on_this_set": {
+        "conf": 0.3824,
+        "f1": 0.974
+      },
+      "at_operating_conf": {
+        "precision": 0.9885,
+        "recall": 0.9533,
+        "f1": 0.9706,
+        "conf": 0.5185
+      },
+      "images": 58,
+      "cars": 1441,
+      "days": 3,
+      "note": "fewer than 100 images",
+      "eval_seconds": 1.6
+    },
+    "camera:CNRPark-EXT/camera4": {
+      "precision_at_best_f1": 0.9962,
+      "recall_at_best_f1": 0.9968,
+      "mAP50": 0.995,
+      "mAP50-95": 0.8829,
+      "best_f1_on_this_set": {
+        "conf": 0.2392,
+        "f1": 0.9966
+      },
+      "at_operating_conf": {
+        "precision": 0.9979,
+        "recall": 0.9898,
+        "f1": 0.9938,
+        "conf": 0.5185
+      },
+      "images": 57,
+      "cars": 1897,
+      "days": 3,
+      "note": "fewer than 100 images",
+      "eval_seconds": 1.4
+    },
+    "camera:CNRPark-EXT/camera5": {
+      "precision_at_best_f1": 0.9979,
+      "recall_at_best_f1": 0.9852,
+      "mAP50": 0.9948,
+      "mAP50-95": 0.886,
+      "best_f1_on_this_set": {
+        "conf": 0.5195,
+        "f1": 0.9915
+      },
+      "at_operating_conf": {
+        "precision": 0.9965,
+        "recall": 0.9861,
+        "f1": 0.9913,
+        "conf": 0.5185
+      },
+      "images": 60,
+      "cars": 2373,
+      "days": 3,
+      "note": "fewer than 100 images",
+      "eval_seconds": 1.6
+    },
+    "camera:CNRPark-EXT/camera6": {
+      "precision_at_best_f1": 0.9896,
+      "recall_at_best_f1": 0.9805,
+      "mAP50": 0.9941,
+      "mAP50-95": 0.8886,
+      "best_f1_on_this_set": {
+        "conf": 0.5886,
+        "f1": 0.9861
+      },
+      "at_operating_conf": {
+        "precision": 0.9844,
+        "recall": 0.9835,
+        "f1": 0.984,
+        "conf": 0.5185
+      },
+      "images": 59,
+      "cars": 2306,
+      "days": 3,
+      "note": "fewer than 100 images",
+      "eval_seconds": 1.6
+    },
+    "camera:CNRPark-EXT/camera7": {
+      "precision_at_best_f1": 0.9824,
+      "recall_at_best_f1": 0.9559,
+      "mAP50": 0.9894,
+      "mAP50-95": 0.8512,
+      "best_f1_on_this_set": {
+        "conf": 0.4464,
+        "f1": 0.9699
+      },
+      "at_operating_conf": {
+        "precision": 0.9875,
+        "recall": 0.9475,
+        "f1": 0.9671,
+        "conf": 0.5185
+      },
+      "images": 59,
+      "cars": 2332,
+      "days": 3,
+      "note": "fewer than 100 images",
+      "eval_seconds": 1.5
+    },
+    "camera:CNRPark-EXT/camera8": {
+      "precision_at_best_f1": 0.9961,
+      "recall_at_best_f1": 0.9731,
+      "mAP50": 0.9857,
+      "mAP50-95": 0.8808,
+      "best_f1_on_this_set": {
+        "conf": 0.4374,
+        "f1": 0.9847
+      },
+      "at_operating_conf": {
+        "precision": 0.9972,
+        "recall": 0.9692,
+        "f1": 0.983,
+        "conf": 0.5185
+      },
+      "images": 58,
+      "cars": 2611,
+      "days": 3,
+      "note": "fewer than 100 images",
+      "eval_seconds": 1.8
+    },
+    "camera:CNRPark-EXT/camera9": {
+      "precision_at_best_f1": 0.9776,
+      "recall_at_best_f1": 0.9757,
+      "mAP50": 0.9911,
+      "mAP50-95": 0.8552,
+      "best_f1_on_this_set": {
+        "conf": 0.4264,
+        "f1": 0.9769
+      },
+      "at_operating_conf": {
+        "precision": 0.9873,
+        "recall": 0.965,
+        "f1": 0.976,
+        "conf": 0.5185
+      },
+      "images": 61,
+      "cars": 1743,
+      "days": 3,
+      "note": "fewer than 100 images",
+      "eval_seconds": 1.7
+    },
+    "camera:PKLot/PUCPR": {
+      "precision_at_best_f1": 0.998,
+      "recall_at_best_f1": 0.9951,
+      "mAP50": 0.9948,
+      "mAP50-95": 0.8588,
+      "best_f1_on_this_set": {
+        "conf": 0.5986,
+        "f1": 0.9966
+      },
+      "at_operating_conf": {
+        "precision": 0.9958,
+        "recall": 0.9963,
+        "f1": 0.9961,
+        "conf": 0.5185
+      },
+      "images": 902,
+      "cars": 75517,
+      "days": 6,
+      "note": "",
+      "eval_seconds": 7.7
+    },
+    "camera:PKLot/UFPR04": {
+      "precision_at_best_f1": 0.9912,
+      "recall_at_best_f1": 0.9868,
+      "mAP50": 0.9945,
+      "mAP50-95": 0.8327,
+      "best_f1_on_this_set": {
+        "conf": 0.4985,
+        "f1": 0.989
+      },
+      "at_operating_conf": {
+        "precision": 0.9922,
+        "recall": 0.9846,
+        "f1": 0.9884,
+        "conf": 0.5185
+      },
+      "images": 517,
+      "cars": 14019,
+      "days": 4,
+      "note": "",
+      "eval_seconds": 4.3
+    },
+    "camera:PKLot/UFPR05": {
+      "precision_at_best_f1": 0.9895,
+      "recall_at_best_f1": 0.9812,
+      "mAP50": 0.9945,
+      "mAP50-95": 0.8745,
+      "best_f1_on_this_set": {
+        "conf": 0.5876,
+        "f1": 0.9854
+      },
+      "at_operating_conf": {
+        "precision": 0.9872,
+        "recall": 0.9825,
+        "f1": 0.9848,
+        "conf": 0.5185
+      },
+      "images": 648,
+      "cars": 29346,
+      "days": 5,
+      "note": "",
+      "eval_seconds": 5.7
+    },
+    "climate:cloudy": {
+      "precision_at_best_f1": 0.9962,
+      "recall_at_best_f1": 0.9901,
+      "mAP50": 0.9948,
+      "mAP50-95": 0.8586,
+      "best_f1_on_this_set": {
+        "conf": 0.5475,
+        "f1": 0.9933
+      },
+      "at_operating_conf": {
+        "precision": 0.9963,
+        "recall": 0.99,
+        "f1": 0.9932,
+        "conf": 0.5185
+      },
+      "images": 776,
+      "cars": 37647,
+      "days": 8,
+      "note": "",
+      "eval_seconds": 6.4
+    },
+    "climate:overcast": {
+      "precision_at_best_f1": 0.9919,
+      "recall_at_best_f1": 0.9802,
+      "mAP50": 0.9936,
+      "mAP50-95": 0.9181,
+      "best_f1_on_this_set": {
+        "conf": 0.5596,
+        "f1": 0.9863
+      },
+      "at_operating_conf": {
+        "precision": 0.9919,
+        "recall": 0.9802,
+        "f1": 0.986,
+        "conf": 0.5185
+      },
+      "images": 183,
+      "cars": 6002,
+      "days": 1,
+      "note": "fewer than 3 days",
+      "eval_seconds": 2.6
+    },
+    "climate:rainy": {
+      "precision_at_best_f1": 0.9864,
+      "recall_at_best_f1": 0.9695,
+      "mAP50": 0.9899,
+      "mAP50-95": 0.8294,
+      "best_f1_on_this_set": {
+        "conf": 0.4384,
+        "f1": 0.978
+      },
+      "at_operating_conf": {
+        "precision": 0.9899,
+        "recall": 0.9644,
+        "f1": 0.9769,
+        "conf": 0.5185
+      },
+      "images": 266,
+      "cars": 11679,
+      "days": 5,
+      "note": "",
+      "eval_seconds": 3.2
+    },
+    "climate:sunny": {
+      "precision_at_best_f1": 0.9932,
+      "recall_at_best_f1": 0.9902,
+      "mAP50": 0.9948,
+      "mAP50-95": 0.8634,
+      "best_f1_on_this_set": {
+        "conf": 0.5866,
+        "f1": 0.9918
+      },
+      "at_operating_conf": {
+        "precision": 0.9917,
+        "recall": 0.9912,
+        "f1": 0.9915,
+        "conf": 0.5185
+      },
+      "images": 1372,
+      "cars": 80999,
+      "days": 13,
+      "note": "",
+      "eval_seconds": 11.2
+    },
+    "day_type:flagged": {
+      "precision_at_best_f1": 0.9936,
+      "recall_at_best_f1": 0.9853,
+      "mAP50": 0.9947,
+      "mAP50-95": 0.8412,
+      "best_f1_on_this_set": {
+        "conf": 0.4695,
+        "f1": 0.9895
+      },
+      "at_operating_conf": {
+        "precision": 0.9953,
+        "recall": 0.9825,
+        "f1": 0.9888,
+        "conf": 0.5185
+      },
+      "images": 841,
+      "cars": 16250,
+      "days": 6,
+      "note": "",
+      "eval_seconds": 6.4
+    },
+    "day_type:normal": {
+      "precision_at_best_f1": 0.9938,
+      "recall_at_best_f1": 0.9879,
+      "mAP50": 0.9947,
+      "mAP50-95": 0.8639,
+      "best_f1_on_this_set": {
+        "conf": 0.5556,
+        "f1": 0.9909
+      },
+      "at_operating_conf": {
+        "precision": 0.9925,
+        "recall": 0.9888,
+        "f1": 0.9907,
+        "conf": 0.5185
+      },
+      "images": 1756,
+      "cars": 120077,
+      "days": 12,
+      "note": "",
+      "eval_seconds": 14.6
+    },
+    "site:CNRPark-EXT": {
+      "precision_at_best_f1": 0.9854,
+      "recall_at_best_f1": 0.9697,
+      "mAP50": 0.9917,
+      "mAP50-95": 0.8691,
+      "best_f1_on_this_set": {
+        "conf": 0.4344,
+        "f1": 0.9777
+      },
+      "at_operating_conf": {
+        "precision": 0.9897,
+        "recall": 0.9648,
+        "f1": 0.9771,
+        "conf": 0.5185
+      },
+      "images": 530,
+      "cars": 17445,
+      "days": 3,
+      "note": "",
+      "eval_seconds": 5.3
+    },
+    "site:PUCPR": {
+      "precision_at_best_f1": 0.998,
+      "recall_at_best_f1": 0.9951,
+      "mAP50": 0.9948,
+      "mAP50-95": 0.8588,
+      "best_f1_on_this_set": {
+        "conf": 0.5986,
+        "f1": 0.9966
+      },
+      "at_operating_conf": {
+        "precision": 0.9958,
+        "recall": 0.9963,
+        "f1": 0.9961,
+        "conf": 0.5185
+      },
+      "images": 902,
+      "cars": 75517,
+      "days": 6,
+      "note": "",
+      "eval_seconds": 7.7
+    },
+    "site:UFPR04": {
+      "precision_at_best_f1": 0.9912,
+      "recall_at_best_f1": 0.9868,
+      "mAP50": 0.9945,
+      "mAP50-95": 0.8327,
+      "best_f1_on_this_set": {
+        "conf": 0.4985,
+        "f1": 0.989
+      },
+      "at_operating_conf": {
+        "precision": 0.9922,
+        "recall": 0.9846,
+        "f1": 0.9884,
+        "conf": 0.5185
+      },
+      "images": 517,
+      "cars": 14019,
+      "days": 4,
+      "note": "",
+      "eval_seconds": 4.6
+    },
+    "site:UFPR05": {
+      "precision_at_best_f1": 0.9895,
+      "recall_at_best_f1": 0.9812,
+      "mAP50": 0.9945,
+      "mAP50-95": 0.8745,
+      "best_f1_on_this_set": {
+        "conf": 0.5876,
+        "f1": 0.9854
+      },
+      "at_operating_conf": {
+        "precision": 0.9872,
+        "recall": 0.9825,
+        "f1": 0.9848,
+        "conf": 0.5185
+      },
+      "images": 648,
+      "cars": 29346,
+      "days": 5,
+      "note": "",
+      "eval_seconds": 5.6
+    }
+  },
+  "confusion_matrix_at_operating_conf": {
+    "conf_source": "val max-F1",
+    "conf": 0.5185,
+    "iou": 0.45,
+    "rows_pred_cols_true": [
+      "car",
+      "background"
+    ],
+    "matrix": [
+      [
+        134779.0,
+        897.0
+      ],
+      [
+        1548.0,
+        0.0
+      ]
+    ],
+    "true_positives": 134779,
+    "false_positives": 897,
+    "false_negatives": 1548
+  },
+  "eval_seconds_total": 664.1,
+  "note": "mAP uses ultralytics' default val settings (conf 0.001, IoU 0.7 NMS). precision/recall_at_best_f1 use the threshold that is best on that same set (optimistic); at_operating_conf uses the val-chosen threshold."
+}

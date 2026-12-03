@@ -1,0 +1,841 @@
+{
+  "run_id": "ctl-20261130-161619-a743b4",
+  "config_hash": "2e0a3df114a0",
+  "smoke_test": false,
+  "dataset_split_hash": "e55166f79393dda0",
+  "notebook07_run_id": "occ-20261130-093652-9e07cc",
+  "notebook09_run_id": "scn-20261130-095109-46f465",
+  "cost_units": {
+    "yolo11n": 1.0,
+    "yolo11s": 2.48
+  },
+  "cost_note": "YOLO11s/YOLO11n = 7.532/3.031 ms per image, batched, Kaggle T4 (notebook 06); NOT a Jetson measurement",
+  "selection_rule": "val: macro-F1 >= n + 0.5 x (s - n); cheapest such setting; else most accurate",
+  "val_target_macro_f1": 0.9964500000000001,
+  "chosen": {
+    "scene_only": {
+      "accuracy_point": {
+        "d_hi": 0.17146,
+        "d_lo": null,
+        "r_hi": Infinity,
+        "r_lo": null,
+        "r_crit": null,
+        "use_risk": false,
+        "quantiles": {
+          "d_hi": 0.7,
+          "lo": null,
+          "r_hi": null,
+          "r_crit": null
+        },
+        "margin": 0.0,
+        "min_dwell": 1,
+        "cadence": 2,
+        "max_age_s": 1800
+      },
+      "efficiency_point": {
+        "d_hi": 0.23485,
+        "d_lo": 0.05269,
+        "r_hi": Infinity,
+        "r_lo": null,
+        "r_crit": null,
+        "use_risk": false,
+        "quantiles": {
+          "d_hi": 0.9,
+          "lo": 0.2,
+          "r_hi": null,
+          "r_crit": null
+        },
+        "margin": 0.0,
+        "min_dwell": 1,
+        "cadence": 2,
+        "max_age_s": 1800
+      }
+    },
+    "adaptive": {
+      "accuracy_point": {
+        "d_hi": 0.23485,
+        "d_lo": 0.05269,
+        "r_hi": 0.33329,
+        "r_lo": 0.03148,
+        "r_crit": 0.85162,
+        "use_risk": true,
+        "quantiles": {
+          "d_hi": 0.9,
+          "lo": 0.2,
+          "r_hi": 0.8,
+          "r_crit": 0.95
+        },
+        "margin": 0.0,
+        "min_dwell": 1,
+        "cadence": 2,
+        "max_age_s": 1800
+      },
+      "efficiency_point": {
+        "d_hi": 0.23485,
+        "d_lo": 0.10591,
+        "r_hi": 0.48062,
+        "r_lo": 0.10473,
+        "r_crit": 0.85162,
+        "use_risk": true,
+        "quantiles": {
+          "d_hi": 0.9,
+          "lo": 0.4,
+          "r_hi": 0.9,
+          "r_crit": 0.95
+        },
+        "margin": 0.0,
+        "min_dwell": 1,
+        "cadence": 2,
+        "max_age_s": 1800
+      }
+    }
+  },
+  "val": {
+    "fixed YOLO11n": {
+      "slots": 205291,
+      "TP": 103592,
+      "TN": 100869,
+      "FO": 472,
+      "FV": 358,
+      "accuracy": 0.996,
+      "balanced_accuracy": 0.9959,
+      "occupied_precision": 0.9955,
+      "occupied_recall": 0.9966,
+      "occupied_f1": 0.996,
+      "vacant_precision": 0.9965,
+      "vacant_recall": 0.9953,
+      "vacant_f1": 0.9959,
+      "macro_f1": 0.996,
+      "false_vacant_rate": 0.0034,
+      "false_occupied_rate": 0.0047,
+      "frames": 2304,
+      "calls": {
+        "yolo11n": 2304
+      },
+      "skipped_frames": 0,
+      "skipped_share": 0.0,
+      "cost_per_frame": 1.0,
+      "unknown_slot_frames": 0,
+      "stale_share": 0.0,
+      "mean_served_age_min": 0.0,
+      "max_age_violations": null,
+      "mode_share": {
+        "standard": 1.0
+      },
+      "reasons": {},
+      "mode_switches_per_hour": 0.0
+    },
+    "fixed YOLO11s": {
+      "slots": 205291,
+      "TP": 103705,
+      "TN": 100940,
+      "FO": 401,
+      "FV": 245,
+      "accuracy": 0.9969,
+      "balanced_accuracy": 0.9968,
+      "occupied_precision": 0.9961,
+      "occupied_recall": 0.9976,
+      "occupied_f1": 0.9969,
+      "vacant_precision": 0.9976,
+      "vacant_recall": 0.996,
+      "vacant_f1": 0.9968,
+      "macro_f1": 0.9969,
+      "false_vacant_rate": 0.0024,
+      "false_occupied_rate": 0.004,
+      "frames": 2304,
+      "calls": {
+        "yolo11s": 2304
+      },
+      "skipped_frames": 0,
+      "skipped_share": 0.0,
+      "cost_per_frame": 2.48,
+      "unknown_slot_frames": 0,
+      "stale_share": 0.0,
+      "mean_served_age_min": 0.0,
+      "max_age_violations": null,
+      "mode_share": {
+        "enhanced": 1.0
+      },
+      "reasons": {},
+      "mode_switches_per_hour": 0.0
+    },
+    "periodic YOLO11n c=2": {
+      "slots": 205291,
+      "TP": 102229,
+      "TN": 100043,
+      "FO": 1298,
+      "FV": 1721,
+      "accuracy": 0.9853,
+      "balanced_accuracy": 0.9853,
+      "occupied_precision": 0.9875,
+      "occupied_recall": 0.9834,
+      "occupied_f1": 0.9854,
+      "vacant_precision": 0.9831,
+      "vacant_recall": 0.9872,
+      "vacant_f1": 0.9851,
+      "macro_f1": 0.9853,
+      "false_vacant_rate": 0.0166,
+      "false_occupied_rate": 0.0128,
+      "frames": 2304,
+      "calls": {
+        "yolo11n": 1170
+      },
+      "skipped_frames": 1134,
+      "skipped_share": 0.4922,
+      "cost_per_frame": 0.5078,
+      "unknown_slot_frames": 0,
+      "stale_share": 0.4945,
+      "mean_served_age_min": 3.71,
+      "max_age_violations": null,
+      "mode_share": {
+        "reduced": 1.0
+      },
+      "reasons": {},
+      "mode_switches_per_hour": 0.0
+    },
+    "periodic YOLO11n c=3": {
+      "slots": 205291,
+      "TP": 100919,
+      "TN": 99379,
+      "FO": 1962,
+      "FV": 3031,
+      "accuracy": 0.9757,
+      "balanced_accuracy": 0.9757,
+      "occupied_precision": 0.9809,
+      "occupied_recall": 0.9708,
+      "occupied_f1": 0.9759,
+      "vacant_precision": 0.9704,
+      "vacant_recall": 0.9806,
+      "vacant_f1": 0.9755,
+      "macro_f1": 0.9757,
+      "false_vacant_rate": 0.0292,
+      "false_occupied_rate": 0.0194,
+      "frames": 2304,
+      "calls": {
+        "yolo11n": 791
+      },
+      "skipped_frames": 1513,
+      "skipped_share": 0.6567,
+      "cost_per_frame": 0.3433,
+      "unknown_slot_frames": 0,
+      "stale_share": 0.6596,
+      "mean_served_age_min": 7.38,
+      "max_age_violations": null,
+      "mode_share": {
+        "reduced": 1.0
+      },
+      "reasons": {},
+      "mode_switches_per_hour": 0.0
+    },
+    "oracle (labels; upper bound)": {
+      "slots": 205291,
+      "TP": 103766,
+      "TN": 101013,
+      "FO": 328,
+      "FV": 184,
+      "accuracy": 0.9975,
+      "balanced_accuracy": 0.9975,
+      "occupied_precision": 0.9968,
+      "occupied_recall": 0.9982,
+      "occupied_f1": 0.9975,
+      "vacant_precision": 0.9982,
+      "vacant_recall": 0.9968,
+      "vacant_f1": 0.9975,
+      "macro_f1": 0.9975,
+      "false_vacant_rate": 0.0018,
+      "false_occupied_rate": 0.0032,
+      "frames": 2304,
+      "calls": {
+        "yolo11n": 2012,
+        "yolo11s": 292
+      },
+      "skipped_frames": 0,
+      "skipped_share": 0.0,
+      "cost_per_frame": 1.1876,
+      "unknown_slot_frames": 0,
+      "stale_share": 0.0,
+      "mean_served_age_min": 0.0,
+      "max_age_violations": null,
+      "mode_share": {
+        "enhanced": 0.1267,
+        "standard": 0.8733
+      },
+      "reasons": {
+        "oracle": 292
+      },
+      "mode_switches_per_hour": 0.566
+    },
+    "scene_only accuracy point": {
+      "stage": 1,
+      "cfg": {
+        "d_hi": 0.1714649472547772,
+        "d_lo": null,
+        "r_hi": Infinity,
+        "r_lo": null,
+        "r_crit": null,
+        "use_risk": false,
+        "quantiles": {
+          "d_hi": 0.7,
+          "lo": null,
+          "r_hi": null,
+          "r_crit": null
+        },
+        "margin": 0.0,
+        "min_dwell": 1,
+        "cadence": 2,
+        "max_age_s": 1800
+      },
+      "slots": 205291,
+      "TP": 103712,
+      "TN": 100892,
+      "FO": 449,
+      "FV": 238,
+      "accuracy": 0.9967,
+      "balanced_accuracy": 0.9966,
+      "occupied_precision": 0.9957,
+      "occupied_recall": 0.9977,
+      "occupied_f1": 0.9967,
+      "vacant_precision": 0.9976,
+      "vacant_recall": 0.9956,
+      "vacant_f1": 0.9966,
+      "macro_f1": 0.9967,
+      "false_vacant_rate": 0.0023,
+      "false_occupied_rate": 0.0044,
+      "frames": 2304,
+      "calls": {
+        "yolo11n": 1701,
+        "yolo11s": 603
+      },
+      "skipped_frames": 0,
+      "skipped_share": 0.0,
+      "cost_per_frame": 1.3873,
+      "unknown_slot_frames": 0,
+      "stale_share": 0.0,
+      "mean_served_age_min": 0.0,
+      "max_age_violations": 0,
+      "mode_share": {
+        "enhanced": 0.2617,
+        "standard": 0.7383
+      },
+      "reasons": {
+        "sequence_start": 47,
+        "max_age": 534,
+        "difficulty": 603
+      },
+      "mode_switches_per_hour": 1.064
+    },
+    "adaptive accuracy point": {
+      "stage": 1,
+      "cfg": {
+        "d_hi": 0.23484803558020328,
+        "d_lo": 0.052687370795442584,
+        "r_hi": 0.33329470323605936,
+        "r_lo": 0.031480326114823126,
+        "r_crit": 0.8516191523058414,
+        "use_risk": true,
+        "quantiles": {
+          "d_hi": 0.9,
+          "lo": 0.2,
+          "r_hi": 0.8,
+          "r_crit": 0.95
+        },
+        "margin": 0.0,
+        "min_dwell": 1,
+        "cadence": 2,
+        "max_age_s": 1800
+      },
+      "slots": 205291,
+      "TP": 103674,
+      "TN": 100892,
+      "FO": 449,
+      "FV": 276,
+      "accuracy": 0.9965,
+      "balanced_accuracy": 0.9965,
+      "occupied_precision": 0.9957,
+      "occupied_recall": 0.9973,
+      "occupied_f1": 0.9965,
+      "vacant_precision": 0.9973,
+      "vacant_recall": 0.9956,
+      "vacant_f1": 0.9964,
+      "macro_f1": 0.9965,
+      "false_vacant_rate": 0.0027,
+      "false_occupied_rate": 0.0044,
+      "frames": 2304,
+      "calls": {
+        "yolo11n": 1548,
+        "yolo11s": 572
+      },
+      "skipped_frames": 184,
+      "skipped_share": 0.0799,
+      "cost_per_frame": 1.2876,
+      "unknown_slot_frames": 0,
+      "stale_share": 0.0708,
+      "mean_served_age_min": 0.35,
+      "max_age_violations": 0,
+      "mode_share": {
+        "enhanced": 0.2483,
+        "reduced": 0.0799,
+        "standard": 0.6719
+      },
+      "reasons": {
+        "sequence_start": 47,
+        "max_age": 534,
+        "global_slot_risk": 472,
+        "critical_slot_risk": 169,
+        "difficulty": 157
+      },
+      "mode_switches_per_hour": 2.128
+    }
+  },
+  "test": {
+    "fixed YOLO11n": {
+      "slots": 245938,
+      "TP": 117787,
+      "TN": 127393,
+      "FO": 466,
+      "FV": 292,
+      "accuracy": 0.9969,
+      "balanced_accuracy": 0.9969,
+      "occupied_precision": 0.9961,
+      "occupied_recall": 0.9975,
+      "occupied_f1": 0.9968,
+      "vacant_precision": 0.9977,
+      "vacant_recall": 0.9964,
+      "vacant_f1": 0.997,
+      "macro_f1": 0.9969,
+      "false_vacant_rate": 0.0025,
+      "false_occupied_rate": 0.0036,
+      "frames": 2597,
+      "calls": {
+        "yolo11n": 2597
+      },
+      "skipped_frames": 0,
+      "skipped_share": 0.0,
+      "cost_per_frame": 1.0,
+      "unknown_slot_frames": 0,
+      "stale_share": 0.0,
+      "mean_served_age_min": 0.0,
+      "max_age_violations": null,
+      "mode_share": {
+        "standard": 1.0
+      },
+      "reasons": {},
+      "mode_switches_per_hour": 0.0
+    },
+    "fixed YOLO11s": {
+      "slots": 245938,
+      "TP": 117891,
+      "TN": 127514,
+      "FO": 345,
+      "FV": 188,
+      "accuracy": 0.9978,
+      "balanced_accuracy": 0.9979,
+      "occupied_precision": 0.9971,
+      "occupied_recall": 0.9984,
+      "occupied_f1": 0.9977,
+      "vacant_precision": 0.9985,
+      "vacant_recall": 0.9973,
+      "vacant_f1": 0.9979,
+      "macro_f1": 0.9978,
+      "false_vacant_rate": 0.0016,
+      "false_occupied_rate": 0.0027,
+      "frames": 2597,
+      "calls": {
+        "yolo11s": 2597
+      },
+      "skipped_frames": 0,
+      "skipped_share": 0.0,
+      "cost_per_frame": 2.48,
+      "unknown_slot_frames": 0,
+      "stale_share": 0.0,
+      "mean_served_age_min": 0.0,
+      "max_age_violations": null,
+      "mode_share": {
+        "enhanced": 1.0
+      },
+      "reasons": {},
+      "mode_switches_per_hour": 0.0
+    },
+    "periodic YOLO11n c=2": {
+      "slots": 245938,
+      "TP": 115962,
+      "TN": 126310,
+      "FO": 1549,
+      "FV": 2117,
+      "accuracy": 0.9851,
+      "balanced_accuracy": 0.985,
+      "occupied_precision": 0.9868,
+      "occupied_recall": 0.9821,
+      "occupied_f1": 0.9844,
+      "vacant_precision": 0.9835,
+      "vacant_recall": 0.9879,
+      "vacant_f1": 0.9857,
+      "macro_f1": 0.9851,
+      "false_vacant_rate": 0.0179,
+      "false_occupied_rate": 0.0121,
+      "frames": 2597,
+      "calls": {
+        "yolo11n": 1310
+      },
+      "skipped_frames": 1287,
+      "skipped_share": 0.4956,
+      "cost_per_frame": 0.5044,
+      "unknown_slot_frames": 0,
+      "stale_share": 0.4976,
+      "mean_served_age_min": 3.58,
+      "max_age_violations": null,
+      "mode_share": {
+        "reduced": 1.0
+      },
+      "reasons": {},
+      "mode_switches_per_hour": 0.0
+    },
+    "periodic YOLO11n c=3": {
+      "slots": 245938,
+      "TP": 114341,
+      "TN": 125395,
+      "FO": 2464,
+      "FV": 3738,
+      "accuracy": 0.9748,
+      "balanced_accuracy": 0.9745,
+      "occupied_precision": 0.9789,
+      "occupied_recall": 0.9683,
+      "occupied_f1": 0.9736,
+      "vacant_precision": 0.9711,
+      "vacant_recall": 0.9807,
+      "vacant_f1": 0.9759,
+      "macro_f1": 0.9747,
+      "false_vacant_rate": 0.0317,
+      "false_occupied_rate": 0.0193,
+      "frames": 2597,
+      "calls": {
+        "yolo11n": 882
+      },
+      "skipped_frames": 1715,
+      "skipped_share": 0.6604,
+      "cost_per_frame": 0.3396,
+      "unknown_slot_frames": 0,
+      "stale_share": 0.6625,
+      "mean_served_age_min": 7.09,
+      "max_age_violations": null,
+      "mode_share": {
+        "reduced": 1.0
+      },
+      "reasons": {},
+      "mode_switches_per_hour": 0.0
+    },
+    "scene-triggered, no slot risk": {
+      "slots": 245938,
+      "TP": 117840,
+      "TN": 127436,
+      "FO": 423,
+      "FV": 239,
+      "accuracy": 0.9973,
+      "balanced_accuracy": 0.9973,
+      "occupied_precision": 0.9964,
+      "occupied_recall": 0.998,
+      "occupied_f1": 0.9972,
+      "vacant_precision": 0.9981,
+      "vacant_recall": 0.9967,
+      "vacant_f1": 0.9974,
+      "macro_f1": 0.9973,
+      "false_vacant_rate": 0.002,
+      "false_occupied_rate": 0.0033,
+      "frames": 2597,
+      "calls": {
+        "yolo11n": 1799,
+        "yolo11s": 798
+      },
+      "skipped_frames": 0,
+      "skipped_share": 0.0,
+      "cost_per_frame": 1.4548,
+      "unknown_slot_frames": 0,
+      "stale_share": 0.0,
+      "mean_served_age_min": 0.0,
+      "max_age_violations": 0,
+      "mode_share": {
+        "enhanced": 0.3073,
+        "standard": 0.6927
+      },
+      "reasons": {
+        "sequence_start": 43,
+        "max_age": 546,
+        "difficulty": 798
+      },
+      "mode_switches_per_hour": 1.404
+    },
+    "AdaptivePark (accuracy point)": {
+      "slots": 245938,
+      "TP": 117828,
+      "TN": 127475,
+      "FO": 384,
+      "FV": 251,
+      "accuracy": 0.9974,
+      "balanced_accuracy": 0.9974,
+      "occupied_precision": 0.9968,
+      "occupied_recall": 0.9979,
+      "occupied_f1": 0.9973,
+      "vacant_precision": 0.998,
+      "vacant_recall": 0.997,
+      "vacant_f1": 0.9975,
+      "macro_f1": 0.9974,
+      "false_vacant_rate": 0.0021,
+      "false_occupied_rate": 0.003,
+      "frames": 2597,
+      "calls": {
+        "yolo11n": 1713,
+        "yolo11s": 726
+      },
+      "skipped_frames": 158,
+      "skipped_share": 0.0608,
+      "cost_per_frame": 1.3529,
+      "unknown_slot_frames": 0,
+      "stale_share": 0.0655,
+      "mean_served_age_min": 0.33,
+      "max_age_violations": 0,
+      "mode_share": {
+        "enhanced": 0.2796,
+        "reduced": 0.0608,
+        "standard": 0.6596
+      },
+      "reasons": {
+        "sequence_start": 43,
+        "max_age": 546,
+        "global_slot_risk": 608,
+        "critical_slot_risk": 205,
+        "difficulty": 204
+      },
+      "mode_switches_per_hour": 2.204
+    },
+    "AdaptivePark (efficiency point)": {
+      "slots": 245938,
+      "TP": 117789,
+      "TN": 127422,
+      "FO": 437,
+      "FV": 290,
+      "accuracy": 0.997,
+      "balanced_accuracy": 0.9971,
+      "occupied_precision": 0.9963,
+      "occupied_recall": 0.9975,
+      "occupied_f1": 0.9969,
+      "vacant_precision": 0.9977,
+      "vacant_recall": 0.9966,
+      "vacant_f1": 0.9972,
+      "macro_f1": 0.997,
+      "false_vacant_rate": 0.0025,
+      "false_occupied_rate": 0.0034,
+      "frames": 2597,
+      "calls": {
+        "yolo11n": 1817,
+        "yolo11s": 472
+      },
+      "skipped_frames": 308,
+      "skipped_share": 0.1186,
+      "cost_per_frame": 1.1504,
+      "unknown_slot_frames": 0,
+      "stale_share": 0.1202,
+      "mean_served_age_min": 0.6,
+      "max_age_violations": 0,
+      "mode_share": {
+        "enhanced": 0.1817,
+        "forced_refresh": 0.0012,
+        "reduced": 0.2091,
+        "standard": 0.608
+      },
+      "reasons": {
+        "sequence_start": 43,
+        "max_age": 546,
+        "global_slot_risk": 297,
+        "critical_slot_risk": 198,
+        "difficulty": 223
+      },
+      "mode_switches_per_hour": 1.72
+    },
+    "oracle (labels; upper bound)": {
+      "slots": 245938,
+      "TP": 117914,
+      "TN": 127556,
+      "FO": 303,
+      "FV": 165,
+      "accuracy": 0.9981,
+      "balanced_accuracy": 0.9981,
+      "occupied_precision": 0.9974,
+      "occupied_recall": 0.9986,
+      "occupied_f1": 0.998,
+      "vacant_precision": 0.9987,
+      "vacant_recall": 0.9976,
+      "vacant_f1": 0.9982,
+      "macro_f1": 0.9981,
+      "false_vacant_rate": 0.0014,
+      "false_occupied_rate": 0.0024,
+      "frames": 2597,
+      "calls": {
+        "yolo11n": 2328,
+        "yolo11s": 269
+      },
+      "skipped_frames": 0,
+      "skipped_share": 0.0,
+      "cost_per_frame": 1.1533,
+      "unknown_slot_frames": 0,
+      "stale_share": 0.0,
+      "mean_served_age_min": 0.0,
+      "max_age_violations": null,
+      "mode_share": {
+        "enhanced": 0.1036,
+        "standard": 0.8964
+      },
+      "reasons": {
+        "oracle": 269
+      },
+      "mode_switches_per_hour": 0.583
+    }
+  },
+  "groups_test": [
+    {
+      "group": "climate:cloudy",
+      "fixed YOLO11n": {
+        "accuracy": 0.9994,
+        "cost_per_frame": 1.0,
+        "frames": 776
+      },
+      "fixed YOLO11s": {
+        "accuracy": 0.9994,
+        "cost_per_frame": 2.48,
+        "frames": 776
+      },
+      "AdaptivePark (accuracy point)": {
+        "accuracy": 0.9994,
+        "cost_per_frame": 1.172,
+        "frames": 776
+      }
+    },
+    {
+      "group": "climate:overcast",
+      "fixed YOLO11n": {
+        "accuracy": 0.9885,
+        "cost_per_frame": 1.0,
+        "frames": 183
+      },
+      "fixed YOLO11s": {
+        "accuracy": 0.9907,
+        "cost_per_frame": 2.48,
+        "frames": 183
+      },
+      "AdaptivePark (accuracy point)": {
+        "accuracy": 0.9896,
+        "cost_per_frame": 1.542,
+        "frames": 183
+      }
+    },
+    {
+      "group": "climate:rainy",
+      "fixed YOLO11n": {
+        "accuracy": 0.9917,
+        "cost_per_frame": 1.0,
+        "frames": 266
+      },
+      "fixed YOLO11s": {
+        "accuracy": 0.9932,
+        "cost_per_frame": 2.48,
+        "frames": 266
+      },
+      "AdaptivePark (accuracy point)": {
+        "accuracy": 0.9932,
+        "cost_per_frame": 1.554,
+        "frames": 266
+      }
+    },
+    {
+      "group": "climate:sunny",
+      "fixed YOLO11n": {
+        "accuracy": 0.9966,
+        "cost_per_frame": 1.0,
+        "frames": 1372
+      },
+      "fixed YOLO11s": {
+        "accuracy": 0.998,
+        "cost_per_frame": 2.48,
+        "frames": 1372
+      },
+      "AdaptivePark (accuracy point)": {
+        "accuracy": 0.9973,
+        "cost_per_frame": 1.391,
+        "frames": 1372
+      }
+    },
+    {
+      "group": "site:CNRPark-EXT",
+      "fixed YOLO11n": {
+        "accuracy": 0.9866,
+        "cost_per_frame": 1.0,
+        "frames": 530
+      },
+      "fixed YOLO11s": {
+        "accuracy": 0.9896,
+        "cost_per_frame": 2.48,
+        "frames": 530
+      },
+      "AdaptivePark (accuracy point)": {
+        "accuracy": 0.9889,
+        "cost_per_frame": 1.673,
+        "frames": 530
+      }
+    },
+    {
+      "group": "site:PUCPR",
+      "fixed YOLO11n": {
+        "accuracy": 0.9984,
+        "cost_per_frame": 1.0,
+        "frames": 902
+      },
+      "fixed YOLO11s": {
+        "accuracy": 0.9988,
+        "cost_per_frame": 2.48,
+        "frames": 902
+      },
+      "AdaptivePark (accuracy point)": {
+        "accuracy": 0.9987,
+        "cost_per_frame": 1.533,
+        "frames": 902
+      }
+    },
+    {
+      "group": "site:UFPR04",
+      "fixed YOLO11n": {
+        "accuracy": 0.9994,
+        "cost_per_frame": 1.0,
+        "frames": 517
+      },
+      "fixed YOLO11s": {
+        "accuracy": 0.9997,
+        "cost_per_frame": 2.48,
+        "frames": 517
+      },
+      "AdaptivePark (accuracy point)": {
+        "accuracy": 0.9995,
+        "cost_per_frame": 1.032,
+        "frames": 517
+      }
+    },
+    {
+      "group": "site:UFPR05",
+      "fixed YOLO11n": {
+        "accuracy": 0.9944,
+        "cost_per_frame": 1.0,
+        "frames": 648
+      },
+      "fixed YOLO11s": {
+        "accuracy": 0.9971,
+        "cost_per_frame": 2.48,
+        "frames": 648
+      },
+      "AdaptivePark (accuracy point)": {
+        "accuracy": 0.9949,
+        "cost_per_frame": 1.096,
+        "frames": 648
+      }
+    }
+  ],
+  "semantics": "skipped frames show the last reliable state (stale, with age); never a fresh vacant; accuracy over every frame",
+  "limitation": "frames 5 min (PKLot) / 30 min (CNRPark-EXT) apart; replay of cached detections; cost is a Kaggle T4 ratio"
+}

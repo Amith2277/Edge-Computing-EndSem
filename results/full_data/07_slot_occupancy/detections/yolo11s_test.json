@@ -1,0 +1,24 @@
+{
+ "config_hash": "20d78f15b2f5",
+ "model": "yolo11s",
+ "checkpoint_sha256": "fbd730f533e347e172c6d6373603a908b6c3f15a784639e44800f930a656b6c3",
+ "split": "test",
+ "images": 2597,
+ "detections": 141383,
+ "conf_floor": 0.05,
+ "nms_iou": 0.7,
+ "imgsz": 640,
+ "half": true,
+ "columns": [
+  "x0",
+  "y0",
+  "x1",
+  "y1",
+  "conf"
+ ],
+ "coords": "pixels of the original image; origin top-left; x right, y down",
+ "inference_ms_per_image_kaggle_t4_streamed_p50": 3.173,
+ "batch_used": 16,
+ "peak_gpu_gib": 8.06,
+ "seconds": 58.7
+}

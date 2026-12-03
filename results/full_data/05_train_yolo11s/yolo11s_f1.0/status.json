@@ -1,0 +1,32 @@
+{
+  "notebook": "05_train_yolo11s",
+  "run_id": "yolo11s-20261129-200854-7d1172",
+  "state": "COMPLETE",
+  "config_hash": "6f808bdaa70f",
+  "message": "yolo11s_f1.0 smoke=False",
+  "updated_utc": "2026-11-30T00:00:17Z",
+  "extra": {
+    "val": {
+      "precision": 0.9930244805473806,
+      "recall": 0.9901295752061045,
+      "mAP50": 0.9948558754519532,
+      "mAP50-95": 0.877296302500833,
+      "speed_ms_per_image": {
+        "preprocess": 0.147,
+        "inference": 8.5,
+        "loss": 0.0,
+        "postprocess": 0.996
+      }
+    },
+    "best_epoch": {
+      "epoch": 48,
+      "fitness": 0.888236,
+      "metrics": {
+        "metrics/precision(B)": 0.99294,
+        "metrics/recall(B)": 0.99008,
+        "metrics/mAP50(B)": 0.99485,
+        "metrics/mAP50-95(B)": 0.87639
+      }
+    }
+  }
+}
